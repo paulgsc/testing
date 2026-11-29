@@ -1,0 +1,72 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJzMQeffyWG17vvKCo",
+  "ended": "2026-11-29",
+  "epics": [
+    "STORAGE"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1277
+    }
+  ],
+  "did": "Home's database now has a running backup: Litestream sits beside file-host and copies hopium.db to home's own disk every second. Migrations moved out of file-host's start into a step of their own, file-host-migrate, which refuses to migrate until the backup has caught up and sealed a point it can restore; file-host waits for that step to succeed. The old full copy at every start is gone. I proved a restore to the sealed point against real Litestream with a 2 GB database. It went out in release 191; you deploy it.",
+  "calls": [
+    {
+      "title": "What a migration's backup is (C1621)",
+      "options": [
+        "Wait for the replica to catch up, then for a level-1 file and a snapshot that cover that point (chosen)",
+        "Wait for the replica to catch up alone: the point stops being restorable five minutes later",
+        "Keep every small file for the whole retention: about 260,000 files over 3 days",
+        "Read Litestream's metrics and compare positions"
+      ],
+      "chose": 0,
+      "why": "Only a point a sealed file ends at survives compaction, so only that is a backup you can restore to when you need it.",
+      "undo": "Replace replica::sealed with another check; the step still either has a restorable point or refuses."
+    },
+    {
+      "title": "How the migrate step is told its backup (C1622)",
+      "options": [
+        "Two explicit flags, refusing neither or both (chosen)",
+        "A variable whose absence means a plain copy",
+        "No copy at all, even for make dev",
+        "Run Litestream under make dev too"
+      ],
+      "chose": 0,
+      "why": "A missing setting must never quietly fall back to a weaker backup.",
+      "undo": "Drop --backup-copy and make dev's migrate line."
+    },
+    {
+      "title": "How long file-host gets to start (C1624)",
+      "options": [
+        "120 s start period and a 180 s deploy gate (chosen)",
+        "Keep 300 s and 360 s",
+        "Docker's default and a 60 s gate"
+      ],
+      "chose": 0,
+      "why": "The migrations left file-host's start, so a hung start should not cost six minutes before a rollback.",
+      "undo": "Set start_period back to 300s and DEFAULT_READY_TIMEOUT back to 360."
+    },
+    {
+      "title": "Litestream's disk use against interactive work (C1625)",
+      "options": [
+        "Call it a protected service's upkeep and give it the lowest disk weight (chosen)",
+        "Call it upkeep only, competing as an equal",
+        "Snapshot less often",
+        "Put snapshots under the batch lane"
+      ],
+      "chose": 0,
+      "why": "A backup that waits for room may never be taken, but it should still give way to what you are using.",
+      "undo": "Drop blkio_config from litestream.yml and the upkeep paragraph in docs/home-compute.md."
+    }
+  ],
+  "left": [
+    "Before the first deploy, check home's Docker offers a disk-IO weight; if it doesn't, Litestream won't start, and the README says what to check.",
+    "Old VACUUM INTO copies from earlier starts stay on home's disk; I didn't touch home, so deleting them is yours.",
+    "The replica is not listed as a store in some-ui's assurance ledger, because a ledger store must be a table; the ledger names it as a segment of home's deploy.",
+    "Audio still lives in the database (server#1274), which makes every snapshot large; not built, as asked."
+  ],
+  "waits": []
+}
