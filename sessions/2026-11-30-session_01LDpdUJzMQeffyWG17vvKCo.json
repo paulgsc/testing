@@ -1,0 +1,46 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJzMQeffyWG17vvKCo",
+  "ended": "2026-11-30",
+  "epics": [
+    "STORAGE"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1303
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1305
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1307
+    }
+  ],
+  "did": "The first deploy of release 191 took home down for about 16 minutes, then rolled back to 161. There were two causes. Compose stops a service it is about to recreate before it runs the step that service waits on, so file-host was down the whole time the migrate step waited. And Litestream's first full copy of the database couldn't seal within the step's 15 minutes. I found both and fixed them in #1303 (server#1301). Now make home-deploy runs the migrate step on its own first, while the old file-host keeps serving. Nothing else is replaced until that step exits cleanly, and a step that fails replaces nothing. When Litestream is still answering and still writing the replica, the step exits 75, meaning 'not yet'. The deploy tries the release again on its next pass, up to 4 passes, instead of skipping it. Each migration waits up to 60 s for the server's writes. Your deploy at 03:42Z with the new envctl brought 191 up and applied its 6 migrations. Release 192 (#1307) only moves file-host to #1303's image, and home picks it up by itself once it merges.",
+  "calls": [
+    {
+      "title": "How a deploy runs the migrate step (C1626)",
+      "options": [
+        "Run the step alone first and judge it by its exit code, while the old file-host serves (chosen)",
+        "Keep one compose up and let depends_on order it",
+        "Stop file-host, migrate, then start the new release",
+        "Migrate inside file-host's start again"
+      ],
+      "chose": 0,
+      "why": "Compose's order stops file-host before the step runs, so any wait for the backup became downtime. Running the step alone first means waiting costs nothing, and a refusal replaces nothing.",
+      "undo": "Drop the step block in envctl's deploy::apply and the services argument to envctl up; the deploy goes back to one compose up."
+    }
+  ],
+  "left": [
+    "If the migrate step refuses or fails and the release had just started Litestream, Litestream keeps running (server#1304, open).",
+    "A long table rewrite in a migration can fail some of the server's writes with 'database is locked' while reads continue; the README and docs/fault-conditions.md say so.",
+    "C1626 and the AV1 ledger edits landed in some-ui#3630."
+  ],
+  "waits": []
+}
