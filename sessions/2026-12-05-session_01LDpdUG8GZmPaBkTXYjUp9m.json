@@ -1,0 +1,54 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUG8GZmPaBkTXYjUp9m",
+ "ended": "2026-12-05",
+ "epics": [
+  "RELEASE"
+ ],
+ "pulls": [
+  {
+   "repo": "server",
+   "kind": "pr",
+   "number": 1325
+  }
+ ],
+ "did": "Built home's half of your deploy relay. Every 15 minutes home checks the Jobs mailbox. When an agent has asked for main's newest release and it is newer than what home runs, home deploys it the same way make home-deploy does, whatever the contract epoch, and writes back which release it now runs and whether it went ready, rolled back, stuck or refused. Your manual deploy still works the same. Failures are counted and raise an alert.",
+ "calls": [
+  {
+   "title": "How the relay starts a deploy",
+   "options": [
+    "write the existing on-demand marker, so the deploy unit runs it",
+    "run envctl deploy from the relay's own tick"
+   ],
+   "chose": 0,
+   "why": "One way to start a deploy: the lock, the 30-minute limit, crash recovery and the deploy alerts stay shared, and an ask from the phone and one from the relay can never run two deploys at once.",
+   "undo": "Have the relay tick call apply() directly and drop its marker shape from deploy::on_demand."
+  },
+  {
+   "title": "Which asks may deploy",
+   "options": [
+    "only main's current release, and only if newer than home's",
+    "any release an ask names"
+   ],
+   "chose": 0,
+   "why": "A stolen ask token then reaches no more than the phone's own request already can: it can only bring home to what main already holds.",
+   "undo": "Let relayed() apply the ask's named serial."
+  }
+ ],
+ "left": [
+  "Six small failure-counting gaps in the relay (a lenient read of the deploy record, uncounted record writes, the outbox dropping past 20 entries, and more), filed as server#1326, not high priority.",
+  "Each push cancelled the full Rust CI run, so it first finished on the fourth head: stop pushing once fixes are in."
+ ],
+ "waits": [
+  {
+   "repo": "server",
+   "kind": "issue",
+   "number": 787
+  },
+  {
+   "repo": "server",
+   "kind": "issue",
+   "number": 1326
+  }
+ ]
+}
