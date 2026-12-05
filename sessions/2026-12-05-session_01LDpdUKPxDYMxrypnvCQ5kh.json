@@ -1,0 +1,29 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUKPxDYMxrypnvCQ5kh",
+ "ended": "2026-12-05",
+ "epics": [
+  "STUDIO",
+  "CARDS"
+ ],
+ "pulls": [],
+ "did": "Interviewed the owner for a Build Journal episode on environment config, saved its intent record and series plan to Drive, and recovered the owner's lines from two config sessions as script material. Wrote and rendered vlog 0 part 1, a pilot's manual for the env workflow, from the owner's Studio takes: 16:9, the owner's palettes, word-timed subtitles, authorship and brand cards, and a quiet bed under the cards. It reached Drive by filling owner-created placeholders with the service account. Filed the CARDS epic and Studio stories ST26–ST28 for what this exposed.",
+ "calls": [
+  {
+   "title": "Part 1's music bed",
+   "options": [
+    "keep calm-pad-v1, a pad synthesized in the session, needing no credit",
+    "use the template's Local Forecast - Elevator, CC BY, with a credit line"
+   ],
+   "chose": 0,
+   "why": "The owner asked for a licence-free bed before the template's track turned up, and its mp3 is not in Drive",
+   "undo": "Re-render part 1 with the Elevator track from the template music README's source, check its md5, and add the credit to the description"
+  }
+ ],
+ "left": [
+  "EP04 vlog 0 parts 2-5: the owner records them in Studio from the primers, then a session renders from the Drive kit",
+  "EP04 vlogs 1-4 (Ad-lib essays) are unstarted; their sources are in the Drive series plan",
+  "The Drive doc 'EP04 — Where we are' still describes the first vertical render; the kit README is current"
+ ],
+ "waits": []
+}
