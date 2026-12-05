@@ -1,0 +1,79 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01RDYDEXFhJC88zB2yUisBjz",
+ "ended": "2026-12-05",
+ "epics": [
+  "JOBS-RUN"
+ ],
+ "pulls": [
+  {
+   "repo": "server",
+   "kind": "pr",
+   "number": 468
+  },
+  {
+   "repo": "server",
+   "kind": "pr",
+   "number": 471
+  },
+  {
+   "repo": "server",
+   "kind": "pr",
+   "number": 474
+  },
+  {
+   "repo": "server",
+   "kind": "pr",
+   "number": 479
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 2018
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 2067
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 2072
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 2070
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 2125
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 2073
+  }
+ ],
+ "did": "In October: the phone reads home's jobs run records and Today says when a run couldn't finish and why; home sends an arrival notice through FCM after each mailbox pass, off until a key is set; a Settings switch asks to be told when the morning run is in, with no token before opt-in; and a fix for two migrations that took the same version, with the gap filed.",
+ "calls": [],
+ "left": [
+  "Firebase setup that turns the notice on: ask #3686.",
+  "The owner's rule to re-ping Codex when its review hangs, for steward: #3688.",
+  "Two PRs can still merge migrations with the same version: server #475."
+ ],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 3686
+  },
+  {
+   "repo": "server",
+   "kind": "issue",
+   "number": 475
+  }
+ ]
+}

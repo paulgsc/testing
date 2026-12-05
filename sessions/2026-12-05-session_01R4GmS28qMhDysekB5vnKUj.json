@@ -1,0 +1,14 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01R4GmS28qMhDysekB5vnKUj",
+ "ended": "2026-12-05",
+ "epics": [],
+ "pulls": [],
+ "did": "In October: a recon of how the apps estimate the learner (the canon derives the architecture, but O3 is unbuilt and Axiom 7.1 assumes no server), the owner's learner story gathered into a handoff, and the Jobs mailbox Worker deployed with its scene and drama folders, plus an allow rule for its deploy command.",
+ "calls": [],
+ "left": [
+  "The owner's adaptive-learning learner story is on no issue yet: it lives only in the October handoff file the owner received. Filing it from a relayed request was refused, so it waits on the owner.",
+  "Derive the architecture as canon amendments; three open story questions (may the app propose a switch; who writes native-check questions; which subject first)."
+ ],
+ "waits": []
+}
