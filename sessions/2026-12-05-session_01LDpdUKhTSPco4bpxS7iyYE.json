@@ -1,0 +1,22 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUKhTSPco4bpxS7iyYE",
+ "ended": "2026-12-05",
+ "epics": [
+  "JOBS"
+ ],
+ "pulls": [],
+ "did": "In November: designed how replies to job applications get read on home, rules first and then a model the owner owns running on home, the outcome recorded on the jobs record and nothing deleted, with no OAuth. At wind-down it filed the story, the provider ask and a ledger item.",
+ "calls": [],
+ "left": [
+  "A reach is owed before the first PR (#3684).",
+  "Home writing jobs events would be a second writer and needs an owner call before it is built (#3684)."
+ ],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 3685
+  }
+ ]
+}

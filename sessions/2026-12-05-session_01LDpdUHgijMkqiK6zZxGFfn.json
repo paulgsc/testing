@@ -1,0 +1,55 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUHgijMkqiK6zZxGFfn",
+ "ended": "2026-12-05",
+ "epics": [
+  "PDGAME",
+  "HOST"
+ ],
+ "pulls": [
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 3671
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 3674
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 3675
+  }
+ ],
+ "did": "Landed the deterministic parts of the Playoff Delta IP essay as members of families main already had. A cut list now refuses a scene that says a number its data card doesn't hold. The bars card can highlight one row, and a stat pair and a scatter join the cards. A script's words can be timed from a hearing of its take, which flags a line the voice misread. Each PR went through fresh-context reviews until a confirming round was clean. The landscape layout's design, one layout per scene state, went to a fresh session.",
+ "calls": [
+  {
+   "title": "Which spoken numbers a data card must hold",
+   "options": [
+    "every number but years and clock times",
+    "fractions, percents, ratios, and lone whole numbers from ten up",
+    "only a verdict line's numbers"
+   ],
+   "chose": 1,
+   "why": "Checking every number refused ordinary football lines like third down; these shapes caught all three disagreements found by hand.",
+   "undo": "Move WHOLE_FROM or the checked predicate in agreement.ts, recorded as C1676."
+  },
+  {
+   "title": "How the essay's cards land on main",
+   "options": [
+    "a bars design and two new card kinds",
+    "a highlight param on the published bars design",
+    "a separate card renderer"
+   ],
+   "chose": 0,
+   "why": "A published design is frozen, and the card union already holds what every card needs: fit, regions and the stamp.",
+   "undo": "Remove bars-v2, stat-pair and scatter, recorded as C1677."
+  }
+ ],
+ "left": [
+  "The number check does not yet read the stat pair or the scatter, filed as #3689."
+ ],
+ "waits": []
+}
