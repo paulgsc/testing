@@ -1,0 +1,40 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUJnaisQWL9avn1qaJn",
+ "ended": "2026-12-05",
+ "epics": [
+  "ASKS-NAV"
+ ],
+ "pulls": [
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 3442
+  }
+ ],
+ "did": "The Asks page on the home network's desktop web now keeps decisions and checklists apart, each on its own page under a nav, with a third page counting every ask by the kind of call and by who waits on it. Every ask now says the same three things whatever its kind: who it holds up, which of your seven kinds of call it is, and what answering it unblocks, so the page is one shape for any ask to come. An ask is answered when its issue is closed, not by what the browser tab remembers, and answered asks sort last.",
+ "calls": [
+  {
+   "title": "How the page treats asks filed before the new shape, and answered ones",
+   "options": [
+    "Show what an old ask never said as Not said, read the open asks and the hundred closed ones updated most lately, split each pivot cell by kind",
+    "Guess who waits and the call for old asks from their words",
+    "Read every closed ask, page by page"
+   ],
+   "chose": 0,
+   "why": "Nothing old is guessed at, every waiting ask is there, and the pivot never mixes decisions with checklists. C1201 holds the rest.",
+   "undo": "Record a call that moves C1201; the reads are in apps/www/src/lib/asks/read.ts and the pivot in lib/asks/list.ts."
+  }
+ ],
+ "left": [
+  "Eleven open asks are still in the old shape: moving them waited on a release signal that never came, so how to do it is now on #3687 for the next session.",
+  "An answered ask's copied receipt still lists the steps it had left; a review judged that what was done is the part that matters, so it stays."
+ ],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 3687
+  }
+ ]
+}

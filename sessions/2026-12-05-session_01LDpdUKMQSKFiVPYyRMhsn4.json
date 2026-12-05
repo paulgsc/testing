@@ -1,0 +1,42 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUKMQSKFiVPYyRMhsn4",
+ "ended": "2026-12-05",
+ "epics": [
+  "HOST"
+ ],
+ "pulls": [],
+ "did": "Ran a blind listening test of seven synthetic voices on six Tin Bird lines from a public essay: Kokoro as home says it today, two Kokoro tunings, Pocket TTS, Supertonic 3, Chatterbox-Nano and Chatterbox-Turbo, each in its built-in voice. It measured speed, memory, licences, repeatability, word accuracy and pitch range on this sandbox, and published the page privately. The owner picked Chatterbox-Turbo on three of six lines, and Kokoro won none. Its exact recipe went to the Playoff Delta essay session, which voiced its podcast with it.",
+ "calls": [
+  {
+   "title": "Which lines the voice test used",
+   "options": [
+    "Six narration lines from the merge-queue cards essay in the testing repository",
+    "Lines from the Playoff Delta script"
+   ],
+   "chose": 0,
+   "why": "They are public, varied in length and full of the numbers and names that trip a synthetic voice.",
+   "undo": "Re-run the test on Playoff Delta lines."
+  },
+  {
+   "title": "Kokoro's pitch range explains the synthetic sound, more than its pace",
+   "options": [
+    "Measure pitch range alongside the naturalness score",
+    "Rely on the naturalness score alone"
+   ],
+   "chose": 0,
+   "why": "The naturalness score ranked Kokoro highest, against the owner's ear, so it could not settle the complaint.",
+   "undo": "Drop the pitch column from the comparison."
+  }
+ ],
+ "left": [
+  "Measuring Chatterbox on home's N150, which needs home itself; the plan is on issue 3661."
+ ],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 3661
+  }
+ ]
+}
