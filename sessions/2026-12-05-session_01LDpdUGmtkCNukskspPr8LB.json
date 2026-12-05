@@ -12,22 +12,33 @@
    "number": 1334
   }
  ],
- "did": "Fixed the deploy relay never answering. Home's deploy units built their tool in your own server checkout, which predated the relay, so every tick failed silently. Both units now run the tool as a Nix package built from the same server code the upgrade installs, built once by home's nightly upgrade, with no build on a tick or a deploy and nothing asked of you. It is built to recover from a crash, so a failed deploy can't loop, and an upgrade never stops a running deploy. It builds on your dotfiles' nixpkgs, checked on 26.05 and unstable.",
+ "did": "Home's deploy relay never reported because its unit built envctl in the owner's checkout, which the deploy never moves, so it ran a binary older than the relay itself. Now both of home's deploy units run envctl built by nix from the same commit as the module, once in the nightly upgrade, with nothing for the owner to pull or run. A test fails on the old units, CI builds envctl the way home will, and the docs say where the binary comes from.",
  "calls": [
   {
-   "title": "How home's deploy units get their tool",
+   "title": "Where home's deploy units get envctl",
    "options": [
-    "a Nix package from the server flake's own source",
-    "build it in main's release worktree on each run",
-    "fetch and build from origin/main in the unit"
+    "A nix package built from the server flake's own source",
+    "A build in main's release worktree on each run",
+    "A git fetch and a build from origin/main in the unit"
    ],
    "chose": 0,
-   "why": "The other two put a build on home's request path, and the relay needs the tool before it can know main's release; the package builds once per flake bump in the upgrade home already runs. Recorded as C1730.",
-   "undo": "Put back a build step in the units, in the release worktree, never the checkout."
+   "why": "It is the only one with no build on a deploy or a relay tick and no new process, and the binary is always the commit the module came from. The cost is that an envctl change reaches home when dotfiles' server input is bumped, not with main's release. Recorded as C1730.",
+   "undo": "Put back a build step in the units, in the release worktree rather than the checkout, and drop the package and its assertion from the flake's module."
+  },
+  {
+   "title": "Which cargo profile home's envctl is built with",
+   "options": [
+    "The dev profile, which unwinds on a panic",
+    "The release profile, which aborts on a panic"
+   ],
+   "chose": 0,
+   "why": "The on-demand deploy catches a crash to record it and clear its marker; aborting would leave the marker and the path unit would loop the deploy. Dev is also what make envctl always built.",
+   "undo": "Set buildType back to release in nix/envctl and drop CARGO_PROFILE_DEV_PANIC, after giving the deploy another crash guard."
   }
  ],
  "left": [
-  "The relay still has no alert when it stops running: server#1326, gap 3."
+  "A staleness alert on the relay's last tick: it needs envctl, file_host metrics and alert rules, so it stays with server#1326; a stopped timer or uninstalled unit is still silent until then.",
+  "Confirming on home that the relay reports: that waits on dotfiles#71 and the next nightly upgrade."
  ],
  "waits": []
 }
