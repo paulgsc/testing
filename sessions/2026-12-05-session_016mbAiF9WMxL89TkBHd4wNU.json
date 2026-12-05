@@ -1,0 +1,43 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_016mbAiF9WMxL89TkBHd4wNU",
+ "ended": "2026-12-05",
+ "epics": [
+  "JOBS"
+ ],
+ "pulls": [
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1943
+  },
+  {
+   "repo": "server",
+   "kind": "pr",
+   "number": 431
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1945
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1955
+  }
+ ],
+ "did": "In October the Jobs routine learned to draft each pick's application from the posting's own form (Greenhouse, Ashby, Lever): a cover letter, the questions and a pay ask, held by the checker. Home holds the phone's fit-note event, the phone records fit notes, a faster-whisper transcriber hears them in the run, and the digest shows redrafts. A fix got a Drive voice note into the run's container after the first real run under the queue missed one.",
+ "calls": [],
+ "left": [
+  "#1881 closes after one digest round trip with a fit note recorded on the phone.",
+  "Form-read drafts have not yet met a real Greenhouse, Ashby or Lever pick."
+ ],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 1881
+  }
+ ]
+}

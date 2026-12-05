@@ -1,0 +1,30 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUFeqZn4vQhjdFneRGq",
+ "ended": "2026-12-05",
+ "epics": [
+  "INTERVIEW-WEEK",
+  "RUST-ROUNDS"
+ ],
+ "pulls": [
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 3624
+  }
+ ],
+ "did": "The interview essay's scenes now fit the frame: its fit model is the essay-fit family's second case, sharing the card measure with the Rust essay's. Scenes step down to 0.65 of their size, then transcripts and scripts are clamped, and anything else is refused with the reason; Monday's finish refuses a question, company or role that can't fit. A ui-fit check draws 112 essays in the render image on every PR.",
+ "calls": [],
+ "left": [
+  "#3187: the Rust essay's answer scene still overflows on a long take; the clamp is ready for it.",
+  "Week 47's questions weren't checked against the frame; one too long even at the smallest size is refused for good.",
+  "The fit model measures snug text at 1.56 instead of 1.42, which errs safe."
+ ],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 3187
+  }
+ ]
+}
