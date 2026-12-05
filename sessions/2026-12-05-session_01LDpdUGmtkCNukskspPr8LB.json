@@ -1,0 +1,33 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUGmtkCNukskspPr8LB",
+ "ended": "2026-12-05",
+ "epics": [
+  "RELEASE"
+ ],
+ "pulls": [
+  {
+   "repo": "server",
+   "kind": "pr",
+   "number": 1334
+  }
+ ],
+ "did": "Fixed the deploy relay never answering. Home's deploy units built their tool in your own server checkout, which predated the relay, so every tick failed silently. Both units now run the tool as a Nix package built from the same server code the upgrade installs, built once by home's nightly upgrade, with no build on a tick or a deploy and nothing asked of you. It is built to recover from a crash, so a failed deploy can't loop, and an upgrade never stops a running deploy. It builds on your dotfiles' nixpkgs, checked on 26.05 and unstable.",
+ "calls": [
+  {
+   "title": "How home's deploy units get their tool",
+   "options": [
+    "a Nix package from the server flake's own source",
+    "build it in main's release worktree on each run",
+    "fetch and build from origin/main in the unit"
+   ],
+   "chose": 0,
+   "why": "The other two put a build on home's request path, and the relay needs the tool before it can know main's release; the package builds once per flake bump in the upgrade home already runs. Recorded as C1730.",
+   "undo": "Put back a build step in the units, in the release worktree, never the checkout."
+  }
+ ],
+ "left": [
+  "The relay still has no alert when it stops running: server#1326, gap 3."
+ ],
+ "waits": []
+}
