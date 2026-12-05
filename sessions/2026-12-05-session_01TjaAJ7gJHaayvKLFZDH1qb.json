@@ -1,0 +1,36 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01TjaAJ7gJHaayvKLFZDH1qb",
+ "ended": "2026-12-05",
+ "epics": [
+  "SOME-CENSOR"
+ ],
+ "pulls": [
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1967
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1968
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1969
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1970
+  }
+ ],
+ "did": "In October some-censor gained three fixed modes (Strict, Standard, Open) in its content script, Open's face shown at three seconds and hideable again, autoplay Skip to the next admitted Up next video, and a popup, menus and settings page of mode cards with all their words in one table. The design came from a prototype the owner reviewed: mode cards picked whole, with no per-setting knobs. With Codex at its quota, fresh-context review agents covered each head.",
+ "calls": [],
+ "left": [
+  "The plate residuals (#1888) and #1389 parts 4.1 and 4.3, both already on their issues."
+ ],
+ "waits": []
+}
