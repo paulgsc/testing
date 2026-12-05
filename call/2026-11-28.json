@@ -1,0 +1,2872 @@
+{
+  "schema": "some-ui.call-week/1",
+  "template": {
+    "id": "conference-call",
+    "version": 5
+  },
+  "week": {
+    "from": "2026-11-28",
+    "to": "2026-12-04"
+  },
+  "read": {
+    "some-ui": "4d8d9285a20878b07859564e473d179b547d9f14",
+    "server": "acdde78878b2b6721de7ec7a5398c524b78fd2d9"
+  },
+  "open": {
+    "said": "This is the weekly call for November twenty-eighth to December fourth. Sixty-five pull requests merged across both repositories; fifty-six of them are heard here, sixteen of those home's release moving forward, and three fixed a defect. It was a week of home's database getting a running backup after a deploy rolled back, your one-job rule splitting the nine biggest files, and a sweep that closed thirty-five old epics on your word."
+  },
+  "board": {
+    "said": "Sixty-two items are open on your ledger. Twenty-six wait on you to decide, and fifty-one steps across them are yours. Sixteen are filed as asks, and you'll hear them at the end. Two small tracks, long commands showing their progress and checking the server's priority sweep, are left off the board to fit.",
+    "rows": [
+      {
+        "ledger": "from-reflection-issues",
+        "title": "What your study reflections asked for",
+        "status": "decide",
+        "waitsOnYou": 7
+      },
+      {
+        "ledger": "drift-some-ui",
+        "title": "some-ui: one owner and a guard per concern",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "home-first",
+        "title": "Home is mine",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "server-config-declared-once",
+        "title": "Server config, declared once",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "talk",
+        "title": "A session is a conversation",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "censor-music-mix",
+        "title": "YouTube radio under some-censor",
+        "status": "decide",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "herd",
+        "title": "A pull no longer storms home",
+        "status": "decide",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "kplay",
+        "title": "Korean in one drama world",
+        "status": "decide",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "amo-gate",
+        "title": "Releases go out when you send them",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "assurance",
+        "title": "Every promise, with its evidence",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "censor-plate-gaps",
+        "title": "some-censor's gaps",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "engagement",
+        "title": "Every pipeline says whether you use it",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "home-capacity-sim",
+        "title": "Buy the second box on data",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "home-deploy",
+        "title": "Home keeps itself current",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "jobs-friction",
+        "title": "Jobs in five minutes, on the move",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "jobs-run-never-silent",
+        "title": "Jobs says what the morning run did",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "layers",
+        "title": "One translation per fact",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "mailbox-push",
+        "title": "The mailbox rings home",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "mochi-quiz",
+        "title": "Mochi's quiz",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "pdgame",
+        "title": "Playoff Delta as a weekly pick-em",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "rust-rounds",
+        "title": "Rust Rounds",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "sl-popup-blank",
+        "title": "Suspender Ledger's popup",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "transcribe-on-home",
+        "title": "Voice notes transcribed on home",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "heard",
+        "title": "Home judges every transcript",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "playoff-delta-maths",
+        "title": "Playoff Delta as questions and answers",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "storage-trajectory",
+        "title": "How fast home's storage grows",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "drift-server",
+        "title": "Server: one owner and a guard per concern",
+        "status": "doing",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "env-secrets-set-once",
+        "title": "Env as encrypted constants",
+        "status": "doing",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "episodes-redesign",
+        "title": "Episodes redesigned",
+        "status": "doing",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "explain",
+        "title": "Ask for a video essay on anything",
+        "status": "doing",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "snips",
+        "title": "Real screenshots in the essays",
+        "status": "doing",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "administration",
+        "title": "Administration from the web app",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "assets",
+        "title": "Generated files live on home",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "conserve",
+        "title": "Every failure on home is counted",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "feed",
+        "title": "My feed",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "gesture-pager",
+        "title": "Paged cards swipe the same way",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "home-lane",
+        "title": "Home's heavy work takes turns",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "host",
+        "title": "Conversation essays and the cast",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "korean-on-home",
+        "title": "Korean on home",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "my-data",
+        "title": "My data: see and delete what you keep",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "public-landing",
+        "title": "The public site's front door",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "release-set",
+        "title": "Home deploys one release",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "runtime-checks",
+        "title": "Know it works while it runs",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "settings-no-silent-caps",
+        "title": "Settings: no silent caps",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "take-conveyor",
+        "title": "Studio takes on a conveyor",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "takes-redesign",
+        "title": "Takes redesigned",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "voice-kit",
+        "title": "One way to record your voice",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "walkthroughs",
+        "title": "Walkthrough videos of the phone app",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "interview-week",
+        "title": "Interview week",
+        "status": "open",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "nfl-fan-reaction",
+        "title": "Game Week Bites",
+        "status": "open",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "polish",
+        "title": "A redesign of the phone's look",
+        "status": "open",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "card-links",
+        "title": "A card that opens something looks it",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "hangul-pen",
+        "title": "Hangul with the S Pen",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "jobs-scout-readable",
+        "title": "A scout the morning run can read",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "jobs-script",
+        "title": "Jobs search as a desk script",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "leetype-mailbox",
+        "title": "LeetType through the mailbox",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "longitudinal-vlogs",
+        "title": "Longitudinal vlogs",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "prepare-finish",
+        "title": "Routines as prepare, write, finish",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "routine-levers",
+        "title": "The model fills a schema, never judges",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "session-desk-code",
+        "title": "Code carries the Session Desk's bookkeeping",
+        "status": "open",
+        "waitsOnYou": 0
+      }
+    ]
+  },
+  "moved": [
+    {
+      "id": "m-quiz",
+      "tag": "QUIZ",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3620
+      },
+      "said": "Mochi's quiz is a new epic: a conversation essay that tests your picture of the system against the code. Its question bank is drafted, thirty-two rounds on steady state, the database and caching, and the plan is that each game piece is one more case of what the essays already have. Nothing is built or rendered until you sharpen the bank and answer its five game questions.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3622
+        }
+      ],
+      "next": [
+        "You sharpen the bank and answer the five game questions",
+        "You record one take per round, cold",
+        "Tin Bird's turns, then the podcast version"
+      ]
+    },
+    {
+      "id": "m-drift",
+      "tag": "DRIFT",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2108
+      },
+      "said": "The drift epic was re-measured on November twenty-ninth, and you answered its calls: split all nine big files in an order Claude picks, close what's done, generate the app's types, and do the governance diet now. All nine splits and the epic sweep landed this week. The snapshot stores, which nearly tripled, got one owner and a count.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3623
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3626
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3634
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3619
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3627
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3628
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3629
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3635
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3637
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3638
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3639
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3640
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3642
+        }
+      ],
+      "next": [
+        "The governance diet, as one pull request you review",
+        "A bucket of small fixes, and the one snapshot copy",
+        "Six idle pull requests in the triage still wait on your verdict"
+      ]
+    },
+    {
+      "id": "m-drift-server",
+      "tag": "DRIFT",
+      "epic": {
+        "repo": "server",
+        "kind": "issue",
+        "number": 481
+      },
+      "said": "After your deploy of release one hundred and ninety-one, eight server changes landed: the nudge keeps its history, the renders intake runs as its own job, the app's types come from the server, and one toolchain pin. You decided four things on November twenty-ninth, and all four are built or under way.",
+      "landed": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1287
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1289
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1291
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1308
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1293
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1298
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1309
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1300
+        }
+      ],
+      "next": [
+        "One clock for stored times",
+        "More jobs leave the main server: essays, previews, the reconciler, the game feed",
+        "On home after the next deploy, check the renders intake reads healthy",
+        "Still yours: migration collisions, the nudge's other history calls, and rebuilt tables"
+      ]
+    },
+    {
+      "id": "m-gwb",
+      "tag": "GWB",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2074
+      },
+      "said": "Game Week Bites' engine reads kicks and returns better, and the moments contract and the essay template landed before this week. Two sessions are now building the claims version on the phone and on the server, on branches the coordinator will bundle.",
+      "landed": [],
+      "next": [
+        "Claims version three on the phone and the server",
+        "Your two folder asks and the default-unit ask"
+      ]
+    },
+    {
+      "id": "m-my-data",
+      "tag": "MY-DATA",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2473
+      },
+      "said": "My data's epic closed: all ten stories landed, and My data is live in the phone's Settings, where every row plays and says what it is.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-wheel",
+      "tag": "WHEEL",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3003
+      },
+      "said": "The recon of where we were rebuilding a video editor closed: it landed on November fourteenth, and its next step, marking the exact scenes of an essay that are off, lives on in the Explain track.",
+      "landed": [],
+      "next": [
+        "Marking an essay's scenes, when that sprint starts"
+      ]
+    },
+    {
+      "id": "m-pd-asks",
+      "tag": "PD-ASKS",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2877
+      },
+      "said": "Playoff Delta as questions and answers closed as superseded: the game moved to the weekly pick-em, and the voices moved to the conversation essays.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-1825",
+      "tag": "CONFIG",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1825
+      },
+      "said": "Config drift closed; its open stories and held-back upgrades moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "Its stories, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-1778",
+      "tag": "AMO",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1778
+      },
+      "said": "some-censor's AMO readiness closed; three live stories moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "Its three stories, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-1649",
+      "tag": "HOSTS",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1649
+      },
+      "said": "The two hosts epic closed; its live stories, including the web app's good-citizen doc, moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "Its stories, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-1615",
+      "tag": "CI-ARCH",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1615
+      },
+      "said": "The CI architecture epic closed with seven of its eleven stories landed; the rest moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "Turbo's cache in place of hand-made ones, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-1444",
+      "tag": "BLD-A",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1444
+      },
+      "said": "The build budget epic closed as done.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-1346",
+      "tag": "TSC-CI",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1346
+      },
+      "said": "The CI reachability epic closed; its four live stories, like some-censor's tests running in no CI job, moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "Its four stories, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-1298",
+      "tag": "MOB-TOPIK",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1298
+      },
+      "said": "TOPIK's mobile redesign closed as superseded: the phone already gets its own handheld lesson.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-1203",
+      "tag": "LTY-HOIST",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1203
+      },
+      "said": "LeetType's corpus epic closed as superseded by LeetType through the mailbox.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-1202",
+      "tag": "LTY-LEDGER",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1202
+      },
+      "said": "LeetType's progression epic closed as done.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-1035",
+      "tag": "PRE",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 1035
+      },
+      "said": "The epic on routes the client names that the server lacks closed; its one remaining guard moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "One lint guard, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-754",
+      "tag": "KERNEL",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 754
+      },
+      "said": "The web app's shared-kernel epic closed as superseded; its last step no longer qualifies.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-685",
+      "tag": "FILTER",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 685
+      },
+      "said": "some-filter on transport closed; retiring its old control flow moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "Its last story, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-549",
+      "tag": "UTL-CUTOVER",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 549
+      },
+      "said": "The utils cutover closed as done: the old utils package is gone.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-548",
+      "tag": "UTL-SHARED",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 548
+      },
+      "said": "The shared hooks audit closed as superseded.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-542",
+      "tag": "UTL-DEHOIST",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 542
+      },
+      "said": "The utils de-hoist closed as superseded by earlier deletes.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-536",
+      "tag": "UTL-HOIST",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 536
+      },
+      "said": "The utils hoist closed as superseded; its census says where each piece went.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-466",
+      "tag": "PLAN",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 466
+      },
+      "said": "A stale plan for some-drama's source session closed; it never started.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-464",
+      "tag": "DRM-AMO",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 464
+      },
+      "said": "some-drama's AMO epic closed; its move to the new manifest version went under the drift epic.",
+      "landed": [],
+      "next": [
+        "The manifest move, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-436",
+      "tag": "DRM-STORY",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 436
+      },
+      "said": "some-drama's Storybook epic closed as superseded: Storybook was retired.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-410",
+      "tag": "SUSPEND",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 410
+      },
+      "said": "The suspend pipeline epic closed; removing its debug tracing moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "Its last story, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-363",
+      "tag": "PLAN",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 363
+      },
+      "said": "A stale plan for a session graph closed; it never started.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-357",
+      "tag": "CMN-UTILS",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 357
+      },
+      "said": "A stale plan for a utility encyclopedia closed; it never started.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-329",
+      "tag": "DOCS",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 329
+      },
+      "said": "The workspace documentation epic closed: the epics and your ledger now do that job.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-310",
+      "tag": "AMO",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 310
+      },
+      "said": "A stale plan for extension hardening closed; it never started.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-294",
+      "tag": "CI-SB",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 294
+      },
+      "said": "The Storybook rebuild epic closed as superseded: Storybook was retired.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-273",
+      "tag": "CMN-LINT",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 273
+      },
+      "said": "The shared lint epic closed; its per-workspace sweep moved under the drift epic.",
+      "landed": [],
+      "next": [
+        "The lint sweep, under the drift epic"
+      ]
+    },
+    {
+      "id": "m-sweep-272",
+      "tag": "CMN-COEXIST",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 272
+      },
+      "said": "The coexistence epic closed: the extensions' resource lifetimes replaced it.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-246",
+      "tag": "SL-BUILD",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 246
+      },
+      "said": "Suspender Ledger's build epic closed as done: the extension ships from it.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-245",
+      "tag": "SL-UI",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 245
+      },
+      "said": "Suspender Ledger's popup and options epic closed as done.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-244",
+      "tag": "SL-PORT",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 244
+      },
+      "said": "Suspender Ledger's TypeScript port closed as done.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-243",
+      "tag": "SL-LICENSE",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 243
+      },
+      "said": "Suspender Ledger's licence epic closed as done.",
+      "landed": [],
+      "next": []
+    },
+    {
+      "id": "m-sweep-242",
+      "tag": "SL-SCAFFOLD",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 242
+      },
+      "said": "Suspender Ledger's scaffold epic closed as done.",
+      "landed": [],
+      "next": []
+    }
+  ],
+  "done": [
+    {
+      "id": "d-backup",
+      "title": "Home's database is backed up as it runs, and migrations take their own step",
+      "said": "Home's deploy rolled back on November twenty-eighth because the server copied its whole database before it would serve. Now a backup copies the database to home's own disk every second, and migrations run as a step of their own, only once that backup has caught up. The first deploy of it took home down for about sixteen minutes, so the deploy now runs the migration step on its own first, while the old server keeps serving. Release one hundred and ninety-one went out with it.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277,
+          "title": "Litestream backs the database up, and migrating is its own step"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3625,
+          "title": "The promises ledger names the backup and the migration as jobs of their own",
+          "change": "story"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1303,
+          "title": "The deploy runs the migration step alone first"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3630,
+          "title": "The promises ledger says the deploy migrates first",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-slack",
+      "title": "Slack goes red less, and how often is now a promise",
+      "said": "The red in Slack came from a telemetry address home's server was given that nothing answers. You removed that line, and home now refuses any such address before it starts, so it can't come back quietly. A new promise says Slack is red less than one percent of the time over thirty days, and home keeps thirty-two days of metrics to measure it.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1283,
+          "title": "Home's server states the telemetry address as unset"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1284,
+          "title": "Home refuses a telemetry address no service answers to"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1286,
+          "title": "Slack is red less than one percent of thirty days, SR1"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3632,
+          "title": "The promises ledger carries SR1",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-cards-essay",
+      "title": "A remade cards essay lets the old one go",
+      "said": "A cards essay that could never render, because its pictures expired, is now written again under a new day, and home lets the older one of the same name go with a receipt, as you said. A video already made is never lost to it.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1288,
+          "title": "A later essay of its name replaces one not made"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3636,
+          "title": "The promises ledger carries CE1",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-keep-history",
+      "title": "The study nudge keeps its whole history",
+      "said": "As you said, stop deleting and keep all: the study nudge no longer sweeps old outcomes and old nudges away by age. What it recommends still looks only at the last year, so nothing changes on screen. The list of places that still discard now names the fast-track marks too.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1291,
+          "title": "The nudge keeps every row of its history"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1308,
+          "title": "The history test says what it proves now"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3633,
+          "title": "The promises ledger says the nudge keeps its history",
+          "change": "story"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1287,
+          "title": "The discard list names the fast-track marks",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-one-job",
+      "title": "One job per file, one job per process",
+      "said": "Your standing rule, no god file and no god process, is written down, and the nine big files it named were split, each by the jobs it held: the voice copy on the phone, Studio's machine and its screens, the mailbox's core, home's link, the Jobs model, the Rust essay, the render command and the build rules. On the server, the renders intake left the main server as the first job that runs alone. Nothing changes on screen; each piece is easier to change on its own.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3619,
+          "title": "One job per file, one job per process: the owner's standing rule",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3627,
+          "title": "The voice copy splits by job",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3628,
+          "title": "Studio's machine splits by job",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3629,
+          "title": "The mailbox's core splits by job",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3635,
+          "title": "Studio's screens split, one file per screen",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3637,
+          "title": "Home's link splits out its readers and its contract",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3638,
+          "title": "The Jobs model splits by job",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3639,
+          "title": "The Rust essay splits by job",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3640,
+          "title": "The render command splits by job",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3642,
+          "title": "The build rules keep the path rules; the builds join their profiles",
+          "change": "story"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1293,
+          "title": "The renders intake leaves the main server as its own job"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1289,
+          "title": "Fifteen server modules narrowed, so unused code shows"
+        }
+      ]
+    },
+    {
+      "id": "d-drift",
+      "title": "Your drift calls, and the types the app shares with home",
+      "said": "Your answers on the drift epic landed: the nine done or superseded epics and twenty-six more were closed, some-censor keeps its own kernel and says so, and a single listener kit replaces the hand-written ones. The phone app's types for what home sends now come from the server's own code with every route change, as you chose. The server also builds on one pinned toolchain, held by a check.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3623,
+          "title": "One listener set for the app's stores, and a count of the rest",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3626,
+          "title": "Your drift calls, some-censor's README and small fixes",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3634,
+          "title": "The server's jobs call, and the route sync takes the generated types",
+          "change": "story"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1298,
+          "title": "The server prints the app's types for what it sends"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1309,
+          "title": "The route snapshot hands the app those types"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1300,
+          "title": "One toolchain pin, held by a check"
+        }
+      ]
+    },
+    {
+      "id": "d-essays",
+      "title": "The interview essay fits its frame, and Mochi's quiz has a plan",
+      "said": "The interview essay's words now always fit their scenes: they shrink a little first, and a long answer is cut to what fits, so week forty-seven's essay can render. Mochi's quiz has its plan: each game piece is one more case of what the essays already have.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3624,
+          "title": "The interview essay's scenes fit the frame, EF2",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3622,
+          "title": "Mochi's quiz, as members of what exists",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-tests",
+      "title": "Two flaky test sets made steady",
+      "said": "Studio's tests that leave mid-take now wait for the take to be kept, not a fixed few milliseconds, and the minute-long take tests tick once a second instead of ten times. Both failed now and then on a busy runner.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3641,
+          "title": "Studio's mid-take tests wait on the keep",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3645,
+          "title": "The minute-long take tests tick once a second",
+          "change": "defect"
+        }
+      ]
+    },
+    {
+      "id": "d-deps",
+      "title": "Every security alert closed, and the tools moved forward",
+      "said": "Every open dependency update landed and all twenty-five security alerts closed. Playwright moved to version one sixty-five point one with a render image to match, which is the first step of your Playwright ask; the second, proving the videos on home, is yours. Tailwind moved forward too.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3647,
+          "title": "Security floors for tar, rimraf, cross-spawn, terser and node-forge",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3648,
+          "title": "Playwright 1.65.1, with the matching render image",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3650,
+          "title": "Tailwind 4.3.5",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-video-notes",
+      "title": "Notes on a video, talked over on the phone",
+      "said": "You can now load a video a session made onto the phone, watch it full screen or pinched to zoom, and speak a note at any moment, tagged if you like. A strip on the timeline shows your notes, and one tap hands them all over as one zip. Nothing goes home. It reaches you with the next phone build.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3649,
+          "title": "Notes on a video file, talked over on the phone and downloaded as one zip",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-release",
+      "title": "Home's release moved forward, a step at a time",
+      "said": "Home's release was formed again sixteen times as the week's server changes merged, so each deploy you run brings everything before it. Release one hundred and ninety-one, with the backup, is the one you deployed this week.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1290,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1292,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1295,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1296,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1297,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1307,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1310,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1311,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1312,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1313,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1314,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1315,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1316,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1317,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1318,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1319,
+          "title": "Home's next release"
+        }
+      ]
+    }
+  ],
+  "gray": [
+    {
+      "id": "g-ef2",
+      "title": "The interview essay's words fit their scenes",
+      "said": "EF2 holds that every scene of the interview essay with words of its own fits its frame, whatever the length of the words, the scene's size or the fonts home has. It shares the length question with the earlier promise for the other essays.",
+      "promise": "EF2",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3624
+        }
+      ]
+    },
+    {
+      "id": "g-sbk1",
+      "title": "Studio's mid-take tests wait for the keep",
+      "said": "SBK1 holds that Studio's tests which leave in the middle of a take pass however the keep and the check are ordered, and however loaded the test runner is.",
+      "promise": "SBK1",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3641
+        }
+      ]
+    },
+    {
+      "id": "g-sbt1",
+      "title": "Long take tests don't depend on a fast runner",
+      "said": "SBT1 widens that to every test of a long take, in Studio, the takes desk and Rust Rounds: they pass on a busy runner too.",
+      "promise": "SBT1",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3645
+        }
+      ]
+    },
+    {
+      "id": "g-sr1",
+      "title": "Slack is red less than one percent of the time",
+      "said": "SR1 holds that over any thirty days, Slack shows red less than one percent of the time, counting every alert and the error events, and an alert speaks when the budget is spent.",
+      "promise": "SR1",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1286
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3632
+        }
+      ]
+    },
+    {
+      "id": "g-ce1",
+      "title": "A later cards essay lets the older go",
+      "said": "CE1 now holds that once home has a later cards essay of the same name, the older one not yet made is let go with a receipt, and a video already made is kept.",
+      "promise": "CE1",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1288
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3636
+        }
+      ]
+    }
+  ],
+  "mine": [
+    {
+      "id": "c-c1621",
+      "title": "What counts as the backup before a migration",
+      "said": "Claude's call alone. Before migrating, home waits until the backup has caught up and sealed a point it can really restore to, then holds that point fixed. Catching up alone wasn't enough: a point that isn't sealed is gone five minutes later.",
+      "options": [
+        "Wait for a sealed point the backup can restore",
+        "Wait only for the backup to catch up",
+        "Keep every point the backup ever took",
+        "Read the backup's own metrics"
+      ],
+      "chose": 0,
+      "why": "You chose Litestream, but not which of its positions counts as the backup being taken.",
+      "undo": "Swap in another way of reading the backup's position; a migration still needs a point it can restore, or it refuses.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277
+        }
+      ]
+    },
+    {
+      "id": "c-c1622",
+      "title": "How the migration step is told its backup",
+      "said": "Claude's call alone. The migration step must be told by name which backup it has, the live replica or a full copy for a developer's database, and refuses if told neither or both. A missing setting can never quietly fall back to a weaker backup.",
+      "options": [
+        "Two named switches, refusing neither or both",
+        "A setting whose absence means a copy",
+        "No copy at all for a developer's database",
+        "Run the backup service on a developer's machine too"
+      ],
+      "chose": 0,
+      "why": "Your rule asks for a backup on every migrating run, and a developer's database has no replica.",
+      "undo": "Drop the copy switch and the developer's migrate line.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277
+        }
+      ]
+    },
+    {
+      "id": "c-c1623",
+      "title": "How long the backup keeps old snapshots",
+      "said": "Claude's call, and you agreed on November twenty-eighth. The backup takes a whole snapshot a day and keeps three days of them, so a bad migration can be undone for three days.",
+      "options": [
+        "A snapshot a day, kept three days",
+        "Kept seven days",
+        "Kept thirty days",
+        "Litestream's default, one day"
+      ],
+      "chose": 0,
+      "why": "How long an old state stays restorable, and how long a deleted account's rows stay in a backup, are about your record.",
+      "undo": "Set the two numbers in the backup's config to yours.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277
+        }
+      ]
+    },
+    {
+      "id": "c-c1624",
+      "title": "How long the server gets to start",
+      "said": "Claude's call alone. With the copy and the migrations gone from its start, the server now gets two minutes to come up, and the deploy waits three before rolling back. No start time had been measured, so these are a margin, not a fit.",
+      "options": [
+        "Two minutes, and a three-minute deploy gate",
+        "Keep five and six minutes",
+        "Docker's default and a one-minute gate"
+      ],
+      "chose": 0,
+      "why": "You rejected raising the window, and nothing measured how far to lower it.",
+      "undo": "Put back five minutes and six.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277
+        }
+      ]
+    },
+    {
+      "id": "c-c1625",
+      "title": "The backup's disk work beside what you're using",
+      "said": "Claude's call, and you agreed on November twenty-ninth. The backup runs on its own clock, outside home's one-at-a-time lane, since a backup that waits for room may never be taken, but it gets half a core and the lowest disk priority, so it gives way to you.",
+      "options": [
+        "Write it down as upkeep, with the lowest disk weight",
+        "Write it down only",
+        "A longer snapshot interval",
+        "Put the backup in the lane"
+      ],
+      "chose": 0,
+      "why": "Home's rules say batch work takes turns; the backup is a protected service, and no rule said why its clock was allowed.",
+      "undo": "Drop the disk weight and the paragraph that allows it.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277
+        }
+      ]
+    },
+    {
+      "id": "c-c1626",
+      "title": "How a deploy runs the migration step",
+      "said": "Claude's call alone, moving your Litestream call. The first deploy of release one hundred and ninety-one had home down sixteen minutes, because the server was stopped while the step waited for the backup. Now the deploy runs the step alone first, judged by how it exits, while the old server keeps serving.",
+      "options": [
+        "Run the step alone first, judged by how it exits",
+        "Lift the backup's limits for its first copy",
+        "Wait longer as the database grows",
+        "Keep the order and accept the downtime"
+      ],
+      "chose": 0,
+      "why": "Each option trades a slower deploy, downtime, or the backup taking from your interactive work.",
+      "undo": "Drop the step-alone run from the deploy.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1303
+        }
+      ]
+    },
+    {
+      "id": "c-c1640",
+      "title": "Mochi's quiz is built from what exists",
+      "said": "Claude's call alone. Each piece of Mochi's quiz, the rounds, the score, the buzz and the lightning, is one more case of something the essays already have. The score is worked out from the outcomes, never stored.",
+      "options": [
+        "New cases of what exists",
+        "A quiz module of its own",
+        "A self-hosted quiz engine on home",
+        "A hosted game-show tool"
+      ],
+      "chose": 0,
+      "why": "You asked for lives, strikes, a buzz and lightning, and each could have been a module of its own.",
+      "undo": "Remove the quiz's cases and its records.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3620
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3621
+        }
+      ]
+    },
+    {
+      "id": "c-c1641",
+      "title": "The Slack promise's window",
+      "said": "Claude's call alone. You said no red Slack ninety-nine percent of the time but named no window, so it's thirty days, and home now keeps thirty-two days of metrics, still capped at ten gigabytes.",
+      "options": [
+        "Thirty days, keeping thirty-two",
+        "Seven days, as the error budget does",
+        "Thirty days from a sample in home's database"
+      ],
+      "chose": 0,
+      "why": "A shorter window forgives a bad week sooner; you'd notice either in how often the budget alert speaks.",
+      "undo": "Set the window and the metrics' keep back to seven days.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1286
+        }
+      ]
+    },
+    {
+      "id": "c-c1643",
+      "title": "Which older cards essays are let go",
+      "said": "Claude's call alone, reading your new key, retire old. Once home has a later essay of a name, any older one with no video is let go with a receipt, whatever went wrong with it; one being rendered, with a link, or with a video is kept.",
+      "options": [
+        "Any older essay with no video",
+        "Only one refused for expired pictures",
+        "Let go by hand in Studio"
+      ],
+      "chose": 0,
+      "why": "Your words named the old essay, not why it failed; you'd notice if you wanted both.",
+      "undo": "Narrow it to essays refused for expired pictures.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1288
+        }
+      ]
+    },
+    {
+      "id": "c-c1653",
+      "title": "A long answer in the interview essay",
+      "said": "Claude's call alone. A scene's words shrink to about two thirds of their size at most, then a long transcript is cut to what fits, so week forty-seven's essay renders. Paging it instead stays open.",
+      "options": [
+        "Shrink, then cut what can't be shortened",
+        "Page a long transcript",
+        "Refuse an essay that doesn't fit",
+        "Cut at full size"
+      ],
+      "chose": 0,
+      "why": "How a long take reads on screen is yours to notice, and the Rust essay left this choice open.",
+      "undo": "Stop the shrink and the cut, or page the scenes.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3624
+        }
+      ]
+    },
+    {
+      "id": "c-c1661",
+      "title": "The order of the big file splits",
+      "said": "Claude's call alone. You said split all and pick the order. The most-changed went first, the voice copy, then Studio's machine, then the mailbox, which deploys a Worker; the build rules went last.",
+      "options": [
+        "Most changed first, the mailbox third",
+        "Largest first",
+        "The mailbox first"
+      ],
+      "chose": 0,
+      "why": "The order decides which split lands while its file still changes fast.",
+      "undo": "Reorder any split not made; all nine have landed.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2108
+        }
+      ]
+    },
+    {
+      "id": "c-c1669",
+      "title": "The nudge still ranks by the last year",
+      "said": "Claude's call alone. Now every outcome is kept, but what the nudge recommends and what the stats show still read only the last year, so nothing changes on screen.",
+      "options": [
+        "Read the last year",
+        "Count all time"
+      ],
+      "chose": 0,
+      "why": "Your words decided what is stored, not how it is ranked.",
+      "undo": "Drop the one-year window from the reads.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1291
+        }
+      ]
+    },
+    {
+      "id": "c-c1671",
+      "title": "Video notes are a case of episode feedback",
+      "said": "Claude's call, and you agreed on December third. Notes on a video file reuse episode feedback's draft, categories and spoken takes, with the phone's own video player, rather than a new module or an outside annotation player.",
+      "options": [
+        "A new case of episode feedback",
+        "A video annotation module of its own",
+        "An open-source annotation player",
+        "Send the notes home"
+      ],
+      "chose": 0,
+      "why": "Whether it's a new tool or a case of one you have was the session's to find.",
+      "undo": "Remove the video notes screen and its pieces.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3649
+        }
+      ]
+    },
+    {
+      "id": "c-c1672",
+      "title": "Video notes are scratch",
+      "said": "Claude's call, and you agreed on December third. One video at a time: loading another replaces the old one and its notes. Before that, if a note hasn't been downloaded, the screen offers to download them first.",
+      "options": [
+        "Scratch notes, with a download reminder",
+        "Keep each video's notes until you clear them",
+        "Replace with no reminder"
+      ],
+      "chose": 0,
+      "why": "It deletes what you said on the phone, which your record rule asks about first.",
+      "undo": "Keep earlier videos' notes beside the new one's.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3649
+        }
+      ]
+    },
+    {
+      "id": "c-c1673",
+      "title": "Pinch to zoom on the phone",
+      "said": "Claude's call alone. You asked for pinch to zoom, so the phone's gesture rule grew by one named place, beside the swipe and the pull; no screen carries gesture code of its own.",
+      "options": [
+        "A third named gesture",
+        "Gesture code in the video screen",
+        "Zoom by buttons only"
+      ],
+      "chose": 0,
+      "why": "The rule allowed only the swipe and the pull.",
+      "undo": "Remove the pinch and keep the zoom buttons.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3649
+        }
+      ]
+    },
+    {
+      "id": "c-collector",
+      "title": "Which telemetry addresses home refuses",
+      "said": "Claude's call alone. Home refuses a one-word telemetry address no container answers to, which is exactly what made Slack red, but still allows an outside collector.",
+      "options": [
+        "Refuse only a one-word address no container answers",
+        "Refuse every outside address",
+        "Warn only"
+      ],
+      "chose": 0,
+      "why": "Refusing more would block a hosted collector you might want.",
+      "undo": "Loosen or drop the check before start.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1284
+        }
+      ]
+    },
+    {
+      "id": "c-keep-video",
+      "title": "A retired cards essay's video is kept",
+      "said": "Claude's call alone. Letting an older essay go never costs a video already made; only a deleted take removes its essay whole.",
+      "options": [
+        "Keep any video a retired essay has",
+        "Let the video go with its essay"
+      ],
+      "chose": 0,
+      "why": "A receipt written in a race must not cost a finished video.",
+      "undo": "Let the tidy remove a retired essay's video too.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1288
+        }
+      ]
+    },
+    {
+      "id": "c-ts-rs",
+      "title": "The tool that makes the app's types",
+      "said": "Claude's call alone. You said generate the app's types and left the tool to a reach. It's ts-rs, which writes TypeScript straight from the server's types, behind a switch no shipped build turns on.",
+      "options": [
+        "ts-rs",
+        "schemars, through a JSON schema"
+      ],
+      "chose": 0,
+      "why": "Your call named the outcome, not the tool.",
+      "undo": "Swap the generator; the snapshot of types stays the same shape.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1298
+        }
+      ]
+    },
+    {
+      "id": "c-job-enum",
+      "title": "Jobs leaving the server run on its own image",
+      "said": "Claude's call alone. Each job that leaves the main server is one case of one closed list, runs on the same image, and gets a service of its own, so every job runs on the schema its migration applied.",
+      "options": [
+        "One list of jobs, same image, a service each",
+        "A separate image per job"
+      ],
+      "chose": 0,
+      "why": "You said move them all; how each runs alone was left open.",
+      "undo": "Give a job its own image, or put it back in the server's start.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1293
+        }
+      ]
+    },
+    {
+      "id": "c-tar8",
+      "title": "Forcing a newer tar past a security alert",
+      "said": "Claude's call alone. To close the tar alerts, the build forces tar eight past what Capacitor asks for. Capacitor only unpacks its own templates with it, and they came out the same.",
+      "options": [
+        "Force tar eight",
+        "Dismiss the alerts"
+      ],
+      "chose": 0,
+      "why": "A major version past a dependency's declared range trades risk for a closed alert.",
+      "undo": "Remove the override and dismiss the alerts.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3647
+        }
+      ]
+    }
+  ],
+  "asks": [
+    {
+      "id": "ask-3621",
+      "question": "Will you sharpen Mochi's quiz bank, and answer its five game questions?",
+      "said": "Filed this week, a checklist of three steps. First, sharpen the quiz's thirty-two rounds in the question bank, striking or adding any, and leave your answers empty, since you'll record them cold. Then answer the five game questions: who asks, whether partly counts, whether you answer cold, the rounds' order, and the thumbnail's look. Then say it's ready. A session waits on it, and it unblocks recording your takes, then the quiz's podcast version.",
+      "whyYours": "The questions are said in your character's voice, and what you want to be tested on is your call.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "recording your takes, then the quiz's podcast version"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "recommended": 0,
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3621
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3620
+        }
+      ]
+    },
+    {
+      "id": "ask-3450",
+      "question": "Should the Game Week essay's script go to home in the mailbox's existing brief folder, as the Rust Rounds and interview essays' do, or in a new cuts folder as first planned?",
+      "said": "Home could get the Game Week essay's script through the mailbox's existing brief folder, beside the other essays', or through a new cuts folder as you approved on October twenty-sixth. The recommendation is the existing folder: it works as built now.",
+      "whyYours": "You approved a new folder for the render pack on Oct 26; sending its successor through an existing one changes a shape you approved.",
+      "options": [
+        {
+          "says": "The existing brief folder, beside the other essays' scripts",
+          "unblocks": "home rendering the Game Week essay, as built now"
+        },
+        {
+          "says": "A new cuts folder of its own, as approved on Oct 26",
+          "unblocks": "the same, once the folder and its role are added to the mailbox"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2074
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2083
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3441
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3446",
+      "question": "Does the claims ledger's first version go ahead with eight measures (challenges won later) and claims worded as highest/lowest, above/below and rising/falling?",
+      "said": "The claims ledger's first version is ready with eight measures, and claims worded by direction: highest and lowest, above and below, rising and falling. Challenges won would wait for later. The recommendation is to go ahead as built; two sessions are building on it now.",
+      "whyYours": "The scenario list is released by your decision, and a released version never changes, so its first claims version is yours to approve.",
+      "options": [
+        {
+          "says": "Yes, as built: eight measures, worded by direction",
+          "unblocks": "the claims list on the phone and on home, then the writer's claims (#3041)"
+        },
+        {
+          "says": "Yes, but keep the wording best/worst and better/worse",
+          "unblocks": "the same, once both sides rename the sides; going for it on fourth down then takes only best/worst-free claims"
+        },
+        {
+          "says": "Wait until challenges won can be read, and ship nine",
+          "unblocks": "nothing until a challenge reader is tested on real games"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3041
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2074
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3444",
+      "question": "Do these 14 phrases go on your phrase shelf?",
+      "said": "A session wrote fourteen seed phrases for your phrase shelf, and a phrase goes on the shelf only once you accept it. The recommendation is to accept all fourteen.",
+      "whyYours": "The story says a phrase is on the shelf only once you accept it; a session wrote these.",
+      "options": [
+        {
+          "says": "Accept all 14",
+          "unblocks": "the seed shelf, as accepted"
+        },
+        {
+          "says": "Accept some, and name the ones to drop",
+          "unblocks": "the ones you keep"
+        },
+        {
+          "says": "Drop the seed, and grow the shelf from your own hunches",
+          "unblocks": "nothing yet; the shelf starts empty"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2849
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2852
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3441",
+      "question": "Should home's weekly Game Week file go in the mailbox's existing index folder, or in a new folder of its own as first planned?",
+      "said": "Home's weekly Game Week file could go in the mailbox's existing index folder, kept as the latest only, or in a new folder of its own as you approved. It's the first time a game bite's words leave home. The recommendation is the existing folder.",
+      "whyYours": "You approved a new folder for it on Oct 26; using a different one changes a shape you approved, and it is the first time a game bite's words leave home.",
+      "options": [
+        {
+          "says": "The existing index folder, kept as the latest file only, like the Rust Rounds and interview essays",
+          "unblocks": "the Game Week essay's week file and its writer, as built now"
+        },
+        {
+          "says": "A new folder of its own, every week's file kept, as approved on Oct 26",
+          "unblocks": "the same, once the folder is added to the mailbox and the file is moved to it"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2074
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2082
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3433",
+      "question": "Will you deploy home and install the new APK, so the stuck video essays can render?",
+      "said": "A checklist of ten steps on home and your phone: remove the retired speech containers, deploy home, check the mailbox bell, approve and install the phone build, check the S21's networks, hear the stuck Rust Rounds takes again, record the Rust Rounds opening, and check the interview week and the essays rendered. You deployed release one hundred and ninety-one this week; the phone build would now also bring video notes.",
+      "whyYours": "Each step runs on home or on your phone, which no session can reach.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "the w47 and w48 video essays, the walkthroughs' next-screen counts, and the site pictures' next step (#3423)"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3070
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2231
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2931
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3411
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3423
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 787
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3431",
+      "question": "Will you start the Playwright 1.65.1 move and prove the compositions on home once it lands?",
+      "said": "A checklist of two steps. The first is done: a session moved Playwright to one sixty-five point one this week, with a render image to match. The second is yours: prove the videos on home once its render image is rebuilt, since the new browser draws its own bytes. It closes the move.",
+      "whyYours": "The proof runs on home's render service, which no session can reach.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "Playwright 1.65.1 for the e2e suites and the compositions, and closing #3231"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3231
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3362",
+      "question": "Do a bite's default unit and the two always-offered scenarios (the stakes, the pattern) match how you think about a game?",
+      "said": "Is a bite about the right unit by default, and are what's at stake and the pattern the right two scenarios to always offer? It's how you watch a game. The recommendation is to keep both as they are, which closes the story.",
+      "whyYours": "Which unit a moment is about, and what is always worth a bite, is how you watch a game: a preference, not a code question.",
+      "options": [
+        {
+          "says": "Yes, keep both as they are",
+          "unblocks": "Closing GWB18 (#3049) and its call"
+        },
+        {
+          "says": "The default units are right, but change which scenarios are always offered (say which)",
+          "unblocks": "A small server change to the always list, then GWB18 closes"
+        },
+        {
+          "says": "Change some default units (say which moments)",
+          "unblocks": "A server change to the defaults (it bumps the engine version), then GWB18 closes"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2074
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3049
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1083
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3308",
+      "question": "Should I clean the noisy video with Auphonic, or keep the footage on home?",
+      "said": "Cleaning a noisy recorded video could go to Auphonic now, which needs your account and sends your footage to a third party, or stay on home. Since then, the hiss removal you chose was built on home for your conversation takes. The recommendation on the ask is still to try Auphonic and say what it got wrong.",
+      "whyYours": "It needs your account, and it sends your footage to a third party.",
+      "options": [
+        {
+          "says": "Try Auphonic with the music bed as a ducked second track, and tell me what it got wrong",
+          "unblocks": "A clean video now, and the evidence any later build would rest on"
+        },
+        {
+          "says": "Keep the footage on home",
+          "unblocks": "Folding a denoiser into home's render, one worker session"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3307
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3197
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-2860",
+      "question": "Should Korean practice be set in one shared drama world, with every scene standing alone?",
+      "said": "Should Korean practice be set in one shared drama world, every scene standing alone like a sitcom? It decides how the drama feels to come back to, and it gates building and playing scenes. The recommendation is the shared world.",
+      "whyYours": "It decides what the drama is and how it feels to come back to: a product call about your own practice.",
+      "options": [
+        {
+          "says": "One shared world, every scene stands alone (a sitcom)",
+          "unblocks": "KP6 and KP8, which build and play scenes in it"
+        },
+        {
+          "says": "Each scene self-contained, with no shared cast, as today",
+          "unblocks": "KP6 without a bible; scenes don't share characters"
+        },
+        {
+          "says": "A series in order, with episodes that continue",
+          "unblocks": "KP6 with episodes, but sessions are no longer memoryless"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2849
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2855
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2857
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-2861",
+      "question": "May clips cut from shows, songs and podcasts be kept on home, for your practice only?",
+      "said": "May clips cut from shows, songs and podcasts be kept on home, for your practice only? It's about what risk you'll take with other people's work. Yes gives the richest native audio; no keeps to pointers, open recordings and ones made for you.",
+      "whyYours": "It's a question of what risk you're willing to take with other people's work, not a code call.",
+      "options": [
+        {
+          "says": "Yes, kept on home only, never shared or published",
+          "unblocks": "KP7's private cuts: the richest native audio, including drama delivery"
+        },
+        {
+          "says": "No: pointers, notes, open-licence and made-for-us recordings only",
+          "unblocks": "KP7 without private cuts; native spans come mostly from YouTube and recordings"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2849
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2856
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1986
+        }
+      ]
+    },
+    {
+      "id": "ask-3167",
+      "question": "When the phone can't tell how much browser storage it is using, should it refuse a new save, or count a cautious figure and let the save through?",
+      "said": "When the phone can't tell how much browser storage it uses, it could refuse a save, or count a cautious figure and let it through. It's about your own record. The recommendation is the cautious figure.",
+      "whyYours": "It trades a save refused now against a backup that may later leave things out: a call about your own record, not a code one.",
+      "options": [
+        {
+          "says": "Count a cautious figure (say, the most the browser storage has ever used) and let the save through, with a note in This phone",
+          "unblocks": "#3159 with no save ever refused for this reason"
+        },
+        {
+          "says": "Refuse the save and say the phone couldn't check its room",
+          "unblocks": "#3159 with the backup never overrun"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3159
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3154
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3135",
+      "question": "When home says it is overloaded, should the phone wait as asked and then go back to its usual pace, or keep sending more slowly for a day, as it does now?",
+      "said": "After home says it's overloaded, should the phone wait as asked and go back to its usual pace, or keep sending slowly for a day as it does now? It amends a promise you agreed. The recommendation is to wait, then go back.",
+      "whyYours": "It changes how the app behaves after a storm and amends a promise you agreed (AD3), so it is a product call.",
+      "options": [
+        {
+          "says": "Wait as asked, then go back to the usual pace; only home's 'too many requests' slows the phone for a day",
+          "unblocks": "the AD3 amendment and its HERD story PR"
+        },
+        {
+          "says": "Keep it as it is: an overload slows the phone for a day, like 'too many requests'",
+          "unblocks": "nothing; the ask closes and AD3 stands"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3100
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3134
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3112
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3058",
+      "question": "Listening to one or two of your week-47 answers beside their transcripts, are the fillers you hear in the words?",
+      "said": "Listening to one or two of your interview answers beside their transcripts, are the fillers you hear in the words? Only you can judge your own takes. It decides whether the essay states filler counts plainly, as a lower bound, or asks home to transcribe more literally.",
+      "whyYours": "Only you can hear your own takes and judge whether the transcript caught what you said.",
+      "options": [
+        {
+          "says": "Yes, they're there: say the count plainly",
+          "unblocks": "The essay states filler counts as they are"
+        },
+        {
+          "says": "Some are missing: keep saying 'at least'",
+          "unblocks": "Counts stay a lower bound"
+        },
+        {
+          "says": "Many are missing: try a stronger verbatim setting",
+          "unblocks": "A small server change to how home transcribes interview takes, then check again"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2937
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2931
+        }
+      ]
+    },
+    {
+      "id": "ask-2630",
+      "question": "Should every GitHub Action the workflows use be pinned to a commit, rather than a version tag?",
+      "said": "Should every GitHub Action be pinned to a commit, rather than a version tag? The actions were already pinned to commits, so answering mostly confirms what's built. It trades a supply-chain risk against upkeep.",
+      "whyYours": "It trades a supply-chain risk against how much upkeep the workflows take, and the repos are yours to keep.",
+      "options": [
+        {
+          "says": "Pin every action to a commit; Dependabot moves the pins",
+          "unblocks": "U8 opens with every unpinned finding cleared"
+        },
+        {
+          "says": "Keep version tags, and record why in zizmor's config",
+          "unblocks": "U8 opens with the finding set aside, and a reason"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2116
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2108
+        }
+      ]
+    },
+    {
+      "id": "ask-2627",
+      "question": "When TOPIK keeps your level across reloads, how should the Show level filter treat it?",
+      "said": "When TOPIK keeps your level across reloads, how should the Show level filter treat it? A tap to look would otherwise hold the level for good. The recommendation is that the filter remembers it, and All lets go.",
+      "whyYours": "Only the Show level filter sets the level today, so one tap to look would hold that level for good. Whether a look counts as a choice is your call.",
+      "options": [
+        {
+          "says": "The filter remembers it, and All lets go of it",
+          "unblocks": "#2612 lands with a small addition"
+        },
+        {
+          "says": "Only an explicit level choice is kept",
+          "unblocks": "#2612 lands after a level control of its own is added"
+        },
+        {
+          "says": "Keep it as it is, and say so in the store's words",
+          "unblocks": "#2612 lands as it is"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 1879
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 2612
+        }
+      ],
+      "recommended": 0
+    }
+  ],
+  "later": [
+    {
+      "id": "l-pick-em-judges",
+      "question": "Confirm the order the pick-em engine judges a pick: playoff lock, then top lock, then record rule",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3589
+        }
+      ]
+    },
+    {
+      "id": "l-amo-merge",
+      "question": "Review and merge the AMO release gate, after the coordinator brings it up to date",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 2897
+        }
+      ]
+    },
+    {
+      "id": "l-assurance",
+      "question": "Decide the gauge exceptions, the gauge sweep and the assurance page's last step",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2291
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2272
+        }
+      ]
+    },
+    {
+      "id": "l-music-mix",
+      "question": "Listen past a Mix's first window with Music mix and Skip on, and say whether it loops or stops",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2215
+        }
+      ]
+    },
+    {
+      "id": "l-censor-e2e",
+      "question": "Say whether and when some-censor's browser tests run in CI",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2583
+        }
+      ]
+    },
+    {
+      "id": "l-censor-escapes",
+      "question": "Name one or two videos that slipped past the censor, and the page you saw them on",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3054
+        }
+      ]
+    },
+    {
+      "id": "l-drift-server",
+      "question": "Make the server drift calls still open: migration collisions, the nudge's other history calls and a rebuilt table",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 492
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 475
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 512
+        }
+      ]
+    },
+    {
+      "id": "l-drift-ui",
+      "question": "Give a verdict on the six idle pull requests left in the triage, and say whether the consent and routine logs set aside what they can't read",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2033
+        }
+      ]
+    },
+    {
+      "id": "l-never-render",
+      "question": "Say what My data offers for a week home can never render",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 981
+        }
+      ]
+    },
+    {
+      "id": "l-thumbnail-old",
+      "question": "Open an older episode, tap Generate, and save its thumbnail for YouTube",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3391
+        }
+      ]
+    },
+    {
+      "id": "l-nov6-part2",
+      "question": "Re-render November sixth's part two so it gets its chapters",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3055
+        }
+      ]
+    },
+    {
+      "id": "l-untimed",
+      "question": "Answer the questions on untimed study sessions and the two reflections after them",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1867
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1874
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1979
+        }
+      ]
+    },
+    {
+      "id": "l-cores",
+      "question": "Write down your prediction, then run the cores commands on home and paste the outputs",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3348
+        }
+      ]
+    },
+    {
+      "id": "l-drive-sop",
+      "question": "Paste the Drive rules, choose for two Drive-only scenes, and make the server's three home-first calls",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2181
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2418
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 597
+        }
+      ]
+    },
+    {
+      "id": "l-cast-drive",
+      "question": "Optionally, remove the service account's access to the runners video in Drive",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3521
+        }
+      ]
+    },
+    {
+      "id": "l-jobs-checks",
+      "question": "Do the two Jobs phone checks, then the next Jobs step",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2009
+        }
+      ]
+    },
+    {
+      "id": "l-firebase",
+      "question": "Create the Firebase project and put its key on home, so Jobs can say what the morning run did",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2051
+        }
+      ]
+    },
+    {
+      "id": "l-scout",
+      "question": "Paste the scout prompt into ChatGPT once",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2055
+        }
+      ]
+    },
+    {
+      "id": "l-vlog3",
+      "question": "Say whether recording read-aloud reps and Honeycomb goes first for the vlogs",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2678
+        }
+      ]
+    },
+    {
+      "id": "l-my-data-play",
+      "question": "After the deploy, play a My data row that showed no sound before",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2929
+        }
+      ]
+    },
+    {
+      "id": "l-gwb-1102",
+      "question": "Answer the three kick questions on Game Week, and the bites follow-up",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 1102
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3356
+        }
+      ]
+    },
+    {
+      "id": "l-polish",
+      "question": "Give the guidance for the phone's new look, when you take it up",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2948
+        }
+      ]
+    },
+    {
+      "id": "l-levers",
+      "question": "Choose the remedy for routines that judge, once the look is put to you",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2162
+        }
+      ]
+    },
+    {
+      "id": "l-mailbox-url",
+      "question": "Rotate the mailbox Worker's published address, then Grafana's password",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 612
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 603
+        }
+      ]
+    },
+    {
+      "id": "l-sl-popup",
+      "question": "Install Suspender Ledger 0.3.1 on the ESR profile and say which read fails",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2513
+        }
+      ]
+    },
+    {
+      "id": "l-discard",
+      "question": "Rule on the places that still discard, the game bites' cap, and deleting old records yourself",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2265
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2264
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2313
+        }
+      ]
+    },
+    {
+      "id": "l-talk",
+      "question": "Decide the three open questions on sessions as conversations",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2545
+        }
+      ]
+    },
+    {
+      "id": "l-voice-check",
+      "question": "Record a voice note with some Korean in it, and confirm home transcribed it",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 460
+        }
+      ]
+    },
+    {
+      "id": "l-mic-check",
+      "question": "On Jobs notes or a reflection, check the first microphone prompt doesn't stop the take",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2368
+        }
+      ]
+    },
+    {
+      "id": "l-old-copies",
+      "question": "Delete the old full database copies the server's earlier starts left on home's disk",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277
+        }
+      ]
+    },
+    {
+      "id": "l-capture-run",
+      "question": "Say yes to a fresh capture run for the merge-queue cards essay, once the next release is deployed",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1288
+        }
+      ]
+    },
+    {
+      "id": "l-renders-intake",
+      "question": "After the next deploy, check the renders intake reads healthy on home",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 481
+        }
+      ]
+    }
+  ],
+  "close": {
+    "said": "That's the week. Sixteen asks are open, one of them filed this week, Mochi's quiz bank, and thirty-two more steps are on your list, starting with the phone build and proving the videos on home. Twenty calls made without you were voiced, out of twenty-six recorded and nineteen in session notes. Your answers start the next sessions."
+  }
+}
