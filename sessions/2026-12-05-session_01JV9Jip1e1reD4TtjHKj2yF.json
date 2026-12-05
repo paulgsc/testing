@@ -1,0 +1,50 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01JV9Jip1e1reD4TtjHKj2yF",
+ "ended": "2026-12-05",
+ "epics": [
+  "CI-ARCH"
+ ],
+ "pulls": [
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1952
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1953
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1958
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1960
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1962
+  },
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 1963
+  }
+ ],
+ "did": "In October the CI architecture epic landed: CI Gate and Trunk Gate judged by alls-green, closing a false green when change detection failed; one retention state machine for every artifact and cache family, report-only and then deleting hourly, after measuring the cache over its 10 GB cap; max queues on the Docker and wasm release groups with a guard against swapped runs; workspace installs through one setup action, held by check:workflows; and docs/ci-architecture.md.",
+ "calls": [],
+ "left": [],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 1940
+  }
+ ]
+}
