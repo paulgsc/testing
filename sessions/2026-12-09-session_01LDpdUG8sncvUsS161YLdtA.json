@@ -1,0 +1,81 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUG8sncvUsS161YLdtA",
+  "ended": "2026-12-09",
+  "epics": [
+    "PDGAME"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3700
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3701
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3702
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3815
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3817
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3821
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3822
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3825
+    }
+  ],
+  "did": "Built Playoff Delta's new door on the phone and in the ledger. A conversation you green-light becomes a podcast and then a video in two cuts, upright and sideways, which home lists in the feed its topic names. Studio > Episodes shows it as one row holding both cuts, says it holds your voice, and plays the cut for how the phone is held. My data now says deleting a take also deletes any conversation's podcast and video that play it. A week of the old weekly show is marked legacy because home says so, no longer by its key. On the way it found and fixed a live bug: since the feeds update, one cut home hadn't made yet made the whole Playoff Delta or cards-essay list unreadable on the phone (FV1). It also made letting an episode go remove every cut's copy from the phone even when home's list can't be read. The assurance ledger gained the conversation renders' promises (CR1 to CR3) and CR2's amendment, which you approved.",
+  "calls": [
+    {
+      "title": "Who wins when a conversation episode and a cards essay share a key in the cards-essay feed (C1981)",
+      "options": [
+        "refuse the second holder of a key, loudly, on both sides",
+        "list conversation episodes under a prefixed key",
+        "let the cards essay win and hide the conversation episode while they collide"
+      ],
+      "chose": 0,
+      "why": "A prefix would break the key the phone and the feed both rely on, and letting one win silently hides an episode. Refusing the second, with a failed step or a refused essay you can see, keeps both honest.",
+      "undo": "Drop the two key checks in the conversation and cards passes and the feed's filter; a shared key then names whichever the feed finds first."
+    },
+    {
+      "title": "Whether a conversation episode shows Your voice on Studio > Episodes",
+      "options": [
+        "mark it, since its podcast and video play your takes",
+        "leave Playoff Delta's rows unmarked, as the feed's other episodes are"
+      ],
+      "chose": 0,
+      "why": "Home plays your conditioned takes in every conversation's podcast and both cuts (C1980), and the chip is where the app says an episode holds your voice.",
+      "undo": "Drop the origin check in holdsVoice in apps/www/src/lib/call-videos/words.ts."
+    }
+  ],
+  "left": [
+    "A conversation episode in Playoff Delta is still named This episode and shared as Playoff Delta: #3823 asks whether home sends its title or the phone names it by its day.",
+    "#3825, which corrects the home link's privacy record to name the cut a video part asks for, was ready but not yet merged when the session ended.",
+    "A watch started while an episode is being let go can leave that one file marked as still fetching; it predates this work and only shows when the list is read, so it was left.",
+    "The thumbnail, Generate and Run again for a conversation episode (server#1435), an overdue alert and re-render cap (server#1432), moving the pass out of file_host (server#1342) and Chatterbox-Turbo's recipe (#3661) were not this session's."
+  ],
+  "waits": []
+}
