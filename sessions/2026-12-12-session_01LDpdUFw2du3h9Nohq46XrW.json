@@ -1,0 +1,22 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFw2du3h9Nohq46XrW",
+  "ended": "2026-12-12",
+  "epics": ["CLOCK"],
+  "pulls": [],
+  "did": "Built the Clock v8 prototype, a clickable phone page on sample data, across seven versions as the owner's asks arrived through the coordinator. Today is now just the ring for what is happening now, drilled to the task. Tapping the place opens the shipped dial to change it ring by ring and slide to keep. Routines are tickable steps with targets. An overrun alerts only when it costs a planned slot or squeezes the week. A gap deck asks about recent unsaid time. A week's rhythm view shows anchored slots and how they held. A Niners game day has its own theme. Each version came with a check against the real clock modules of what exists and what the build would need, and CLOCK-LIVE is now building from v8.5.",
+  "calls": [
+    {"title": "What winds when the guessed next task arrives", "options": ["The hand jumps forward", "The ring of tasks winds; the hand stays true time"], "chose": 1, "why": "The hand is time and must stay honest, so the guess moves the task, not the clock.", "undo": "Ask for the hand to wind instead."},
+    {"title": "An automatic wind is recorded as a guess, not as what happened", "options": ["Count the wind as telemetry", "Keep it faint as a guess until the owner confirms it"], "chose": 1, "why": "Guesses written as telemetry would feed the learning its own predictions.", "undo": "Treat Clock's winds as said."},
+    {"title": "Where Say my day, the day log and Clock learned live once Today is only the ring", "options": ["Small icons in the header", "A long-press on the face"], "chose": 0, "why": "A long-press hides the control, and the owner already found hidden parts confusing.", "undo": "Move them behind a long-press or a menu."},
+    {"title": "Which cost counts when the in-house check finds no model is needed", "options": ["A language model judges whether an overrun matters", "Fixed rules over the plan, the week's slots and a closed set of day kinds"], "chose": 1, "why": "Both owner asks are searches over known facts, so they stay deterministic and the owner's record stays at home.", "undo": "Ask for a model pass on home once the fixed set is shown to miss real patterns."}
+  ],
+  "left": [
+    "The build itself: CLOCK-LIVE builds from v8.5; this session only prototyped.",
+    "Learning where practice goes from skipped slots needs a new tunable guess and a reach first, as pushed back in v8.",
+    "plan.ts places practice by rotating into the first free hour, so anchored daily rhythm is a change of rule that replaces dose placement and folds in policy.shows.",
+    "A live check-in is cut at its cap, so the deck's still-running card needs a new reader; until per-context usual lengths exist it can fire only on the cap.",
+    "Record-shape changes the owner agreed to (routine steps for sleep and wake, unrecalled, a step mark, a widened Skip and planned cell) still need their additive migrations written."
+  ],
+  "waits": []
+}
