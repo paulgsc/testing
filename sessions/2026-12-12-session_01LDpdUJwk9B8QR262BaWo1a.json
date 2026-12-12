@@ -1,0 +1,13 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJwk9B8QR262BaWo1a",
+  "ended": "2026-12-12",
+  "epics": ["HOST"],
+  "pulls": [{ "repo": "server", "kind": "pr", "number": 1472 }],
+  "did": "Home now takes a conversation essay of up to thirty minutes and eighty points, matching some-ui's new policy. Home keeps no turn bound of its own, so turns needed nothing. The corpus snapshot is refreshed from some-ui's branch, and its too-long case now runs thirty-one minutes. A test helper that stamped each event as a minute past ten broke once eighty points were reachable, and now adds minutes to a real time. The docs now say a version may run at most thirty minutes, since exactly thirty is accepted.",
+  "calls": [
+    {"title": "Two wording nits from the second review were declined", "options": ["Push a second round of doc fixes", "Decline them and say why in the coverage comment"], "chose": 1, "why": "Both were about how precisely the size ceiling's comment states its numbers, and neither changes its conclusion. The brief allowed one batched fix push.", "undo": "Ask for the size ceiling's comment to be tightened on server#1470, where the precise sizing is recorded."}
+  ],
+  "left": ["The one-megabyte body ceiling stays as it is. A realistic thirty-minute version sits far under it, but a version filled to every schema limit passes it, so the owner decides on server#1470."],
+  "waits": [{ "repo": "server", "kind": "issue", "number": 1470 }]
+}
