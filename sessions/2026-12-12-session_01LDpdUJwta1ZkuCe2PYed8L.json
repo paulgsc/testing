@@ -1,0 +1,19 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJwta1ZkuCe2PYed8L",
+  "ended": "2026-12-12",
+  "epics": ["OXC"],
+  "pulls": [{ "repo": "some-ui", "kind": "pr", "number": 3858 }],
+  "did": "Moved the repo's TypeScript to version 7, the Go compiler, as phase 3 of the Rust toolchain move. Typechecking every workspace now takes 30 seconds instead of 81. Version 7 has no stable compiler API, so every place our own tools read TypeScript source or a tsconfig now uses the Rust parser oxc or get-tsconfig instead: thirteen files, not only the five check scripts the plan named. Each counted check still finds exactly the same sites across the repo. Built type declarations differ only where the new compiler orders union members differently. The one tool that still needs the old API, typescript-eslint, keeps TypeScript 6 under an alias until ESLint retires in phase 4. A fresh review found one missed hook shape in the React coordination count, which is fixed and now tested.",
+  "calls": [
+    {"title": "Take TypeScript 7.0.2 now rather than wait for 7.1", "options": ["7.0.2 now, with 7.1 as a routine bump when it is stable", "wait for 7.1 stable, expected around 18 December", "the 7.1 release candidate now"], "chose": 0, "why": "Once nothing here calls the compiler API, 7.1's new API changes nothing for this repo, and a release candidate would put a pre-release compiler in every build.", "undo": "Set the catalog's typescript back to 6.0.3 and restore the typescript imports from the history of #3858 (C2165)."},
+    {"title": "How typescript-eslint keeps TypeScript 6", "options": ["packages/eslint takes typescript from a named catalog aliasing @typescript/typescript6", "a pnpm override, which turned out not to reach a peer dependency", "a second alias, @typescript/native, beside it"], "chose": 0, "why": "It is Microsoft's advice, it reaches typescript-eslint's peer, and it leaves every tsc on 7; the second alias would collide with an optional peer of the same name in typescript-estree.", "undo": "Delete the typescript6 named catalog once typescript-eslint supports 7, or when ESLint retires in phase 4 (C2166)."},
+    {"title": "Port all thirteen readers of TypeScript source, not only the five checks", "options": ["port the whole family to oxc-parser, get-tsconfig and vite", "port the five checks and keep the other eight on the TypeScript 6 alias", "keep all thirteen on the TypeScript 6 alias"], "chose": 0, "why": "An alias would have kept TypeScript 6 in the build's and tests' runtime with no end date; the coordinator agreed before the work.", "undo": "Point those files' imports at @typescript/typescript6 and restore their old code from git history (C2167)."}
+  ],
+  "left": [
+    "The parse helpers live twice, in packages/eslint and in some-vite-config, because neither workspace depends on the other. Phase 4 should fold them into one when eslint-kit's rule runner changes.",
+    "some-filter's two scope-registry e2e specs could not run fully in the sandbox, which has only a minimal ffmpeg, so CI was their first full run.",
+    "The three Rust crate builds and extensions/common's browser-invariants spec could not run in the sandbox, which lacks wasm-pack and Playwright's newer headless shell. Neither was touched by this change."
+  ],
+  "waits": []
+}
