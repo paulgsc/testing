@@ -1,0 +1,13 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKCjnrhT1R3t4RwySt",
+  "ended": "2026-12-12",
+  "epics": ["CLOCK"],
+  "pulls": [{ "repo": "server", "kind": "pr", "number": 1476 }],
+  "did": "Home now keeps the owner's answers to what Clock proposes it learned, as a new Clock record kind called answer. A split answer keeps the task, the kind of day, whether it sets a target or an expectation, the number the owner named, and the evidence it was proposed on. A remind answer keeps the step and how often it was skipped. A proposal kind home doesn't know is refused; fields it doesn't check are kept, as for every Clock kind. It needed no migration.",
+  "calls": [
+    {"title": "Keep extra body fields on an answer, as every Clock kind does", "options": ["Keep fields home does not check, as the other kinds do", "Refuse any field home does not know"], "chose": 0, "why": "Refusing a field the phone's own check lets through would turn away a record the phone has already kept; the brief's 'refused' was wrong about the existing kinds, and the coordinator confirmed following the code.", "undo": "Add strict field checking to every Clock kind together, phone first."}
+  ],
+  "left": ["The phone's side (the answer body, its rule, one-of-each and the contract's kind list) lands with CLOCK-LIVE's PR4b, after home deploys this."],
+  "waits": []
+}
