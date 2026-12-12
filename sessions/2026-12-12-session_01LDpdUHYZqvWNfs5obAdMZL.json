@@ -1,0 +1,17 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHYZqvWNfs5obAdMZL",
+  "ended": "2026-12-12",
+  "epics": ["CLOCK"],
+  "pulls": [{ "repo": "server", "kind": "pr", "number": 1466 }],
+  "did": "Home now keeps a routine's steps you tick as done without a time, or skip, as a new Clock record kind called step. Each one carries the step's path, the minute that run of the routine started, done or skipped, and an optional one-word reason. It needed no migration, because the kinds now live in the code. Rolling back the last migration refuses while a step is held, and a step can never be edited.",
+  "calls": [
+    {"title": "Raise the contract epoch from 38 to 39 for a payload-only change", "options": ["Raise it by hand, as the mode kind did in server#1452", "Leave it, since no route changed"], "chose": 0, "why": "The phone needs a home that knows the step kind before it sends one, and the route snapshot cannot see a payload change, so only the epoch tells an older home to update.", "undo": "A later PR can't lower the epoch, but the next route change simply raises it again; nothing else depends on 39."}
+  ],
+  "left": [
+    "The phone's side is not done: some-ui's record.ts has no step rule yet, and until CLOCK-LIVE's PR3 lands, home accepts a record the phone doesn't check for yet.",
+    "some-ui's clock contract still lists the kinds without mode or step; PR3 adds both.",
+    "I could not schedule a backup check-in on server#1466, because this session is at the limit on sessions started from sessions; the coordinator is watching it through release."
+  ],
+  "waits": []
+}
