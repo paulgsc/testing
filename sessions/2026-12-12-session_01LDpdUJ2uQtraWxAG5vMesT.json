@@ -1,0 +1,32 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJ2uQtraWxAG5vMesT",
+  "ended": "2026-12-12",
+  "epics": ["CLOCK", "DESK"],
+  "pulls": [{ "repo": "server", "kind": "pr", "number": 1456 }],
+  "did": "Clock records now follow the voice notes ruling: one last table rebuild dropped the list of kinds from home's database, so a new kind of Clock record is a code change with no migration. Unknown kinds are still refused before anything is written, and a test pins the one place that writes the table. Later in the session you described desktop telemetry and doing several things at once; I filed both for next week, as the DESK epic and Clock's CLK16, with ledger items.",
+  "calls": [
+    {
+      "title": "The contract epoch stayed where it was for the Clock kinds change",
+      "options": ["Leave the epoch", "Raise the epoch by one"],
+      "chose": 0,
+      "why": "No route and no payload changed: home accepts and refuses exactly the same records, only where the list is held moved.",
+      "undo": "Raise CONTRACT_EPOCH in file_host's contract.rs in a follow-up."
+    },
+    {
+      "title": "The desktop telemetry epic was filed in some-ui, not server",
+      "options": ["File it in some-ui", "File it in server"],
+      "chose": 0,
+      "why": "The extension and the phone's suggestions live there, and which repo holds the Windows agent is still your question on the epic.",
+      "undo": "Transfer some-ui#3850 to server."
+    }
+  ],
+  "left": [
+    "The desktop telemetry plan is unbuilt: it waits on your four questions and a sandbox spike, planned for next week.",
+    "Clock concurrency (CLK16) is unbuilt: it waits on your call on foreground and background roles, and on locating where the phone refuses overlap."
+  ],
+  "waits": [
+    { "repo": "some-ui", "kind": "issue", "number": 3850 },
+    { "repo": "some-ui", "kind": "issue", "number": 3851 }
+  ]
+}
