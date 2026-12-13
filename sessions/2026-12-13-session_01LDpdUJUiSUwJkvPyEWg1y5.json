@@ -3,9 +3,19 @@
   "session": "session_01LDpdUJUiSUwJkvPyEWg1y5",
   "ended": "2026-12-13",
   "epics": [],
-  "pulls": [{ "repo": "server", "kind": "pr", "number": 1480 }],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1480
+    }
+  ],
   "did": "The Jobs notice gained a second trigger: a push saying 'A reply waits on you' when the mail pass takes in a reply that waits on the owner (the owner's Indeed gap, 2026-12-12). Each event is told once, by its id, in one notice per pass. Nothing from before is sent when it is switched on, and a reply not told within its 12-hour window is counted as lost. PUT and DELETE /jobs/notice take an optional kind (run or reply). A fresh review found that a phone set aside with only reply notices on was never probed again; that was fixed before CI.",
   "calls": [],
-  "left": "The runs_since backfill has no test yet. Two bounds are stated in the module doc: mail sent more than 7 days before home took it in is never told, and a reply still waiting when its last reply phone withdraws is not counted as lost.",
-  "waits": "The some-ui half (#3893, the Settings switch and ledger C2234) merges once server#1480 is deployed on home."
+  "left": [
+    "The runs_since backfill has no test yet.",
+    "Stated bounds in the module doc: mail sent more than 7 days before home took it in is never told, and a reply still waiting when its last reply phone withdraws is not counted as lost.",
+    "The some-ui half, PR 3893 (the Settings switch and ledger C2234), merges once server#1480 runs on home."
+  ],
+  "waits": []
 }
