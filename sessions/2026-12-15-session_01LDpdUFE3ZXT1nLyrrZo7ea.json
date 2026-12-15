@@ -1,0 +1,56 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFE3ZXT1nLyrrZo7ea",
+  "ended": "2026-12-15",
+  "epics": [
+    "CLOCK-RD"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3957
+    }
+  ],
+  "did": "Built the phone's half of noting how each practice is reached, after the owner said yes on ask #3951. Each way into TOPIK, Rust Rounds or the interview week is now one entered event saying how it was reached (Clock's suggestion, a reminder, directly, from elsewhere in the app, or unknown), whether the app had to start, and which offer it came from. The practice's own start and finish events carry that way in's id, and the sittings Clock reads back keep it. Now's offer is kept as a Clock record the first time it is on screen. It merged as #3957 once home had the server half.",
+  "calls": [
+    {
+      "title": "How the phone knows whether the app was already open",
+      "options": [
+        "From the page's own life, with MainActivity speaking only for a notification tapped while the app is open",
+        "An extra on every launch from MainActivity, as the issue sketched"
+      ],
+      "chose": 0,
+      "why": "A page that starts is the app starting, so the only case the page can't see is a reminder tapped while open, whose tap reloads the page. Capacitor can deliver that word after the tap, so the word also makes warm what the tap handed on.",
+      "undo": "Drop the someui:launch event in MainActivity and its listener; a reminder tapped while the app is open then reads as a start."
+    },
+    {
+      "title": "How long one way into a practice lasts",
+      "options": [
+        "Until another way into that practice, however long that is",
+        "Until the app comes back to the front, so a lesson resumed after the screen locked names no way in"
+      ],
+      "chose": 0,
+      "why": "Locking the screen mid-lesson or coming back through the app switcher reaches nothing new, and bounding it by time would attribute by time, which the story rules out. A wing icon, the foyer, Clock's Open or a reminder each make a new way in.",
+      "undo": "Record a call that ends a way in on coming back to the front; the review found that this sends two ways in for one tap unless it is built with care."
+    },
+    {
+      "title": "Which id a kept offer has",
+      "options": [
+        "An id of the record's own, which the way in from that offer names",
+        "The offer's own id, made from its reason, practice and window"
+      ],
+      "chose": 0,
+      "why": "Home refuses a second record under an id it already holds, and two phones showing the same offer, or one after its storage is cleared, would each be refused on every load.",
+      "undo": "Key the record by the offer's id and accept one refusal per extra phone."
+    }
+  ],
+  "left": [
+    "Nothing has run the reminder's order on a real phone: whether MainActivity's word reaches the page before or after the tap is read from Capacitor's source, not from a device.",
+    "A word that reaches only the page after its reload leaves a reminder as the tapping page knew it, which can read cold.",
+    "A way into TOPIK is made on every visit to Practice Home, which also holds Rust Rounds' card; the Practice review screen (RD3c) has to read such ways in as opens that may lead nowhere.",
+    "One comment's wording in hand-off.ts was left for the next push rather than trigger another review round.",
+    "The Kotlin daemon's session folder is not in apps/mobile/android/.gitignore: project policy keeps .gitignore edits for a person."
+  ],
+  "waits": []
+}
