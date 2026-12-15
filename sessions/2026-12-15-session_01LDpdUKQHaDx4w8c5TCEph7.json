@@ -1,0 +1,35 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKQHaDx4w8c5TCEph7",
+  "ended": "2026-12-15",
+  "epics": ["CLOCK-RD"],
+  "pulls": [{ "repo": "server", "kind": "pr", "number": 1516 }],
+  "did": "Built home's half of noting how a practice was reached. The app's record of what happened now takes an entry into a practice: the route that led there (Clock's suggestion, a reminder, directly, another way, or unknown), whether the app was already open, and the Clock offer it came from. A practice's own started and stopped events can name the entry they began under. Clock's records now keep each offer Clock made, so it can be judged after its window, and the phone's read of its sittings carries the entry. An affordance that was only entered no longer shows as offered and never used. Privacy invariants 34 and 42 now say all this, on your answer to ask 3951.",
+  "calls": [
+    {
+      "title": "An offer record's id must be one an entry can name",
+      "options": [
+        "Refuse an offer whose id an entry could not name, when the offer is written",
+        "Accept any Clock record id, and refuse only the entry that names it"
+      ],
+      "chose": 0,
+      "why": "The phone's Clock ids may be any short string, but an entry names an offer by a plain id. Refusing at the offer shows the mismatch where it starts instead of losing the entry later. The phone's random ids fit both.",
+      "undo": "Drop the offer id check in clock_repo's parse; offers would then take any record id again."
+    },
+    {
+      "title": "An offer's window is two instants exactly as the phone writes them",
+      "options": [
+        "Take only the phone's own instant spelling, to the millisecond, ending Z",
+        "Take any UTC instant"
+      ],
+      "chose": 0,
+      "why": "It is what the phone sends, and it makes the window's order safe to check as text; any other spelling is a sign something else wrote it.",
+      "undo": "Loosen offer_is in clock_repo to parse any UTC instant and compare the parsed times."
+    }
+  ],
+  "left": [
+    "The weekly read's first day per affordance counts an entry as a first sighting, as it already does an answer; the coordinator knows and left it.",
+    "clock_repo copies app_event_repo's id rule for offer ids rather than sharing it, so the two could drift without a test noticing; disclosed on server#1516."
+  ],
+  "waits": []
+}
