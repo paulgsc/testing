@@ -1,0 +1,39 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJkTEaDL5VSz97JD3N",
+  "ended": "2026-12-15",
+  "epics": ["CLOCK-RD"],
+  "pulls": [
+    { "repo": "some-ui", "kind": "pr", "number": 3940 },
+    { "repo": "some-ui", "kind": "pr", "number": 3945 }
+  ],
+  "did": "I brought the Clock redesign's Now screen into the app (#3940). Now shows its guess as tiles down the place, routine and step tree, so you tap only the piece that's wrong. Save start time offers now, five minutes ago or another time, and there is a why-this-guess, the last thing you reported, a switch that keeps your place, and an edit of the start through a correction. The dial is gone, as you ruled. Then #3945: Now's start sheet ran off a phone held sideways because no CI step ran the Clock's fit test, and twelve other fit tests were never run either. The sheet now fits and scrolls, and CI runs every fit test, with a check (UF1) that fails when one is left out. Running them all turned up two real bugs at 360 pixels in CI's wider font: the interview's count-in line jumping to two lines, and a Rust week fork row running off the screen. Both are fixed, and the fit and hold-still promises now name the font.",
+  "calls": [
+    {
+      "title": "Which ui-fit tests CI runs",
+      "options": [
+        "Every spec under tests/ui-fit, with no exemption list",
+        "Every spec but a named skip list, each with a reason",
+        "Only the Clock and wings specs the issue named"
+      ],
+      "chose": 0,
+      "why": "All thirteen unrun specs passed locally, so none needed a reason to stay out, and a list would let one slip out unseen again (C2314).",
+      "undo": "Add an exemption to findUnrunUiFitSpecs in packages/eslint/src/workflow-guards.ts with its reason, in its own PR."
+    },
+    {
+      "title": "How Now asks what you're doing",
+      "options": [
+        "A guess shown as tiles down the modes tree, tap the wrong piece",
+        "A copy of the prototype's own state machine",
+        "Keep the dial and add the tiles beside it"
+      ],
+      "chose": 0,
+      "why": "The modes tree is the family every Clock surface already uses, so a new kind of place or step needs no new screen code (C2300 to C2313).",
+      "undo": "Each call in docs/calls/C2300.json through C2313.json says its own undo; a change is a new call that moves it."
+    }
+  ],
+  "left": [
+    "The fixes to the two 360 pixel bugs share one commit, because this environment refused the force-push a split needed; the promises that prove them are in their own commits after it."
+  ],
+  "waits": []
+}
