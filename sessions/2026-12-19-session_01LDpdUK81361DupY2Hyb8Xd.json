@@ -1,0 +1,78 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUK81361DupY2Hyb8Xd",
+  "ended": "2026-12-19",
+  "epics": [
+    "HOST"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3996
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3998
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4024
+    }
+  ],
+  "did": "I made conversation essays from start to finish. First the cast's framing and the livestream source (#3996, #3998), then the thesis essay's voices (#4024) and two drafts of the rigged-referees essay. Then the life-engine essay, three times. The last was cut from the owner's own recorded interview: the owner's voice keeps a flame creature, Ember, alive on stage, Mochi speaks for the owner, and Tin Bird asks the questions in Claude's voice mode. A narrated demo walks through a made-up day in Clock, and a panel of four reviewer personas cut two minutes of repeats before the one final render. All three versions are in the owner's Drive. The pipeline behind them is on claude/life-engine for the next essay, on NFL kickers, and the change that makes a slip the owner caused cost listeners is on claude/voice-lab.",
+  "calls": [
+    {
+      "title": "The take essay's stage is VOICE-LAB's own page, drawn frame by frame, in a small pipeline beside the recorder (C2442)",
+      "options": [
+        "VOICE-LAB's page as the stage, a small pipeline beside the recorder",
+        "a new stage kind inside the conversation-script recorder",
+        "redraw Ember inside the recorder's cast layer"
+      ],
+      "chose": 0,
+      "why": "The recorder holds scripted, framed turns; the game's frame-by-frame state from the owner's voice has no place in it, and a redrawn Ember would drift from VOICE-LAB's.",
+      "undo": "Fold the stage into the recorder as a scene kind and retire scratch/essay-stage."
+    },
+    {
+      "title": "Each voice is sped up to the owner's measured pace, pitch kept (C2443)",
+      "options": [
+        "one factor for the owner, agents matched by measured rate",
+        "one blanket factor for every voice"
+      ],
+      "chose": 0,
+      "why": "The voices speak at different rates, so one factor would make the pace jump at every turn.",
+      "undo": "Set the owner's factor in the essay's essay.json; the agents follow."
+    },
+    {
+      "title": "A slip the owner caused is a cause of the mishear, costed like mashed words (C2444)",
+      "options": [
+        "a speaker cause in the words file's fix",
+        "a separate moment kind",
+        "a flag on the moment"
+      ],
+      "chose": 0,
+      "why": "The animation and heard-versus-said pair are the mishear's own; only who caused it differs, and the coordinator asked for a member of the cause union.",
+      "undo": "Drop the cause from the fix: the slip is the transcriber's again and costs nothing."
+    },
+    {
+      "title": "Tin Bird in a bow tie is the interviewer; bare, it reads its own lines (C2445)",
+      "options": [
+        "presenter costume for the interviewer, bare for the asides",
+        "the analyst costume for the interviewer",
+        "a third character for the asides"
+      ],
+      "chose": 0,
+      "why": "The costume tells a viewer whose voice it is without a new actor, and the analyst look is kept for the kickers essay's data analyst.",
+      "undo": "Change the costume in cast.mjs and the demo window in essay.json."
+    }
+  ],
+  "left": [
+    "The rigged-referees essay's v3 waits on the owner's intro take and answer; a fresh session picks it up.",
+    "The call records C2442 to C2445, and the owner's C2447 and C2452, are committed on the claude/life-engine branch; they reach main with its pull request.",
+    "The game's sound effects from VOICE-LAB's page are not in the essay's mix.",
+    "Four transcript corrections in the life-engine captions are guesses the owner may want to check."
+  ],
+  "waits": []
+}
