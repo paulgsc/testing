@@ -1,0 +1,94 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJtyhRLtseZtb7R7WB",
+  "ended": "2026-12-19",
+  "epics": [
+    "MOB-GESTURE",
+    "SETTINGS-MAP",
+    "JOBS-SCOUT",
+    "PAGES",
+    "CLI-PROGRESS"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4035
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4036
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4037
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4039
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4044
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4046
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4047
+    }
+  ],
+  "did": "I closed out the oldest ledger items on the phone side. The composer's swipe now has a real-touch test, and the gestures epic is closed. Capped lists can now tell when their oldest entry is about to go, as the first step of saying so. A new check fails any phone card that looks tappable without the shared card link. Its falsifiers now accept a justified desktop-only file, and the stragglers adopted the card link or were reclassified. A scout carries its own location and posted date, held until home runs the server half. The long motion commands now say where they are every 15 seconds. I also checked that the abandoned pages dashboards branch holds nothing main lacks, and recorded why on #3401.",
+  "calls": [
+    {
+      "title": "The More sheet's rows lose their chevron",
+      "options": [
+        "drop the chevron, keep the rows as a menu",
+        "make each row a CardLink",
+        "keep the chevron"
+      ],
+      "chose": 0,
+      "why": "A sheet titled More already says each row goes somewhere, and the arrow was retired from card links.",
+      "undo": "Record a call that moves C2480, then put the ChevronRight back after each More row's words."
+    },
+    {
+      "title": "A scout's posted day is kept as given, even after today",
+      "options": [
+        "clamp it to today",
+        "refuse it with a Notice",
+        "keep it as given"
+      ],
+      "chose": 2,
+      "why": "Home keeps the day as sent, a page dated tomorrow in another time zone is real, and a silent clamp would misstate what the page showed.",
+      "undo": "Record a call that moves C2481, then clamp or refuse in the scout form's posted-date handler."
+    },
+    {
+      "title": "Rust weeks' step rail stays a rail, not a card link",
+      "options": [
+        "draw each step as a CardLink",
+        "keep the rail, listed as not a card link"
+      ],
+      "chose": 1,
+      "why": "A step moves one flow like a tab and opens nothing of its own, and a shadowed card per step would be the loudest thing on the screen.",
+      "undo": "Record a call that moves C2482, then wrap each step button in CardLink and drop its allowlist line."
+    }
+  ],
+  "left": [
+    "SM3's next steps, one PR each, written on #2122: session stops and shared marks first, then read-aloud, the small settings writes, and the app events, then the refuse-or-evict ask.",
+    "Topik's book card joins the desktop-only list on #4046 once #4044 merges, handed to another worker with its spec.",
+    "The flagged aph entry's glow next to the card's shadow needs a look on a phone.",
+    "CLI progress: saying why a command waits, a quiet flag, render's commands and the server half are #2793's next slices.",
+    "SC2's phone half, #4039, waits until home runs a release that includes server#1548.",
+    "Two branches only the owner can delete, because this session's tools refuse branch deletes: claude/pages-mock-dashboards-band and claude/queue-sc2-scout-fields.",
+    "The status-board layout test fixture for card links, on #3234."
+  ],
+  "waits": []
+}
