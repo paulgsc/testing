@@ -1,0 +1,31 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGvvE3hfJNrRktQCAr",
+  "ended": "2026-12-19",
+  "epics": [],
+  "pulls": [],
+  "did": "I was the data analyst, and then the editor, for the NFL kickers video essay. From nflverse's open play-by-play, 1999 to 2026, I answered the call's questions and fact-checked every number it quoted. I drew the charts and correction cards. Kickers did get far more reliable: at fixed distances the miss rate halved, which puts kicking second of thirteen measures for improvement. Teams now replace kickers who were closer to league average than before. The aging cohort, and a worse miss rate this season, didn't hold. I rendered two versions on the essay stage. Tin Sparrow joined the cast as the moderator and analyst, Mochi holds a football, and the backdrops are drawn by code. Version 1 played as a monologue, so you made the no-monologue rule, C2453, and it is now a check that fails the build. Version 2 adds section primers, restatements, corrections with cards, pictures under every long turn, chapter beats, your recorded hook and five answers. It is eighteen minutes forty and passes the check. Everything went to the essay's Drive folder, and the code is on the claude/nfl-kickers branch with no pull request.",
+  "calls": [
+    {
+      "title": "Where the kickers numbers come from (C2448)",
+      "options": ["nflverse's public release files, used as is", "scraping Pro-Football-Reference", "an ingest pipeline on home"],
+      "chose": 0,
+      "why": "nflverse already holds every play since 1999 in open files; PFR's terms forbid scraping, and nothing showed a need to build.",
+      "undo": "Delete scratch/nfl-kickers on the branch."
+    },
+    {
+      "title": "Keeping the moderator's restatements against a panel vote",
+      "options": ["keep each restatement the interviewer doesn't already make", "cut every restatement the panel flagged"],
+      "chose": 0,
+      "why": "You asked for a moderator that offers clarifying moments; where the interviewer said the same, its line stayed and the restatement went, as the coordinator relayed.",
+      "undo": "Drop t026, t028, t030 and t032 from essay.json's asides and re-render."
+    }
+  ],
+  "left": [
+    "The essay-stage and nflverse code is on claude/nfl-kickers with no pull request; the Tin Sparrow roles and football prop in packages/some-styles would need one to reach main.",
+    "Fans' expectation and how a miss feels can't be measured from open data, so those claims stay unproven.",
+    "One 1981 figure rests on a search snippet of Pro-Football-Reference, and the 1975 fumble rate is unverified.",
+    "Your v2 review is still to come; answer six wasn't recorded, so the analyst's line closes the video."
+  ],
+  "waits": []
+}
