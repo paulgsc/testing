@@ -1,0 +1,55 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHdcCqpec4C8xRY6MZ",
+  "ended": "2026-12-19",
+  "epics": [
+    "INTENT"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4032
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4033
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4040
+    }
+  ],
+  "did": "I gave the phone one way to say a tap is waiting on something we don't control: a Waiting record in intent-kit, which can't be made without a way out unless the wait is ten seconds or less, and one WaitingNotice that says it over the screen. Settings > Permissions and the car's Choose moved onto it, and a new check, check:waits, lists every phone file that grays out a button without saying why; that list can only shrink. Then the car's \"Keeping your choice…\" got a real Not now, which reads back what the phone kept so the screen never shows a choice the phone doesn't hold, and the wake alarm says its short waits. Last, a defect fix must now name the other places with the same flaw in a Siblings line, which the commit check verifies exist.",
+  "calls": [
+    {
+      "title": "What check:waits counts",
+      "options": [
+        "every disabled control in a phone file with no WaitingNotice, all grandfathered until read",
+        "only a disabled control whose condition names a pending or busy field",
+        "classify all 218 sites as input or wait before landing"
+      ],
+      "chose": 0,
+      "why": "A name heuristic misses exactly the kind of gray button the owner found on Permissions, and reading 218 sites would stall the first story; a list that only shrinks is the worklist itself.",
+      "undo": "Narrow waitSites in packages/eslint/src/waits.ts, regenerate scripts/waits.allowlist, and amend WT1 (C2454)."
+    },
+    {
+      "title": "How a defect proves it fixed the whole family",
+      "options": [
+        "a Siblings trailer whose presence is checked and whose completeness is reviewed",
+        "a check that finds siblings itself",
+        "review alone, with a template line"
+      ],
+      "chose": 0,
+      "why": "Which places share a failing mechanism is a reading no source scan makes soundly, but whether the defect named any is checkable, and a counted check's allowlist can stand as the list.",
+      "undo": "Drop the Siblings key from packages/eslint/src/commit-trailers.ts and the paragraphs in CLAUDE.md and REVIEW.md (C2455)."
+    }
+  ],
+  "left": [
+    "The rest of #3972's worklist is with a fresh session (INTENT-FAMILY): first the shared intent button gets a way out (C2456), which moves sign out, pairing, Copy, the two shares and Let it go; then Share to YouTube, thumbnail Save, video play, the Jobs notice switch, the take's \"Keeping it…\", and the ports that drop their failure words.",
+    "Two wording nits from the last review went to that session: the wake alarm's turning lines, and the car choice file's header."
+  ],
+  "waits": []
+}
