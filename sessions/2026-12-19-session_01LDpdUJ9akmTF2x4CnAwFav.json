@@ -1,0 +1,73 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJ9akmTF2x4CnAwFav",
+  "ended": "2026-12-19",
+  "epics": [
+    "CLOSE-OUT",
+    "JOBS-SCOUT"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1546
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1548
+    }
+  ],
+  "did": "Closed out the server's leftover items as worker CLOSE-OUT (server#1545). The home site-shots job needed no PR: server#1152 had already removed it on Nov 23, and the evidence is on server#1545. Replaced the written instruction to sweep priority: high issues with a SessionStart hook that lists them through gh api (server#1546); Codex's one finding, that /clear skipped the sweep, is fixed. Rebuilt the Oct 31 SC2 scout-fields change on a fresh branch from main, so a scout keeps its location and a three-way posted day, resolving the conflicts and fixing one erasure-check finding, and it merged as server#1548.",
+  "calls": [
+    {
+      "title": "When the priority sweep runs",
+      "options": [
+        "At startup, resume and clear, not compact",
+        "At every SessionStart, compact included",
+        "Only at startup"
+      ],
+      "chose": 0,
+      "why": "A compact keeps the same session and context, so sweeping again adds noise; a cleared or resumed session should see the list.",
+      "undo": "Drop the compact skip in .claude/hooks/priority-high.sh."
+    },
+    {
+      "title": "What the hook does when GitHub can't answer",
+      "options": [
+        "Print a one-line fallback and never fail the session start",
+        "Fail the session start",
+        "Say nothing"
+      ],
+      "chose": 0,
+      "why": "A session start must never be blocked by a network blip, and silence would read as 'nothing open'.",
+      "undo": "Change the fallback branch in .claude/hooks/priority-high.sh."
+    },
+    {
+      "title": "How SC2's server half was rebuilt",
+      "options": [
+        "A fresh branch from main with the Oct 31 commit applied",
+        "Rebasing the Oct 31 branch in place"
+      ],
+      "chose": 0,
+      "why": "The old branch was six weeks behind with conflicts; a fresh branch kept its history clean and left the old one for deletion.",
+      "undo": "None needed; the old branch is still on origin."
+    },
+    {
+      "title": "A future posted day on a scout",
+      "options": [
+        "Keep it as given",
+        "Refuse it (422)"
+      ],
+      "chose": 0,
+      "why": "A 422 is never resent by the phone, and clock or time-zone skew can make a real page's day look like tomorrow; the phone sends it as given too (C2481).",
+      "undo": "Add a not-after-today check to scout_ok in crates/db/jobs."
+    }
+  ],
+  "left": [
+    "Prove the hook fires at a new cloud session's start: the coordinator checks the first server session after the merge.",
+    "SC2 reaches home with the first server release after #1551; some-ui #4039 waits for it.",
+    "The superseded branch claude/queue-sc2-scout-fields is still on origin for the owner to delete; the worker's delete was blocked.",
+    "An optional cleanup on home after server#1152: remove the site-shots storage and prune its orphaned network and volume."
+  ],
+  "waits": []
+}
