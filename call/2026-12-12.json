@@ -1,0 +1,4359 @@
+{
+  "schema": "some-ui.call-week/1",
+  "template": {
+    "id": "conference-call",
+    "version": 5
+  },
+  "week": {
+    "from": "2026-12-12",
+    "to": "2026-12-17"
+  },
+  "read": {
+    "some-ui": "381c7ee253dd6674cf3421d474299f6d16d88437",
+    "server": "da26bb4b9960c56a083cce7eb8ac9b5fccae8e05"
+  },
+  "open": {
+    "said": "This is the weekly call for December twelfth to December seventeenth, six days, since last week's call ran through the eleventh. One hundred and eighty-nine pull requests merged across both repositories; one hundred and seventy of them are heard here, seventy-two of those home's release moving forward, and twenty-eight marked as fixing a defect. It was the week Clock went live and then took on the redesign you reviewed, lint moved to the Rust toolchain in a day, and a full phone started handing you the key."
+  },
+  "board": {
+    "said": "Seventy-one items are open on your ledger, so the board shows sixty, the most it holds. Thirty-one wait on you to decide, and fifty steps across them are yours. Seventeen are filed as asks, and you'll hear them at the end. Eleven small tracks with nothing waiting on you are left off to fit, among them long commands showing progress, routines split in three, the jobs search as a script, LeetType through the mailbox, and Hangul with the S Pen.",
+    "rows": [
+      {
+        "ledger": "from-reflection-issues",
+        "title": "What your study reflections asked for",
+        "status": "decide",
+        "waitsOnYou": 7
+      },
+      {
+        "ledger": "drift-some-ui",
+        "title": "some-ui: one owner and a guard per concern",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "home-first",
+        "title": "Home is mine",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "server-config-declared-once",
+        "title": "Server config, declared once",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "talk",
+        "title": "A session is a conversation",
+        "status": "decide",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "censor-music-mix",
+        "title": "YouTube radio under some-censor",
+        "status": "decide",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "herd",
+        "title": "A pull no longer storms home",
+        "status": "decide",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "kplay",
+        "title": "Korean in one drama world",
+        "status": "decide",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "amo-gate",
+        "title": "Releases go out when you send them",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "assurance",
+        "title": "Every promise, with its evidence",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "censor-plate-gaps",
+        "title": "some-censor's gaps",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "engagement",
+        "title": "Every pipeline says whether you use it",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "explain",
+        "title": "Ask for a video essay on anything",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "home-capacity-sim",
+        "title": "Buy the second box on data",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "home-deploy",
+        "title": "Home keeps itself current",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "jobs-friction",
+        "title": "Jobs in five minutes, on the move",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "jobs-run-never-silent",
+        "title": "Jobs says what the morning run did",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "layers",
+        "title": "One translation per fact",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "mailbox-push",
+        "title": "The mailbox rings home",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "nfl-fan-reaction",
+        "title": "Game Week Bites",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "pdgame",
+        "title": "Playoff Delta as a weekly pick-em",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "rust-rounds",
+        "title": "Rust Rounds",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "sl-popup-blank",
+        "title": "Suspender Ledger's popup",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "transcribe-on-home",
+        "title": "Voice notes transcribed on home",
+        "status": "decide",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "clock",
+        "title": "Clock: the day as a guess",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "heard",
+        "title": "Home judges every transcript",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "host",
+        "title": "Conversation essays",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "mochi-quiz",
+        "title": "Mochi's quiz",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "playoff-delta-maths",
+        "title": "Playoff Delta as questions and answers",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "pubread",
+        "title": "The CV landing reads as evidence",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "storage-trajectory",
+        "title": "How fast home's storage grows",
+        "status": "decide",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "drift-server",
+        "title": "Server: one owner and a guard per concern",
+        "status": "doing",
+        "waitsOnYou": 3
+      },
+      {
+        "ledger": "env-secrets-set-once",
+        "title": "Env as encrypted constants",
+        "status": "doing",
+        "waitsOnYou": 2
+      },
+      {
+        "ledger": "episodes-redesign",
+        "title": "Episodes redesigned",
+        "status": "doing",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "snips",
+        "title": "Real screenshots in the essays",
+        "status": "doing",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "administration",
+        "title": "Administration from the web app",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "assets",
+        "title": "Generated files live on home",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "conserve",
+        "title": "Every failure on home is counted",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "feed",
+        "title": "My feed",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "gesture-pager",
+        "title": "Paged cards swipe the same way",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "home-lane",
+        "title": "Home's heavy work takes turns",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "jobs-mail",
+        "title": "Job mail read for you",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "korean-on-home",
+        "title": "Korean on home",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "my-data",
+        "title": "My data: see and delete what you keep",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "oxc-lint",
+        "title": "Lint on the Oxc toolchain",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "public-landing",
+        "title": "The public site's front door",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "runtime-checks",
+        "title": "Know it works while it runs",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "settings-no-silent-caps",
+        "title": "Settings: no silent caps",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "take-conveyor",
+        "title": "Studio takes on a conveyor",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "takes-redesign",
+        "title": "Takes redesigned",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "voice-kit",
+        "title": "One way to record your voice",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "walkthroughs",
+        "title": "Walkthrough videos of the phone app",
+        "status": "doing",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "interview-week",
+        "title": "Interview week",
+        "status": "open",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "polish",
+        "title": "A redesign of the phone's look",
+        "status": "open",
+        "waitsOnYou": 1
+      },
+      {
+        "ledger": "apk-size",
+        "title": "The APK carries only what it needs",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "ci-cost",
+        "title": "Each PR runs its checks once",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "clock-concurrency",
+        "title": "Clock: several things at once",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "desktop-telemetry",
+        "title": "Desktop telemetry",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "intent",
+        "title": "Every tap shows it was taken",
+        "status": "open",
+        "waitsOnYou": 0
+      },
+      {
+        "ledger": "release-set",
+        "title": "One way to deploy home",
+        "status": "open",
+        "waitsOnYou": 0
+      }
+    ]
+  },
+  "moved": [
+    {
+      "id": "m-clock",
+      "tag": "CLOCK",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3703
+      },
+      "said": "Clock went live this week. Today is the Now face with a dial of your modes, a gap deck asks what you left unsaid, routines are steps with targets, and home is sensed from home. Clock now also senses your car, your wake alarm and your phone time. Home keeps each new kind of record.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3849
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3852
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3859
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3867
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3869
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3878
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3880
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3882
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3883
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3884
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3886
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3887
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3888
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3889
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3895
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3896
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3897
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3898
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3899
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3902
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3904
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3911
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3923
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3924
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3926
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3931
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1452
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1456
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1466
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1476
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1498
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1504
+        }
+      ],
+      "next": [
+        "You pair the car's adapter and choose it under My car's Bluetooth; the first real drive tells whether it answers",
+        "You give weekly targets for job search and cleaning, for the day's rhythm",
+        "You send a photo of a real timesheet, so Clock reads your shifts",
+        "Clock re-reads the time and the car when the app comes back, and the probe's two defects"
+      ]
+    },
+    {
+      "id": "m-clock-rd",
+      "tag": "CLOCK-RD",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3937
+      },
+      "said": "The redesign you reviewed was ported in three days. Now guesses first and you fix the first wrong piece, Today keeps said, recorded, sensed and guessed apart, the phone opens on Clock's headline, practice is offered when it fits, and you edit your own modes. The dial is gone, as you ruled.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3934
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3936
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3940
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3941
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3943
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3945
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3952
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3954
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3955
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3956
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3957
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3961
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3963
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3966
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3967
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3968
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3970
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3971
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4015
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1516
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1520
+        }
+      ],
+      "next": [
+        "A tab on an older build sets aside records it doesn't know; a high-priority defect",
+        "A note on a dialled task drops the task's name",
+        "The practice review screen, after the offers",
+        "Routines in the modes editor"
+      ]
+    },
+    {
+      "id": "m-oxc",
+      "tag": "OXC",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3854
+      },
+      "said": "All four phases landed on December twelfth, the day you said go: Oxfmt formats, Oxlint runs every rule, and TypeScript is on version seven. Lint went from about four minutes to under one.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3855
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3856
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3858
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3870
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3875
+        }
+      ],
+      "next": [
+        "Lint the root scripts and the extensions' scripts, which no job checks today",
+        "Turn on the optional-chain rule once it leaves Oxlint's nursery"
+      ]
+    },
+    {
+      "id": "m-jobmail",
+      "tag": "JOBMAIL",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3789
+      },
+      "said": "Job mail now reads Indeed's message notices as replies that wait on you, records a role-less confirmation, and under your December sixteenth rule keeps an email only when you must read it. The phone can tell you a reply waits, and a real step gets a mock session.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3890
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3891
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3892
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3893
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3901
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3903
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4025
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4028
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1450
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1480
+        }
+      ],
+      "next": [
+        "Watch the December eighteenth pass clear the Printglobe and Topstep emails",
+        "Check that Do it opens Indeed's messages page",
+        "Reword the phone's line so unmatched board notices can leave the inbox too"
+      ]
+    },
+    {
+      "id": "m-host",
+      "tag": "HOST",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3521
+      },
+      "said": "Conversation essays can run thirty minutes, the cast is framed by what each scene asks, and a livestream is now a source, redacted on your own computer.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3879
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3996
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3998
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3857
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3868
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4024
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1472
+        }
+      ],
+      "next": [
+        "The first livestream essays, once your computer is attached and the folder is shared",
+        "Your notes on Rigged Referees version two, before version three and the series look",
+        "Decide whether a conversation filled to every limit may pass home's one-megabyte ceiling"
+      ]
+    },
+    {
+      "id": "m-walk",
+      "tag": "WALK",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3282
+      },
+      "said": "A probe answered the one-jump question on the real app, and a whole day of Clock was walked for the promo. Six agents watched the cut as a focus group: no hook, the changed tile hard to see, and test-log words on screen.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4003
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4013
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4004
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4016
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4018
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4019
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4021
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4022
+        }
+      ],
+      "next": [
+        "You say whether to file the four app bugs the focus group found",
+        "The Saved notice takes taps beneath it and stays up too long, in the app"
+      ]
+    },
+    {
+      "id": "m-settings-map",
+      "tag": "SETTINGS-MAP",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2107
+      },
+      "said": "Every refusal for a full limit now carries its way out, every Limits row opens what it counts, and word sets became a cache of fifty, as you said.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3986
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3995
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3988
+        }
+      ],
+      "next": [
+        "Check on the phone whether the twenty-five megabytes counts the app's local storage",
+        "You say how one word set could be kept from leaving, and whether it counts against fifty"
+      ]
+    },
+    {
+      "id": "m-edges",
+      "tag": "EDGES",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3981
+      },
+      "said": "Filed from your walkthrough: nothing shown loses its edges. Its first two cases landed, a refusal's key and a Limits row that opens what it counts.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3986
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3995
+        }
+      ],
+      "next": [
+        "Word sets as a collection: preview, and acts on many at once"
+      ]
+    },
+    {
+      "id": "m-gwb",
+      "tag": "GWB",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2074
+      },
+      "said": "The seventy-eight stuck game recordings were diagnosed and fixed; they go home with the next run once the new build is installed. Game bites stop at forty minutes waiting for home.",
+      "landed": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3980
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3987
+        }
+      ],
+      "next": [
+        "You say whether a drag down on My data sends what waits",
+        "You say whether the game screen should mention a bite whose recording is gone",
+        "Interview and Rust Rounds audio join the same limit"
+      ]
+    },
+    {
+      "id": "m-engage",
+      "tag": "ENGAGE",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2533
+      },
+      "said": "From your walkthrough, a refusal is friction the app causes, so a seventh kind of event is filed to record it. Nothing landed for it this week.",
+      "landed": [],
+      "next": [
+        "Record refusals as friction, now that every refusal is one type"
+      ]
+    },
+    {
+      "id": "m-admin",
+      "tag": "ADMIN",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 2357
+      },
+      "said": "You restated it in the walkthrough: a content limit is your setting on the admin screen, seeded from code, and home caps routine content too. Filed, with no pull request yet.",
+      "landed": [],
+      "next": [
+        "Content limits as settings on the admin screen, starting with home's cap on routine content"
+      ]
+    },
+    {
+      "id": "m-intent",
+      "tag": "INTENT",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3973
+      },
+      "said": "Filed this week: every tap that waits on something outside the app shows it was taken, waits with a way out, and ends in words. The permission fixes are its precedent.",
+      "landed": [],
+      "next": [
+        "The first story: the shared piece, its check, and the waits still without words"
+      ]
+    },
+    {
+      "id": "m-ci-cost",
+      "tag": "CI-COST",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3974
+      },
+      "said": "Filed this week: each pull request should run its checks once. You set it as the priority after the intent epic. Nothing has started.",
+      "landed": [],
+      "next": [
+        "Read Codex's memos, then find what re-runs each pull request"
+      ]
+    },
+    {
+      "id": "m-desk",
+      "tag": "DESK",
+      "epic": {
+        "repo": "some-ui",
+        "kind": "issue",
+        "number": 3850
+      },
+      "said": "Filed from your conversation: a sandboxed agent on the desktop says what it's doing, for Clock to reconcile. Nothing is built.",
+      "landed": [],
+      "next": [
+        "You answer its four questions; then a sandbox spike"
+      ]
+    }
+  ],
+  "done": [
+    {
+      "id": "d-clock-live",
+      "title": "The live Clock: the Now face, the dial and the gap deck",
+      "said": "Clock's Today became the Now face: what you're doing, how long it usually runs, and Clock's guess to confirm when you've said nothing. You set what you're doing on a dial of your own modes, home, car, work and out, and home is sensed from home's own answers, with no location. A deck asks what today and yesterday left unsaid, routines are steps measured against targets, and every time now reads on the twelve-hour clock.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3849,
+          "title": "Dial what you're doing in Clock, a typed tree of modes",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3852,
+          "title": "Clock knows you're home from home's own answers",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3859,
+          "title": "Every time of day on the twelve-hour clock",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3867,
+          "title": "Today is the Now face, the day pager moves behind the timesheet",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3869,
+          "title": "The gap deck asks what today and yesterday left unsaid",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3878,
+          "title": "Routines are steps on the Now face, measured against targets",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3880,
+          "title": "Mark a routine step with no time, and finish a routine on leaving",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3882,
+          "title": "Past its usual, a task says what going on costs",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3883,
+          "title": "The gap deck never covers the page as Clock opens",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3884,
+          "title": "A kind of day can be its own case",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3886,
+          "title": "With nothing said, Now shows Clock's guess to confirm",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3887,
+          "title": "A tap on a task's glyph keeps it from now",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3888,
+          "title": "Dial in place on the Now face",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3889,
+          "title": "The dial's rings turn under the finger",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3895,
+          "title": "Find the Fill in sheet's time selects in its test",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3896,
+          "title": "Read the Now face at a pinned hour in its first test",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3897,
+          "title": "Hold the clock still while the app comes back in a test",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3898,
+          "title": "What was said runs on over a fact",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3899,
+          "title": "A check-in its fact vouches for runs to the fact's end",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3902,
+          "title": "Ask Still Drive? when what was said runs into another fact",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3904,
+          "title": "A step often left undone is pointed out on the dial",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-clock-senses",
+      "title": "Clock senses the car, your wake alarm and your phone time",
+      "said": "Clock now knows three things without you saying them. The car, from the Bluetooth adapter you choose, even with the app closed. Your wake alarm, sent home by the phone that stays at home, so the phone you carry plans the morning and bedtime from it. And, once you allow usage access, how many minutes each app was in front, never what was on screen. Home keeps each as a new kind of Clock record, and a second try at sending to home no longer drops its body.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3911,
+          "title": "Sense the car from its Bluetooth radio adapter",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3923,
+          "title": "Plan the wake at the alarm the phone at home has set",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3924,
+          "title": "Where the phone time went, read from the phones themselves",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3926,
+          "title": "A second try with a request body sends it",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3931,
+          "title": "The wake alarm's receiver is not exported, so the Play review passes",
+          "change": "defect"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1498,
+          "title": "Keep the phone's next alarm as an alarm record"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1504,
+          "title": "Keep the phone's app use as a usage record"
+        }
+      ]
+    },
+    {
+      "id": "d-clock-home",
+      "title": "Home keeps Clock's new records",
+      "said": "Home now keeps the modes you dial, the steps of a routine you tick or skip, and your answers to what Clock proposes. The list of Clock's kinds left home's database in one last rebuild, so a new kind is now a code change with no migration, and nothing written is ever rewritten.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1452,
+          "title": "Keep the dial's modes as a Clock record kind"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1456,
+          "title": "Hold Clock's record kinds in the type, its last rebuild"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1466,
+          "title": "Keep a routine's marked steps as a Clock record kind"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1476,
+          "title": "Keep your answer to a change Clock proposed"
+        }
+      ]
+    },
+    {
+      "id": "d-clock-rd",
+      "title": "Clock's reviewed redesign: Now guesses first, Today keeps things apart",
+      "said": "The redesign you reviewed is in the app. Now shows its guess as tiles and you fix only the first wrong piece, with the dial gone. Today keeps what you said, what apps recorded, what was sensed and what Clock guessed apart, and an edit's preview names every report it moves. The phone opens on Clock's headline, and an edit of something you said replaces it, counted once.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3934,
+          "title": "Today stops stretching a stale report over time you didn't report",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3936,
+          "title": "An edit of something said replaces it, counted once",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3940,
+          "title": "Prediction-first Now: fix the first wrong piece and say when",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3941,
+          "title": "Today keeps said, recorded, sensed and guessed apart",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3943,
+          "title": "The phone's home page opens on Clock's headline and its nudge",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3945,
+          "title": "Fit Now's start sheet on a phone held sideways, and run every fit test",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3955,
+          "title": "An edit's preview names every report whose shown run moves",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3966,
+          "title": "Hold the redesign's preview test to its time budget on CI",
+          "change": "defect"
+        }
+      ]
+    },
+    {
+      "id": "d-clock-practice",
+      "title": "Now offers practice that fits, and notes how you got there",
+      "said": "Now offers a practice when your plan holds an hour for it or a break leaves room, never while you drive or work on your projects, and never one you've already done today. On your yes to the ask, the app now notes how you reached each practice, from Clock's offer, a reminder or directly, and home keeps each offer so it can be judged later. My projects is a new mode at home for your own work on the apps.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3952,
+          "title": "Now offers practice that fits, and Open or Not now is the offer's visit",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3954,
+          "title": "Never offer practice done today, nor guess across a skipped hour",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3957,
+          "title": "Keep the offer and each way into a practice, tied to its evidence",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3963,
+          "title": "A My projects mode at home",
+          "change": "story"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1516,
+          "title": "Note how a practice was reached, and keep Clock's offers"
+        }
+      ]
+    },
+    {
+      "id": "d-clock-modes",
+      "title": "You edit Clock's modes yourself",
+      "said": "Clock's tree of modes is now your own data. Under the Clock wing's gear, Your modes lets you rename, recolour, change an icon, reorder, hide, and add a task or a mode, and Save keeps one whole version. Home keeps every version, and a saved one is never changed by a later update to the built-in tree.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3967,
+          "title": "Read the mode tree as a value, the built-in one until yours",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3968,
+          "title": "Keep each version of your tree of modes, and read the newest",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3971,
+          "title": "Edit Clock's modes from the wing's settings",
+          "change": "story"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1520,
+          "title": "Home keeps each version of your tree of modes"
+        }
+      ]
+    },
+    {
+      "id": "d-perms",
+      "title": "Permissions: one page, and every wait ends in words",
+      "said": "Settings has a Permissions page listing everything the app can hold, what each is for, whether it's on, and a tap to turn it on, naming the phone it reads. When the app waits on Android's question, it now says what it waits on, offers Not now, gives up on its own if Android never asks, and asks one question at a time. Choosing your car's Bluetooth no longer leaves a grey, silent screen.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3912,
+          "title": "Settings, Permissions, from one table the manifest and Play review agree with",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3961,
+          "title": "Choose says what it waits on and offers Not now",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3970,
+          "title": "Every wait on Android's permissions says so, and settles",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4015,
+          "title": "An ask for a permission Android holds is granted, however it ends",
+          "change": "defect"
+        }
+      ]
+    },
+    {
+      "id": "d-room",
+      "title": "A full phone hands you the key",
+      "said": "Your walkthrough found the phone at twenty-three and a half of its twenty-five megabytes, with seventy-eight game recordings never sent home. They were stuck because sending made a copy first, and a full phone refused the copy; now a recording goes home straight from where it was recorded. Every refusal for a full limit now names its way out, every Limits row opens what it counts, a new page shows what fills the phone, Korean word sets are a cache of fifty, and game bites stop at forty minutes waiting for home.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3980,
+          "title": "A phone too full for a copy sends home straight from its store",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3986,
+          "title": "Every full refusal carries its key",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3987,
+          "title": "No new bite starts past forty minutes waiting for home",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3988,
+          "title": "Word sets are a cache, first in first out at fifty",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3995,
+          "title": "Every Limits row opens what it counts; what fills this phone",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-jobmail",
+      "title": "Job mail: board notices read, and only what you must read stays",
+      "said": "Indeed's notice that an employer wrote to you is now recorded as a reply that waits on you, with the board's badge, and its card opens the board's messages page. A confirmation naming a company and no role is recorded. Under your rule of December sixteenth, an email stays only when you must read it to act: confirmations, board notices and viewed notes go once they're recorded. A phone notification can now say a reply waits, and a real interview step gets a mock session on home.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3890,
+          "title": "A board's message notice is recorded as a reply",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3891,
+          "title": "Record a confirmation that names the company and no role",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3892,
+          "title": "Trash a confirmation once its application is kept",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3893,
+          "title": "Tell the phone when a reply waits",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3901,
+          "title": "A board's message notice opens the board's messages page",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3903,
+          "title": "A reply from a board's notice wears the board's badge",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4025,
+          "title": "A job email stays only when you must read it to act",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4028,
+          "title": "The finish step's missing-folder message says to copy first",
+          "change": "defect"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1450,
+          "title": "Mock sessions for a real job step"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1480,
+          "title": "Tell the phone when a reply waits on you"
+        }
+      ]
+    },
+    {
+      "id": "d-oxc",
+      "title": "Lint and format moved to the Rust toolchain",
+      "said": "You said go on December twelfth, and all four phases landed the same day. Formatting the whole repo takes under a second instead of twenty, ESLint is retired with every rule now run by Oxlint, and TypeScript moved to version seven. Linting everything went from about four minutes to under one, and typechecking from eighty-one seconds to thirty.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3855,
+          "title": "Format with Oxfmt instead of Prettier"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3856,
+          "title": "Run type-aware lint under Oxlint",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3858,
+          "title": "Typecheck and build on TypeScript seven",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3870,
+          "title": "Run every rule under Oxlint and retire ESLint",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3875,
+          "title": "Drop the old lint cache ignore line",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-essays",
+      "title": "Conversation essays: thirty minutes, a framed cast, and a livestream source",
+      "said": "A conversation essay may now run up to thirty minutes and eighty turns, on your words for the Clock essay. The cast is framed by what each scene asks, close on a long line, medium on a question, instead of pinned to one corner. Your livestream can now be a source, cut and redacted on your own computer so only the redacted cuts leave it. How an essay is written down grew too, including your thesis essay with its three voices.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3879,
+          "title": "A conversation runs up to thirty minutes and eighty turns",
+          "change": "story"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1472,
+          "title": "Home takes a conversation of up to thirty minutes"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3996,
+          "title": "The cast is framed by what each scene asks",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3998,
+          "title": "A livestream as an essay's source, redacted on your computer",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3857,
+          "title": "Nothing in an essay is left implicit",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3868,
+          "title": "An essay's source starts at your first message",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4024,
+          "title": "A thesis essay's voices, and a still that pushes in",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-walk",
+      "title": "A whole day of Clock walked on the real app",
+      "said": "A probe answered your question about Clock and time on the real debug app: moving the clock past a task's end moved the forecast, kept the record, and left a duplicate and a gap, now filed. Then a whole day of Clock was walked on the app for the promo, and each thing that stopped it on the device was fixed in the walk.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4003,
+          "title": "A Clock time-jump probe on the debug app",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4013,
+          "title": "A whole day of Clock on the app, for the promo",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4004,
+          "title": "Walk resume comes back by the app's plain icon",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4016,
+          "title": "A walk's own start is set before its app starts",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4018,
+          "title": "Each arrival waits for Clock's face to catch up",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4019,
+          "title": "The car stand-in tells Clock each stretch's edge",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4021,
+          "title": "Clock walks close the Saved notice before tapping Timesheet",
+          "change": "defect"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4022,
+          "title": "Fit the day's words to the walk's frames",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-pages",
+      "title": "The public site: Investigations, the accordion and the latest drop",
+      "said": "The public portfolio got a fixed evidence stage on desktop and tells five stories through an accordion. Investigations gained a comic of Mochi and Tin Bird and technical write-ups, with their screenshots frozen and published as a checked release by a workflow you run. The newest app now leads under a Latest drop badge, and Clock is the first, shown once its capture passes and you approve a Pages release.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3881,
+          "title": "A fixed evidence stage for the desktop portfolio",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3885,
+          "title": "Five scenarios through the portfolio accordion",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3914,
+          "title": "Investigations, with a comic and technical write-ups",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3918,
+          "title": "Publish a frozen capture as its release, from a workflow",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3956,
+          "title": "The newest app leads the portfolio, and Clock is its first drop",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-deploy",
+      "title": "Release two hundred and fifty's rollback explained, and guarded",
+      "said": "Last week's open question is answered. Release two hundred and fifty rolled back because home ran an older server image on a newer layout that needs a folder only the newer image makes. Home's deploy now refuses such a release before it replaces anything, and says what was missing.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1501,
+          "title": "Hold the release's images to what main requires",
+          "change": "defect"
+        }
+      ]
+    },
+    {
+      "id": "d-housekeeping",
+      "title": "Housekeeping for the sessions",
+      "said": "Workflow pieces nothing used were pruned, as you approved. The coordinating sessions' skill took in two runs' lessons, and a Drive file too big for the connector now goes whole through the service account.",
+      "pulls": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3917,
+          "title": "Prune vestigial workflow pieces",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3929,
+          "title": "Run the root checks without user systemd; fold run lessons in",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4027,
+          "title": "Fold the December fourteenth to seventeenth run's lessons in",
+          "change": "story"
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4023,
+          "title": "A file over the connector's limit goes whole to Drive",
+          "change": "story"
+        }
+      ]
+    },
+    {
+      "id": "d-release",
+      "title": "Home's release moved forward, a step at a time",
+      "said": "Home's release moved forward 72 times this week, each a small step carrying what merged. Release three hundred and thirteen carried your own tree of modes, and no release rolled back.",
+      "pulls": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1454,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1457,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1458,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1460,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1461,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1462,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1463,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1464,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1465,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1467,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1469,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1471,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1473,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1474,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1475,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1477,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1478,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1479,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1481,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1483,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1484,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1485,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1486,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1487,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1488,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1489,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1490,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1491,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1492,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1493,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1494,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1495,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1496,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1497,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1500,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1502,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1505,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1506,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1507,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1508,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1509,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1510,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1511,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1512,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1513,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1514,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1515,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1517,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1518,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1519,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1521,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1522,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1523,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1525,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1526,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1527,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1528,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1529,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1530,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1531,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1532,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1533,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1534,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1535,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1536,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1537,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1538,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1539,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1540,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1541,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1542,
+          "title": "Home's next release"
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1543,
+          "title": "Home's next release"
+        }
+      ]
+    }
+  ],
+  "gray": [
+    {
+      "id": "g-clock-said",
+      "title": "What you said in Clock is read the same way every time",
+      "said": "Clock's promises on reading your day were declared or widened. What you said runs on over a fact, an edit replaces the whole saying and is counted once, a gap review holds only where it says over something, Now never offers practice done today, and the edit preview names every report it moves. Each is held by a test over every order and boundary it names.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3898
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3934
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3936
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3940
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3941
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3943
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3954
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3955
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3966
+        }
+      ]
+    },
+    {
+      "id": "g-clock-tests",
+      "title": "Clock's tests hold at any hour",
+      "said": "Three test promises now hold Clock's screens at a pinned hour, across a minute's turn and a time zone, on a loaded machine, and on a fresh install whose deck is due.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3883
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3895
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3896
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3897
+        }
+      ]
+    },
+    {
+      "id": "g-perms",
+      "title": "Asking Android always settles",
+      "said": "CBT1 and CBT2 hold that every ask of Android, for a permission or the car's devices, ends in words, however it ends, a late answer included, and that an answer for a permission already held is read as granted. PLAY1 holds that what the app exports passes the Play review, and NA2 that a second try at sending home carries its body.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3961
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3970
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4015
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3931
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3923
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3924
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3926
+        }
+      ]
+    },
+    {
+      "id": "g-jm1",
+      "title": "Board notices in job mail",
+      "said": "JM1 now holds that a job board's notice is read by its board and shape, recorded before it is trashed, and that the finish step's message says to copy your decisions first, so nothing you took back is trashed.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3890
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4025
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4028
+        }
+      ],
+      "promise": "JM1"
+    },
+    {
+      "id": "g-uifit",
+      "title": "Every fit test runs",
+      "said": "UF1 holds that every screen-fit test runs on a pull request, and UF2 to UF4 hold the interview cue line, a Rust Rounds row and the Now sheet to a narrow phone, with the fonts CI draws.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3945
+        }
+      ]
+    },
+    {
+      "id": "g-essays",
+      "title": "The cast's framing and the livestream's redaction",
+      "said": "HFR1 holds that each scene frames the cast by what it asks, the same for every essay. LSR1 to LSR5 hold that a livestream cut is scanned and redacted fail-closed, so nothing unread or unredacted leaves your computer.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3996
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3998
+        }
+      ]
+    },
+    {
+      "id": "g-walk",
+      "title": "The walks wait for the app",
+      "said": "WALK12 to WALK16 hold that a walk enters by the app's plain icon, sets its clock before the app starts, waits for the face to catch up on each arrival, tells Clock each car edge, and closes the Saved notice before its next tap.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4004
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4016
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4018
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4019
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4021
+        }
+      ]
+    },
+    {
+      "id": "g-room",
+      "title": "Recordings go home with no room for a copy",
+      "said": "VO3 holds that a recording goes home whatever room the phone has, with home's answer and a retry said; it breaks an older promise whose proof assumed room for a copy. GWR1 holds that the game bites' limit and the outbox count the same bites.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3980
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3987
+        }
+      ]
+    },
+    {
+      "id": "g-rl9",
+      "title": "A release that can't run main's layout is refused",
+      "said": "RL9 was broken by release two hundred and fifty and now holds that home's deploy refuses a release whose images don't provide what main's layout requires, before anything is replaced.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1501
+        }
+      ],
+      "promise": "RL9"
+    }
+  ],
+  "mine": [
+    {
+      "id": "c-c2130",
+      "title": "Clock's modes are built over its own record",
+      "options": [
+        "Home Assistant's presence and helpers on home",
+        "A tag tracker such as Traggo or Kimai",
+        "A typed tree of modes over Clock's own record"
+      ],
+      "chose": 2,
+      "why": "Every tool weighed kept a second record outside Clock's plan and guesses.",
+      "undo": "Record a call that moves it, and fold the modes into the tool it names.",
+      "said": "Claude's call, and you agreed. Clock's modes are one typed tree over its own record, after eleven tools were weighed. Home Assistant came closest, but needed the location permission and kept a second record.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3845
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3703
+        }
+      ]
+    },
+    {
+      "id": "c-c2133",
+      "title": "Home is sensed from home's own answers",
+      "options": [
+        "Home's answers on the phone's link",
+        "The presence pings",
+        "The Wi-Fi name, with the location permission",
+        "Geofencing"
+      ],
+      "chose": 0,
+      "why": "Which signal says you're home is a privacy choice no check settles.",
+      "undo": "Stop writing link records; the dial then offers every place.",
+      "said": "Claude's call, and you agreed. Clock knows you're home when home answers the phone on the home network, never from location or the Wi-Fi name, which need the location permission.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3845
+        }
+      ]
+    },
+    {
+      "id": "c-c2165",
+      "title": "TypeScript seven now, not waiting for seven point one",
+      "options": [
+        "Seven point zero now, seven point one later as a routine bump",
+        "Wait for seven point one stable",
+        "The seven point one release candidate now"
+      ],
+      "chose": 0,
+      "why": "After the move nothing here reads TypeScript's own interface, so waiting bought nothing.",
+      "undo": "Set TypeScript back to six and restore the replaced readers.",
+      "said": "Claude's call alone. The repo moved to TypeScript seven point zero right away, since nothing here reads its interface any more and seven point one is a routine bump later.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3854
+        }
+      ]
+    },
+    {
+      "id": "c-c2170",
+      "title": "Every time on the twelve-hour clock",
+      "options": [
+        "One shared twelve-hour formatter, upper-case AM and PM",
+        "The same in lower case",
+        "A Clock-only formatter",
+        "The phone's locale"
+      ],
+      "chose": 0,
+      "why": "You read twenty-four-hour times as military time; how a time reads is a look you'd notice.",
+      "undo": "Change the one shared formatter; every shown time follows.",
+      "said": "Claude's call alone. Every time Clock shows, and your Pacific times in Jobs and Rust, now reads like eight thirty PM, through one formatter.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3859
+        }
+      ]
+    },
+    {
+      "id": "c-c2171",
+      "title": "Clock shows the phone's own time zone",
+      "options": [
+        "The phone's own zone",
+        "Always Los Angeles"
+      ],
+      "chose": 0,
+      "why": "Pinning a zone would read wrong the day you travel.",
+      "undo": "Pin Los Angeles for every Clock time.",
+      "said": "Claude's call alone. Clock keeps the phone's zone, Pacific while you're in Los Angeles, and follows you if you travel. If you still see times hours off, the undo pins Los Angeles.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3859
+        }
+      ]
+    },
+    {
+      "id": "c-c2200",
+      "title": "A conversation may run thirty minutes",
+      "options": [
+        "Thirty minutes and eighty turns",
+        "Thirty minutes, turns kept at forty",
+        "No bound"
+      ],
+      "chose": 0,
+      "why": "A length bound is policy, moved on your words for the Clock essay.",
+      "undo": "Set the bounds back in the conversation policy.",
+      "said": "Claude's call alone. On your words, the conversation bound moved from twenty to thirty minutes, with eighty turns and points so a longer essay isn't cut short by its count.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3879
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1472
+        }
+      ]
+    },
+    {
+      "id": "c-c2204",
+      "title": "The gap deck never comes up as Clock opens",
+      "options": [
+        "Wait two minutes after opening",
+        "Show it at once",
+        "Only while Clock is already open",
+        "A button, with no moment"
+      ],
+      "chose": 2,
+      "why": "Opening Clock to say one thing and meeting a deck is friction you'd feel.",
+      "undo": "Bring the deck at once again, as the first rule did.",
+      "said": "Claude's call alone. The deck that asks what you left unsaid waits until you're already in Clock, never meeting you as it opens or as the app comes back.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3883
+        }
+      ]
+    },
+    {
+      "id": "c-c2211",
+      "title": "Still Drive? when what you said runs into another fact",
+      "options": [
+        "Ask you to confirm on the Now face",
+        "End it silently at the fact",
+        "Let it run on"
+      ],
+      "chose": 0,
+      "why": "Which of two disagreeing sources wins is yours to see, not Clock's to guess.",
+      "undo": "End what was said at the fact without asking.",
+      "said": "Claude's call alone. When something you said is still running into a fact that disagrees, like a drive into a shift, Now asks Still Drive? instead of guessing.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3902
+        }
+      ]
+    },
+    {
+      "id": "c-c2233",
+      "title": "A board's message notice reads as a reply that waits",
+      "options": [
+        "Record it as a reply that waits on you",
+        "Leave it as too vague to read"
+      ],
+      "chose": 0,
+      "why": "A rejection could hide behind the board's login, so reading it as waiting is a guess either way.",
+      "undo": "Record a call that moves it, and leave such notices in the inbox again.",
+      "said": "Claude's call alone. Indeed's notice that an employer wrote to you is recorded as a reply that waits on you, even though a rejection could be behind the login.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3890
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3789
+        }
+      ]
+    },
+    {
+      "id": "c-c2234",
+      "title": "A notification switch per kind",
+      "options": [
+        "One switch for every Jobs notice",
+        "A switch per kind: the morning run, a reply that waits"
+      ],
+      "chose": 1,
+      "why": "Which notices reach your phone is yours to feel.",
+      "undo": "Fold the two switches into one.",
+      "said": "Claude's call alone. Jobs' notices are one family, the morning run and a reply that waits, each with its own switch under one Android ask.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3893
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1480
+        }
+      ]
+    },
+    {
+      "id": "c-c2240",
+      "title": "Sensing the car is built small",
+      "options": [
+        "A small plugin in the app, the second sensed place",
+        "Location or GPS",
+        "An outside automation app"
+      ],
+      "chose": 0,
+      "why": "Which signal Clock reads is a privacy choice, and no tool did it without location.",
+      "undo": "Remove the car's plugin and its receiver.",
+      "said": "Claude's call alone. The car is sensed from its Bluetooth adapter by a small piece of the app, with no GPS, location or Play Services.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3911
+        }
+      ]
+    },
+    {
+      "id": "c-c2241",
+      "title": "The car wins over home",
+      "options": [
+        "The car wins",
+        "Home wins"
+      ],
+      "chose": 0,
+      "why": "In the car on the driveway both are true; which reads is a look you'd notice.",
+      "undo": "Order home before the car in the sensed places.",
+      "said": "Claude's call alone. When the car and home are both sensed, in the car on the driveway, Clock reads the car.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3911
+        }
+      ]
+    },
+    {
+      "id": "c-c2243",
+      "title": "A car stretch whose end was missed is kept",
+      "options": [
+        "Drop the open stretch",
+        "Keep it with its end unknown, and ask when you left"
+      ],
+      "chose": 1,
+      "why": "Dropping it would lose a record of yours.",
+      "undo": "Drop the stretch and the deck's card for it.",
+      "said": "Your call. A drive whose disconnect the phone missed is kept with its end unknown, and the gap deck asks when you left the car.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3911
+        }
+      ]
+    },
+    {
+      "id": "c-c2252",
+      "title": "Recordings to your own home declared on Play",
+      "options": [
+        "Declare what a paired phone copies home as collected",
+        "Declare nothing, since home is yours"
+      ],
+      "chose": 0,
+      "why": "How a home server reads on Play's form is a judgment, not a rule.",
+      "undo": "Record a call that moves it, and change the form's answers.",
+      "said": "Claude's call alone. Every permission records its Data safety answer, and what a paired phone copies to your own home is declared as collected, optional and not shared.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3912
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3910
+        }
+      ]
+    },
+    {
+      "id": "c-c2254",
+      "title": "The phone at home sends its alarm home itself",
+      "options": [
+        "Only when you open the app on it",
+        "Itself, also with the app closed"
+      ],
+      "chose": 1,
+      "why": "It decides whether the phone at home works without you opening it.",
+      "undo": "Remove the phone's own sender; readings go only when the app is open.",
+      "said": "Your call. The phone that stays at home sends each wake alarm home on its own, so the phone you carry can plan your morning from it.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3923
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1498
+        }
+      ]
+    },
+    {
+      "id": "c-c2256",
+      "title": "Phone time read from Android itself",
+      "options": [
+        "ActivityWatch or another tracker",
+        "Daily totals per app",
+        "Stretches of use, by app"
+      ],
+      "chose": 2,
+      "why": "You ruled out a third-party tracker; daily totals wouldn't say when.",
+      "undo": "Remove the usage reader and its row in Permissions.",
+      "said": "Claude's call alone. Where your phone time goes is read from Android's own usage record, as stretches by app, never what was on screen, after you ruled out outside trackers.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3924
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1504
+        }
+      ]
+    },
+    {
+      "id": "c-c2261",
+      "title": "Clock's record cap stays at ten thousand",
+      "options": [
+        "Keep ten thousand and revisit",
+        "Raise it now",
+        "Let go of records home holds"
+      ],
+      "chose": 0,
+      "why": "A cap on your record is yours.",
+      "undo": "Raise the cap by a call that moves this one.",
+      "said": "Your call. Clock's cap stays at ten thousand records, though phone use fills it in about six months instead of eight; it is revisited before then.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3925
+        }
+      ]
+    },
+    {
+      "id": "c-c2301",
+      "title": "One tap to save a start",
+      "options": [
+        "One tap under Save start time",
+        "A slide with a confirm sheet",
+        "A confirm sheet after every tap"
+      ],
+      "chose": 0,
+      "why": "How saving feels is something you'd notice every time.",
+      "undo": "Put a confirm step in front of the quick starts.",
+      "said": "Claude's call alone. With the dial gone, a start is saved by one tap, now or five minutes ago, or through a sheet for any other time. Nothing is kept by a gesture.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3940
+        }
+      ]
+    },
+    {
+      "id": "c-c2321",
+      "title": "Today keeps what you said apart",
+      "options": [
+        "One list mixing said, sensed and guessed",
+        "Said and recorded first, where the phone was dashed, guesses in their own list"
+      ],
+      "chose": 1,
+      "why": "How a day reads is a look you'd notice.",
+      "undo": "Merge the lists again.",
+      "said": "Claude's call alone. Before now, Today lists only what you said, what apps recorded and the day's facts. Where your phone was is a dashed line, and Clock's guesses sit apart under Unconfirmed time.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3941
+        }
+      ]
+    },
+    {
+      "id": "c-c2340",
+      "title": "The phone's home page opens on Clock",
+      "options": [
+        "A headline card above the wings",
+        "A banner across the top",
+        "A line in the Clock wing's card",
+        "No change"
+      ],
+      "chose": 0,
+      "why": "What you see first on the phone is a look you'd notice.",
+      "undo": "Give the home page its plain header again.",
+      "said": "Claude's call alone. The phone's home page opens on Clock's headline, what Clock has for now and how it knows, then one line nudging the next practice.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3943
+        }
+      ]
+    },
+    {
+      "id": "c-c2371",
+      "title": "Clock joins the landing as a story",
+      "options": [
+        "A portfolio story only",
+        "A story and a feature",
+        "A story and a show episode"
+      ],
+      "chose": 0,
+      "why": "What the public page says of a new app is yours to see.",
+      "undo": "Add Clock as a feature too.",
+      "said": "Claude's call alone. Clock joins the public landing as a portfolio story filmed by a walk on the app, not as a feature, so it waits for no extra still or clip.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3956
+        }
+      ]
+    },
+    {
+      "id": "c-c2390",
+      "title": "The app notes how you reached each practice",
+      "options": [
+        "Note the route, the start and the offer",
+        "Only the route",
+        "Keep nothing about how a practice was reached"
+      ],
+      "chose": 0,
+      "why": "It records more about how you use the app.",
+      "undo": "Record a call that moves it, and stop the entries and offer records.",
+      "said": "Your call. You answered the ask: the app notes how you reached each practice, from Clock's offer, a reminder or directly, and the offer it came from.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3951
+        }
+      ]
+    },
+    {
+      "id": "c-c2395",
+      "title": "My projects is a mode at home",
+      "options": [
+        "A mode at home, counted as work",
+        "A place of its own",
+        "No mode"
+      ],
+      "chose": 0,
+      "why": "How your own project time counts shows in every reading of your day.",
+      "undo": "Remove the mode; its records read as other.",
+      "said": "Claude's call alone. Your work on your own apps is one yellow mode at home, counted as work, and a shift vouches only for work at the job.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3963
+        }
+      ]
+    },
+    {
+      "id": "c-c2399",
+      "title": "A rename re-words past days",
+      "options": [
+        "Past records named by today's tree",
+        "Past records named as they were when kept"
+      ],
+      "chose": 0,
+      "why": "How old days read after you edit your modes is a look you'd notice.",
+      "undo": "Name each past record by the version in force when it was kept.",
+      "said": "Claude's call alone. When you rename or redraw a mode, past days in Today and the timesheet read by your tree as it is now.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3968
+        }
+      ]
+    },
+    {
+      "id": "c-c2403",
+      "title": "One permission question at a time",
+      "options": [
+        "Hand each answer to whichever ask waits",
+        "Drop answers to asks given up",
+        "No new question while an answer is due"
+      ],
+      "chose": 2,
+      "why": "A late answer could otherwise settle the wrong permission.",
+      "undo": "Let a new ask launch while an earlier answer is due.",
+      "said": "Claude's call alone. The app asks Android one permission question at a time. While an earlier answer is due, a new ask says at once that Android hasn't finished.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3970
+        }
+      ]
+    },
+    {
+      "id": "c-c2405",
+      "title": "Every full refusal carries its key",
+      "options": [
+        "A button written at each site",
+        "Every key opens Limits",
+        "One type whose way out is required"
+      ],
+      "chose": 2,
+      "why": "Which page frees room is a judgment for each refusal.",
+      "undo": "Point a refusal's key at another page.",
+      "said": "Claude's call alone. On your words, if I block you, I give you the key: every refusal for a full limit is one type with a required way out, a page, a step, or a plain reason.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3986
+        }
+      ]
+    },
+    {
+      "id": "c-c2410",
+      "title": "Game bites stop at forty minutes waiting",
+      "options": [
+        "No limit of their own",
+        "Offer the oldest bite for removal",
+        "Refuse a bite after it was said",
+        "Refuse a new bite before it starts"
+      ],
+      "chose": 3,
+      "why": "A cap on your recordings decides what you can say and when.",
+      "undo": "Move the forty-minute limit, or drop it.",
+      "said": "Claude's call alone. Past forty minutes of game audio home doesn't hold yet, a new bite doesn't start, and the screen says why and what frees room. Nothing kept is let go for it.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3987
+        }
+      ]
+    },
+    {
+      "id": "c-c2415",
+      "title": "Word sets are a cache of fifty",
+      "options": [
+        "Keep every word set",
+        "A cache of fifty, first in first out"
+      ],
+      "chose": 1,
+      "why": "Which of your things the app may let go is yours.",
+      "undo": "Set the cap back to sets in use.",
+      "said": "Your call. A word set has no value of its own; what you make of it does. The phone keeps fifty, and the oldest leaves only once home holds it, with your paces and answers kept.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3983
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3988
+        }
+      ]
+    },
+    {
+      "id": "c-c2421",
+      "title": "A livestream is folded into the essays",
+      "options": [
+        "Tools on your own computer, folded in",
+        "Home's transcriber",
+        "A hosted redaction service",
+        "A new pipeline beside the essays"
+      ],
+      "chose": 0,
+      "why": "Your raw footage may not leave your computer, and the essays already have a pipeline.",
+      "undo": "Drop the stream tools; essays go back to takes and stills.",
+      "said": "Claude's call alone. A livestream is a new source for conversation essays, cut and redacted with open tools on your own computer, so only redacted cuts leave it.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3998
+        }
+      ]
+    },
+    {
+      "id": "c-c2432",
+      "title": "A thesis essay is a conversation essay",
+      "options": [
+        "A kind of conversation essay",
+        "A format of its own"
+      ],
+      "chose": 0,
+      "why": "It sets how your opinion pieces sound.",
+      "undo": "Remove the thesis essay from the essay method.",
+      "said": "Your call. A thesis essay is a conversation essay with three voices: you give the intuition in plain words, the agent makes it precise and falsifiable, on a black stage with one diagram.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3521
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4024
+        }
+      ]
+    },
+    {
+      "id": "c-c2433",
+      "title": "A job email stays only when you must read it",
+      "options": [
+        "Keep every job email",
+        "Keep only what you must read to act"
+      ],
+      "chose": 1,
+      "why": "What leaves your inbox is yours.",
+      "undo": "Record a call of yours that moves it.",
+      "said": "Your call. Rejections, notices and confirmations go once recorded; the only email that stays is one whose follow-up needs you to read it.",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3789
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 4025
+        }
+      ]
+    },
+    {
+      "id": "c-rollback-check",
+      "title": "A release's folders are checked at deploy",
+      "options": [
+        "Check when home deploys",
+        "Check when a pull request merges"
+      ],
+      "chose": 0,
+      "why": "Only home knows which images it will run.",
+      "undo": "Add a merge-time check beside the deploy's.",
+      "said": "Claude's call alone. Whether a release's images provide what main's layout needs is checked when home deploys, before anything is replaced, not when a pull request merges.",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1501
+        }
+      ]
+    }
+  ],
+  "asks": [
+    {
+      "id": "ask-3910",
+      "question": "When the app goes to Google Play, will you fill in its Data safety form and link a privacy policy in Play Console?",
+      "said": "Filed this week, a checklist of two steps for when the app goes to Google Play. Fill in the Data safety form in Play Console from what the app already records: what a paired phone copies to your home, collected and optional, never shared. Then link a privacy policy page, which every app on Play needs. It unblocks the app's first Play listing, and nothing before it.",
+      "whyYours": "Play Console is your account; an agent can't sign in to it or publish a privacy policy in your name.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "the app's first Play listing, and nothing before it"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3908
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3686",
+      "question": "Will you set up Firebase so home can tell the phone when the morning run is in?",
+      "said": "Filed on December fifth, a checklist of six steps. Make a Firebase project under your Google account, register the Android app and put its file in as a repository secret, make a key that only sends notifications and put it on home, then turn on the switch in Settings. Home waits on it, and it unblocks a notification on the phone when the morning run is in, and closing that epic.",
+      "whyYours": "It needs a Firebase project and a service-account key made under your own Google account, and a key on home.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "a notification on the phone when the morning run is in, and closing epic #2051"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2051
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2068
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 2070
+        },
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 471
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3433",
+      "question": "Will you deploy home and install the new APK, so the stuck video essays can render?",
+      "said": "A checklist of ten steps on home and the phone: remove the retired speech containers, deploy home, check the mailbox bell, approve and install the APK, hear the stuck Rust Rounds takes again, record the Rust Rounds opening, and check the interview week and the essays. It unblocks the two stuck video essays, the walkthroughs' counts and the site pictures' next step.",
+      "whyYours": "Each step runs on home or on your phone, which no session can reach.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "the w47 and w48 video essays, the walkthroughs' next-screen counts, and the site pictures' next step (#3423)"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3070
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2231
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2931
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3411
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3423
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 787
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3621",
+      "question": "Will you sharpen Mochi's quiz bank, and answer its five game questions?",
+      "said": "A checklist of three steps: sharpen the quiz's rounds in the question bank, answer its five game questions, and say it's ready. A session waits on it, and it unblocks recording your takes, then the quiz's podcast version.",
+      "whyYours": "The questions are said in your character's voice, and what you want to be tested on is your call.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "recording your takes, then the quiz's podcast version"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3620
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3450",
+      "question": "Should the Game Week essay's script go to home in the mailbox's existing brief folder, as the Rust Rounds and interview essays' do, or in a new cuts folder as first planned?",
+      "said": "Home could get the Game Week essay's script through the mailbox's existing brief folder, beside the other essays', or through a new cuts folder as you approved in October. The recommendation is the existing folder: it works as built now.",
+      "whyYours": "You approved a new folder for the render pack on Oct 26; sending its successor through an existing one changes a shape you approved.",
+      "options": [
+        {
+          "says": "The existing brief folder, beside the other essays' scripts",
+          "unblocks": "home rendering the Game Week essay, as built now"
+        },
+        {
+          "says": "A new cuts folder of its own, as approved on Oct 26",
+          "unblocks": "the same, once the folder and its role are added to the mailbox"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2074
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2083
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3441
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3441",
+      "question": "Should home's weekly Game Week file go in the mailbox's existing index folder, or in a new folder of its own as first planned?",
+      "said": "Home could send the Game Week essay's week file through the mailbox's existing index folder, keeping only the latest, or a new folder of its own that keeps every week, as you approved in October. It's the first time a game bite's words leave home. The recommendation is the existing folder.",
+      "whyYours": "You approved a new folder for it on Oct 26; using a different one changes a shape you approved, and it is the first time a game bite's words leave home.",
+      "options": [
+        {
+          "says": "The existing index folder, kept as the latest file only, like the Rust Rounds and interview essays",
+          "unblocks": "the Game Week essay's week file and its writer, as built now"
+        },
+        {
+          "says": "A new folder of its own, every week's file kept, as approved on Oct 26",
+          "unblocks": "the same, once the folder is added to the mailbox and the file is moved to it"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2074
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2082
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3446",
+      "question": "Does the claims ledger's first version go ahead with eight measures (challenges won later) and claims worded as highest/lowest, above/below and rising/falling?",
+      "said": "The claims ledger's first version could go ahead with eight measures, each worded by direction, or keep the best and worst wording, or wait to ship nine once challenges won can be read. The recommendation is to go ahead as built.",
+      "whyYours": "The scenario list is released by your decision, and a released version never changes, so its first claims version is yours to approve.",
+      "options": [
+        {
+          "says": "Yes, as built: eight measures, worded by direction",
+          "unblocks": "the claims list on the phone and on home, then the writer's claims (#3041)"
+        },
+        {
+          "says": "Yes, but keep the wording best/worst and better/worse",
+          "unblocks": "the same, once both sides rename the sides; going for it on fourth down then takes only best/worst-free claims"
+        },
+        {
+          "says": "Wait until challenges won can be read, and ship nine",
+          "unblocks": "nothing until a challenge reader is tested on real games"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3041
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2074
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3431",
+      "question": "Will you start the Playwright 1.65.1 move and prove the compositions on home once it lands?",
+      "said": "A checklist of two steps: start the move to Playwright one point sixty-five, then prove the compositions on home's render service once it lands. It unblocks the browser tests and compositions on the new version.",
+      "whyYours": "The proof runs on home's render service, which no session can reach.",
+      "options": [
+        {
+          "says": "Done",
+          "unblocks": "Playwright 1.65.1 for the e2e suites and the compositions, and closing #3231"
+        },
+        {
+          "says": "Not yet",
+          "unblocks": "nothing yet"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3231
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3135",
+      "question": "When home says it is overloaded, should the phone wait as asked and then go back to its usual pace, or keep sending more slowly for a day, as it does now?",
+      "said": "After home says it's overloaded, the phone could wait as asked and then go back to its usual pace, or stay slower for a day as it does now. The recommendation is to wait as asked, which amends a promise you agreed.",
+      "whyYours": "It changes how the app behaves after a storm and amends a promise you agreed (AD3), so it is a product call.",
+      "options": [
+        {
+          "says": "Wait as asked, then go back to the usual pace; only home's 'too many requests' slows the phone for a day",
+          "unblocks": "the AD3 amendment and its HERD story PR"
+        },
+        {
+          "says": "Keep it as it is: an overload slows the phone for a day, like 'too many requests'",
+          "unblocks": "nothing; the ask closes and AD3 stands"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3100
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3134
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3112
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3167",
+      "question": "When the phone can't tell how much browser storage it is using, should it refuse a new save, or count a cautious figure and let the save through?",
+      "said": "When the phone can't tell how much storage it uses, it could count a cautious figure and let the save through, or refuse the save. The recommendation is the cautious figure, so no save is refused for this reason.",
+      "whyYours": "It trades a save refused now against a backup that may later leave things out: a call about your own record, not a code one.",
+      "options": [
+        {
+          "says": "Count a cautious figure (say, the most the browser storage has ever used) and let the save through, with a note in This phone",
+          "unblocks": "#3159 with no save ever refused for this reason"
+        },
+        {
+          "says": "Refuse the save and say the phone couldn't check its room",
+          "unblocks": "#3159 with the backup never overrun"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3159
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3154
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-3058",
+      "question": "Listening to one or two of your week-47 answers beside their transcripts, are the fillers you hear in the words?",
+      "said": "After your first interview week, do the fillers you hear show up in the transcripts? If yes, the essay says the counts plainly; if some are missing it keeps saying at least; if many are missing, home tries a stronger verbatim setting.",
+      "whyYours": "Only you can hear your own takes and judge whether the transcript caught what you said.",
+      "options": [
+        {
+          "says": "Yes, they're there: say the count plainly",
+          "unblocks": "The essay states filler counts as they are"
+        },
+        {
+          "says": "Some are missing: keep saying 'at least'",
+          "unblocks": "Counts stay a lower bound"
+        },
+        {
+          "says": "Many are missing: try a stronger verbatim setting",
+          "unblocks": "A small server change to how home transcribes interview takes, then check again"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2937
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2931
+        }
+      ]
+    },
+    {
+      "id": "ask-3308",
+      "question": "Should I clean the noisy video with Auphonic, or keep the footage on home?",
+      "said": "A noisy recorded video could be cleaned with Auphonic, which needs your account and sends the footage to a third party, or kept on home with a denoiser folded into the render. The recommendation is to try Auphonic and say what it got wrong.",
+      "whyYours": "It needs your account, and it sends your footage to a third party.",
+      "options": [
+        {
+          "says": "Try Auphonic with the music bed as a ducked second track, and tell me what it got wrong",
+          "unblocks": "A clean video now, and the evidence any later build would rest on"
+        },
+        {
+          "says": "Keep the footage on home",
+          "unblocks": "Folding a denoiser into home's render, one worker session"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3307
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3197
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-2860",
+      "question": "Should Korean practice be set in one shared drama world, with every scene standing alone?",
+      "said": "Korean practice could be set in one shared drama world where every scene stands alone, like a sitcom, or keep each scene self-contained, or run as a series with continuing episodes. The recommendation is the shared world.",
+      "whyYours": "It decides what the drama is and how it feels to come back to: a product call about your own practice.",
+      "options": [
+        {
+          "says": "One shared world, every scene stands alone (a sitcom)",
+          "unblocks": "KP6 and KP8, which build and play scenes in it"
+        },
+        {
+          "says": "Each scene self-contained, with no shared cast, as today",
+          "unblocks": "KP6 without a bible; scenes don't share characters"
+        },
+        {
+          "says": "A series in order, with episodes that continue",
+          "unblocks": "KP6 with episodes, but sessions are no longer memoryless"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2849
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2855
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2857
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-2861",
+      "question": "May clips cut from shows, songs and podcasts be kept on home, for your practice only?",
+      "said": "Clips cut from shows, songs and podcasts could be kept on home for Korean practice, never shared or published, or practice could use only pointers, open-licence and made-for-you recordings. It's a question of the risk you'll take with other people's work.",
+      "whyYours": "It's a question of what risk you're willing to take with other people's work, not a code call.",
+      "options": [
+        {
+          "says": "Yes, kept on home only, never shared or published",
+          "unblocks": "KP7's private cuts: the richest native audio, including drama delivery"
+        },
+        {
+          "says": "No: pointers, notes, open-licence and made-for-us recordings only",
+          "unblocks": "KP7 without private cuts; native spans come mostly from YouTube and recordings"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2849
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2856
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1986
+        }
+      ]
+    },
+    {
+      "id": "ask-3444",
+      "question": "Do these 14 phrases go on your phrase shelf?",
+      "said": "Fourteen seed phrases are on the phrase shelf, written by a session. Accept all of them, accept some and name the ones to drop, or drop the seed and grow the shelf from your own hunches. The recommendation is to accept all fourteen.",
+      "whyYours": "The story says a phrase is on the shelf only once you accept it; a session wrote these.",
+      "options": [
+        {
+          "says": "Accept all 14",
+          "unblocks": "the seed shelf, as accepted"
+        },
+        {
+          "says": "Accept some, and name the ones to drop",
+          "unblocks": "the ones you keep"
+        },
+        {
+          "says": "Drop the seed, and grow the shelf from your own hunches",
+          "unblocks": "nothing yet; the shelf starts empty"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2849
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2852
+        }
+      ],
+      "recommended": 0
+    },
+    {
+      "id": "ask-2630",
+      "question": "Should every GitHub Action the workflows use be pinned to a commit, rather than a version tag?",
+      "said": "Every GitHub Action could be pinned to a commit, with Dependabot moving the pins, or keep version tags with a reason written down. It trades a supply-chain risk against upkeep.",
+      "whyYours": "It trades a supply-chain risk against how much upkeep the workflows take, and the repos are yours to keep.",
+      "options": [
+        {
+          "says": "Pin every action to a commit; Dependabot moves the pins",
+          "unblocks": "U8 opens with every unpinned finding cleared"
+        },
+        {
+          "says": "Keep version tags, and record why in zizmor's config",
+          "unblocks": "U8 opens with the finding set aside, and a reason"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2116
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2108
+        }
+      ]
+    },
+    {
+      "id": "ask-2627",
+      "question": "When TOPIK keeps your level across reloads, how should the Show level filter treat it?",
+      "said": "When TOPIK keeps your level, the Show level filter could remember it with All letting go, keep only an explicit level choice, or stay as it is and say so. The recommendation is that the filter remembers it.",
+      "whyYours": "Only the Show level filter sets the level today, so one tap to look would hold that level for good. Whether a look counts as a choice is your call.",
+      "options": [
+        {
+          "says": "The filter remembers it, and All lets go of it",
+          "unblocks": "#2612 lands with a small addition"
+        },
+        {
+          "says": "Only an explicit level choice is kept",
+          "unblocks": "#2612 lands after a level control of its own is added"
+        },
+        {
+          "says": "Keep it as it is, and say so in the store's words",
+          "unblocks": "#2612 lands as it is"
+        }
+      ],
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 1879
+        },
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 2612
+        }
+      ],
+      "recommended": 0
+    }
+  ],
+  "later": [
+    {
+      "id": "l-car",
+      "question": "Pair the car's Bluetooth adapter and choose it under My car's Bluetooth",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3703
+        }
+      ]
+    },
+    {
+      "id": "l-apk",
+      "question": "Install the next phone build, so the seventy-eight game recordings go home",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3975
+        }
+      ]
+    },
+    {
+      "id": "l-targets",
+      "question": "Give Clock weekly targets for job search and cleaning",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3703
+        }
+      ]
+    },
+    {
+      "id": "l-focus-group",
+      "question": "Say whether to file the four app bugs the Clock focus group found",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 4026
+        }
+      ]
+    },
+    {
+      "id": "l-desk",
+      "question": "Answer the four questions on desktop telemetry",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3850
+        }
+      ]
+    },
+    {
+      "id": "l-concurrency",
+      "question": "Say which activity leads when you do several things at once in Clock",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3851
+        }
+      ]
+    },
+    {
+      "id": "l-rigged",
+      "question": "Give your notes on Rigged Referees version two",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3521
+        }
+      ]
+    },
+    {
+      "id": "l-codex-essay",
+      "question": "Give your notes on Codex's first chapter of the Clock essay",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3920
+        }
+      ]
+    },
+    {
+      "id": "l-work-stories",
+      "question": "Say OK to Codex's Work stories before they merge",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3916
+        }
+      ]
+    },
+    {
+      "id": "l-body-ceiling",
+      "question": "Say whether a conversation filled to every limit may pass home's one-megabyte ceiling",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 1470
+        }
+      ]
+    },
+    {
+      "id": "l-drag-send",
+      "question": "Say whether a drag down on My data also sends what waits, and whether a gone bite is said",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3979
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 4000
+        }
+      ]
+    },
+    {
+      "id": "l-keep-set",
+      "question": "Say how one word set could be kept from leaving, and whether it counts against fifty",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3999
+        }
+      ]
+    },
+    {
+      "id": "l-playwright",
+      "question": "Say when Playwright moves to one point sixty-six, with home's render image",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 3865
+        }
+      ]
+    },
+    {
+      "id": "l-timesheet",
+      "question": "Send a photo of a real timesheet, so Clock reads your shifts",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3710
+        }
+      ]
+    },
+    {
+      "id": "l-site-assets",
+      "question": "Run Site Assets once for the light and dark media, then approve the next Pages release",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3792
+        }
+      ]
+    },
+    {
+      "id": "l-apk-encrypt",
+      "question": "Say whether the phone's record is encrypted at rest, or uses a plain engine that saves most of two megabytes",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3829
+        }
+      ]
+    },
+    {
+      "id": "l-raw-recording",
+      "question": "Say whether the raw screen recording stays in Drive's podcast folder",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2980
+        }
+      ]
+    },
+    {
+      "id": "l-bad-setting",
+      "question": "Say whether a bad setting turns off only its feature, or fails fast and rolls back, and rule on the advisory ignore",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 1354
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 1380
+        }
+      ]
+    },
+    {
+      "id": "l-bland",
+      "question": "On the newer Bland card, answer It's done to clear the duplicate",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3789
+        }
+      ]
+    },
+    {
+      "id": "l-pick-em-judges",
+      "question": "Confirm the order the pick-em engine judges a pick: playoff lock, then top lock, then record rule",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3589
+        }
+      ]
+    },
+    {
+      "id": "l-amo-merge",
+      "question": "Review and merge the AMO release gate, after the coordinator brings it up to date",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "pr",
+          "number": 2897
+        }
+      ]
+    },
+    {
+      "id": "l-assurance",
+      "question": "Decide the gauge exceptions, the gauge sweep and the assurance page's last step",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2291
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2272
+        }
+      ]
+    },
+    {
+      "id": "l-music-mix",
+      "question": "Listen past a Mix's first window with Music mix and Skip on, and say whether it loops or stops",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2215
+        }
+      ]
+    },
+    {
+      "id": "l-censor-e2e",
+      "question": "Say whether and when some-censor's browser tests run in CI",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2583
+        }
+      ]
+    },
+    {
+      "id": "l-censor-escapes",
+      "question": "Name one or two videos that slipped past the censor, and the page you saw them on",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3054
+        }
+      ]
+    },
+    {
+      "id": "l-drift-server",
+      "question": "Make the server drift calls still open: migration collisions, the nudge's other history calls and a rebuilt table",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 492
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 475
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 512
+        }
+      ]
+    },
+    {
+      "id": "l-drift-ui",
+      "question": "Give a verdict on the six idle pull requests left in the triage, and say whether the consent and routine logs set aside what they can't read",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2033
+        }
+      ]
+    },
+    {
+      "id": "l-never-render",
+      "question": "Say what My data offers for a week home can never render",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 981
+        }
+      ]
+    },
+    {
+      "id": "l-thumbnail-old",
+      "question": "Open an older episode, tap Generate, and save its thumbnail for YouTube",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3391
+        }
+      ]
+    },
+    {
+      "id": "l-nov6-part2",
+      "question": "Re-render November sixth's part two so it gets its chapters",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3055
+        }
+      ]
+    },
+    {
+      "id": "l-untimed",
+      "question": "Answer the questions on untimed study sessions and the two reflections after them",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1867
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1874
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 1979
+        }
+      ]
+    },
+    {
+      "id": "l-cores",
+      "question": "Write down your prediction, then run the cores commands on home and paste the outputs",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3348
+        }
+      ]
+    },
+    {
+      "id": "l-drive-sop",
+      "question": "Paste the Drive rules, choose for two Drive-only scenes, and make the server's three home-first calls",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2181
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2418
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 597
+        }
+      ]
+    },
+    {
+      "id": "l-cast-drive",
+      "question": "Optionally, remove the service account's access to the runners video in Drive",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3521
+        }
+      ]
+    },
+    {
+      "id": "l-jobs-checks",
+      "question": "Do the two Jobs phone checks, then the next Jobs step",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2009
+        }
+      ]
+    },
+    {
+      "id": "l-scout",
+      "question": "Paste the scout prompt into ChatGPT once",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2055
+        }
+      ]
+    },
+    {
+      "id": "l-vlog3",
+      "question": "Say whether recording read-aloud reps and Honeycomb goes first for the vlogs",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2678
+        }
+      ]
+    },
+    {
+      "id": "l-my-data-play",
+      "question": "After the deploy, play a My data row that showed no sound before",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2929
+        }
+      ]
+    },
+    {
+      "id": "l-gwb-1102",
+      "question": "Answer the three kick questions on Game Week, and the bites follow-up",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 1102
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 3356
+        }
+      ]
+    },
+    {
+      "id": "l-polish",
+      "question": "Give the guidance for the phone's new look, when you take it up",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2948
+        }
+      ]
+    },
+    {
+      "id": "l-levers",
+      "question": "Choose the remedy for routines that judge, once the look is put to you",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2162
+        }
+      ]
+    },
+    {
+      "id": "l-mailbox-url",
+      "question": "Rotate the mailbox Worker's published address, then Grafana's password",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 612
+        },
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 603
+        }
+      ]
+    },
+    {
+      "id": "l-sl-popup",
+      "question": "Install Suspender Ledger 0.3.1 on the ESR profile and say which read fails",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2513
+        }
+      ]
+    },
+    {
+      "id": "l-discard",
+      "question": "Rule on the places that still discard, and on deleting old records yourself",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2265
+        },
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2313
+        }
+      ]
+    },
+    {
+      "id": "l-talk",
+      "question": "Decide the three open questions on sessions as conversations",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2545
+        }
+      ]
+    },
+    {
+      "id": "l-voice-check",
+      "question": "Record a voice note with some Korean in it, and confirm home transcribed it",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 460
+        }
+      ]
+    },
+    {
+      "id": "l-mic-check",
+      "question": "On Jobs notes or a reflection, check the first microphone prompt doesn't stop the take",
+      "refs": [
+        {
+          "repo": "some-ui",
+          "kind": "issue",
+          "number": 2368
+        }
+      ]
+    },
+    {
+      "id": "l-old-copies",
+      "question": "Delete the old full database copies the server's earlier starts left on home's disk",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1277
+        }
+      ]
+    },
+    {
+      "id": "l-capture-run",
+      "question": "Say yes to a fresh capture run for the merge-queue cards essay, once the next release is deployed",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "pr",
+          "number": 1288
+        }
+      ]
+    },
+    {
+      "id": "l-renders-intake",
+      "question": "After the next deploy, check the renders intake reads healthy on home",
+      "refs": [
+        {
+          "repo": "server",
+          "kind": "issue",
+          "number": 481
+        }
+      ]
+    }
+  ],
+  "close": {
+    "said": "That's the week. Seventeen asks are open, one of them filed this week, the Play listing's Data safety form, and fifty more steps are on your list, starting with pairing the car's adapter and installing the next phone build. Thirty-two calls made without you, or yours, were voiced, out of one hundred and forty-two recorded, seven of them yours, and ninety-one more in session notes. Your answers start the next sessions."
+  }
+}
