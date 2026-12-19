@@ -1,0 +1,54 @@
+{
+ "schema": "some-ui.session-note/1",
+ "session": "session_01LDpdUH76tuaVMibmxJiPCR",
+ "ended": "2026-12-19",
+ "epics": [
+  "ORCH",
+  "HOST",
+  "OXC",
+  "CLOCK"
+ ],
+ "pulls": [
+  {
+   "repo": "some-ui",
+   "kind": "pr",
+   "number": 4032
+  }
+ ],
+ "did": "I coordinated from December 17 to 19, after the previous coordinator. I delivered two video essays to Drive. Life engine version 3 runs twelve minutes twenty-eight and is in podcast/life-engine. NFL kickers version 2 runs eighteen forty and is in podcast/nfl-kickers. I wrote its pickups page and tightened your hook until you were happy with it, and the analyst's line stays as the ending. I started the intent choir; its first pull request, 4032, is armed to merge. I pruned the Residual Ledger. OXC lint is marked done, and seven items no longer say \"after make home-deploy\", since home deploys through the relay. I triaged the 71 open items and started workers on the oldest leftovers that aren't blocked: a close-out worker for each repo, and Korean on home, which now follows your fifty-set rule. I made your Ashby cover letter into a one-page PDF. At your ask I started a new coordinator, session_01LDpdUKuun5m2N7v5tXfEi4, in the service account environment, handed everything over on issue 4034, and gave you the grant text to post there.",
+ "calls": [
+  {
+   "title": "Which environment the new coordinator runs in",
+   "options": [
+    "service acct: Drive service account, Cloudflare, Jobs mailbox, all three repos",
+    "full: mailbox only",
+    "Default, like this session"
+   ],
+   "chose": 0,
+   "why": "It's the only environment with everything the coordinator reaches for: Drive uploads, Cloudflare and the mailbox. This session lacked all three.",
+   "undo": "Start another coordinator in a different environment; #4034 carries over."
+  },
+  {
+   "title": "Marking the OXC lint item done",
+   "options": [
+    "done, with the follow-on essay moved to the host item",
+    "keep it open until the essay ships"
+   ],
+   "chose": 0,
+   "why": "The migration finished on December 12 (#3870). Only the essay #3872 held the item open, and it belongs with the host essays.",
+   "undo": "Set the oxc-lint item back to doing in the ledger."
+  }
+ ],
+ "left": [
+  "Your answers: NFL v2 notes, where the essay code lands (I recommend folding it into packages/video-render), the proposed ledger folds, and the 31 decide items.",
+  "VOICE-LAB's words file is only in its own temporary files until you approve the Drive write.",
+  "SC2's server half merges before its some-ui half; #4033 changes policy for defect commits, and you hear when it lands."
+ ],
+ "waits": [
+  {
+   "repo": "some-ui",
+   "kind": "issue",
+   "number": 4034
+  }
+ ]
+}
