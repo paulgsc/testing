@@ -1,0 +1,25 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHA3zj3Ti54Ue6FoZT",
+  "ended": "2026-12-20",
+  "epics": ["ASSETS", "SNIPS"],
+  "pulls": [{ "repo": "some-ui", "kind": "pr", "number": 4067 }],
+  "did": "I took two stale ledger items, snips and assets. For snips, the mailbox already takes each capture's snip list, so what is left of server#1082 is home's half alone, and the coordinator is starting a server session for it. For assets, the Pages build's copy of Honeycomb's sounds copied nothing, so #4067 removes it and the check's exemption for it. The rest of retiring the box's sound and Hangul word folders waits on two questions for you.",
+  "calls": [
+    {
+      "title": "Two asks, one per decision, for #3273",
+      "options": ["One ask holding both questions", "One ask per question"],
+      "chose": 1,
+      "why": "docs/asks.md says one issue per decision, and Honeycomb's sounds and its words can be answered apart.",
+      "undo": "Answer both on one issue and close the other."
+    }
+  ],
+  "left": [
+    "server#1082: this session could not push to paulgsc/server; the coordinator is starting a session there, with what I found: the mailbox half is done, two comments in snips.rs and docs/snips.md are stale, and it must choose which captures home fetches a list for.",
+    "#3273's remaining cleanup (the box's two mounts, .env.example, link-content-assets.js and its debt, the vite warning, the prompt paths) waits on #4065 and #4066."
+  ],
+  "waits": [
+    { "repo": "some-ui", "kind": "issue", "number": 4065 },
+    { "repo": "some-ui", "kind": "issue", "number": 4066 }
+  ]
+}
