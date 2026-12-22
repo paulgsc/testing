@@ -34,8 +34,9 @@ TEXT_EXTENSIONS = {".md", ".txt", ".sh", ".py", ".yml", ".yaml"}
 # Files without an extension that are text.
 TEXT_NAMES = {".gitignore", ".gitattributes", "LICENSE"}
 
-# The whole tree. Today about 0.2 MB without the legacy frames below.
-TOTAL_BUDGET = 4 * MB
+# The whole tree: about 4 MB on 2026-12-22, 1.2 MB of it the legacy frames
+# below, when the owner raised the budget from 4 MB so session notes fit.
+TOTAL_BUDGET = 8 * MB
 WARN_AT = 0.75
 
 # Media and binaries, refused whatever their size.

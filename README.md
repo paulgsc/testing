@@ -98,7 +98,7 @@ and before Playoff Delta's weekly commit. A failure on main opens an issue.
 | Text | `.md` `.txt` `.sh` `.py` `.yml` `.yaml` | 64 KB each |
 | Media and binaries | images, audio, video, archives, PDFs, fonts, executables: by extension, and by their first bytes whatever their name | Refused |
 | Anything else | another extension, a symlink, a submodule | Refused until the guard names its kind |
-| The whole tree | everything at HEAD | 4 MB, with a warning at 75% |
+| The whole tree | everything at HEAD | 8 MB, with a warning at 75% |
 
 The clips' frames under `clips/<clip>/{before,after}/` are the only media
 here: six PNGs from before the guard, each held to its exact bytes in the
