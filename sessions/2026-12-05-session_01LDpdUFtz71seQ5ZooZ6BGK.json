@@ -1,0 +1,41 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFtz71seQ5ZooZ6BGK",
+  "ended": "2026-12-05",
+  "epics": [],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 3696
+    }
+  ],
+  "did": "I wrote the ledger's half of retiring presence and the web study nudge, to merge in lockstep with home's PR (server#1337). The two promises about home's nudge waker retire, each naming the owner's call. Five tables only the nudge kept leave the stores. The promise that the study history is never swept by age stays: it now covers intervention_log, which has no writer, and activity_outcome, which home still takes, and it moves under what-is-kept. The dashboards' sample data calls the Jobs notice instead of the nudge. Home's ledger check on server#1337 reads this PR with no findings.",
+  "calls": [
+    {
+      "title": "Keep the no-sweep promise on the study history alive instead of retiring it with the nudge",
+      "options": [
+        "Retire NW3 with the rest of the nudge's promises",
+        "Narrow NW3 to intervention_log and activity_outcome and move it under what-is-kept"
+      ],
+      "chose": 1,
+      "why": "The owner's \"Stop deleting, keep all\" is about the record, not the nudge, and both tables stay; a fresh review caught that retiring it dropped that promise.",
+      "undo": "Retire NW3 with an amendment naming the owner's word."
+    },
+    {
+      "title": "Where the outcomes route goes once the study-nudge family retires",
+      "options": [
+        "Leave it placed in the retired study-nudge family",
+        "Move it to synchronous, with the decision"
+      ],
+      "chose": 1,
+      "why": "Home still takes outcomes, and a retired family should not hold a live route; the answer to an outcome is the outcome.",
+      "undo": "Place outcomes in a family that promises something about it."
+    }
+  ],
+  "left": [
+    "A follow-up, after server#1337 and the route snapshot merge: drop the provisioned and proposed session snapshots and their tests, pnpm dump:session-duration-policy, and the presence, signals and push modules. Server main still reads the first two from some-ui's main until then.",
+    "The public résumé (packages/ui/resume/src/canon/resume.meta.typ) still describes the retired signals route and web push service worker; that predates this session and needs its own change."
+  ],
+  "waits": []
+}

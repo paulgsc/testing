@@ -1,0 +1,52 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJJfhrzAGNCctFnLR9",
+  "ended": "2026-12-05",
+  "epics": [],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1337
+    }
+  ],
+  "did": "Retired the web study nudge and presence on home, end to end, as the owner called it: phone only. The push, signals and presence routes are gone, along with the waker and the seven crates only it used, the proposal code, the eight nudge settings, and the nudge's alerts and dashboard rows. One migration drops the five tables that held leases, browser subscriptions and the engine's derived state. Outcomes still record every block. The design doc became a short note saying what the nudge was and why it went, and its live sections moved to a new study-app doc. I also made the dashboard clip from sample data.",
+  "calls": [
+    {
+      "title": "Keep intervention_log standing with no writer",
+      "options": [
+        "Drop it with the other nudge tables",
+        "Keep it, with nothing writing to it"
+      ],
+      "chose": 1,
+      "why": "The owner ruled on server#492 to stop deleting the nudge's history and keep it all, so dropping it would discard what the owner chose to keep.",
+      "undo": "A later migration can drop intervention_log, with a discard-site entry naming that ruling."
+    },
+    {
+      "title": "Accept a documented exception to account deletion across a rollback",
+      "options": [
+        "Keep the four subject-scoped tables standing, empty and unwritten",
+        "Drop them and write the rollback exception into identity invariant 12"
+      ],
+      "chose": 1,
+      "why": "The retirement asked for the tables to go. A binary rolled back past the drop only fails account deletion as a whole, deleting nothing, until the down migration recreates them.",
+      "undo": "Change the migration to leave the four tables standing and remove the exception from invariant 12."
+    },
+    {
+      "title": "Retire the proposal code with the waker",
+      "options": [
+        "Keep the recommender, provisioning and proposal fixtures",
+        "Delete them, since only the waker used them"
+      ],
+      "chose": 1,
+      "why": "Nothing proposes a session once the waker is gone, so the code and its cross-repo fixtures proved nothing.",
+      "undo": "Revert those deletions from server#1337. The some-ui fixtures would need restoring too."
+    }
+  ],
+  "left": [
+    "The owner's prune of the eight retired settings from home's encrypted file: this session has no key, and the Env schema check stays red until then.",
+    "Merging: server#1337 waits on some-ui's ledger change landing first, then the owner's prune.",
+    "A test in some-transport that fails with every feature on (server#1338): unrelated to this work and never run by CI."
+  ],
+  "waits": []
+}
