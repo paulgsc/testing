@@ -1,0 +1,23 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGLiRa7SfwEgMzVNCC",
+  "ended": "2026-12-22",
+  "epics": [
+    "CLOCK"
+  ],
+  "pulls": [],
+  "did": "You said Clock feels like data entry and you don't use it, so I researched what a day record can be when nobody logs anything. I defined data entry, counted what Clock asks today, and checked what Android, home and existing tools can sense. The recommendation is that Clock stops asking and draws the day from what the phones witness, starting with a two-week trial. A fresh reviewer attacked it and I corrected what it found. Nothing was built or filed.",
+  "calls": [],
+  "left": [
+    "The trial is not built, because you asked that nothing be filed on Clock without you.",
+    "The alarm reading makes far more records than its design expected, and the cause can only be found on the phone.",
+    "Whether usage access is on has to be checked on the phones before the trial can start."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 3703
+    }
+  ]
+}
