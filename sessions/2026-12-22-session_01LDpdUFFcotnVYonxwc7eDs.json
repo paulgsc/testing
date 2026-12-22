@@ -1,0 +1,16 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFFcotnVYonxwc7eDs",
+  "ended": "2026-12-22",
+  "epics": [
+    "EXPLAIN"
+  ],
+  "pulls": [],
+  "did": "I finished the video essay on using the PC's graphics card without running our code in Windows, which another session had started. It walks through four choices and recommends leaving the card alone for now. It is seven minutes and fifty three seconds long, and it is in Drive with its notes.",
+  "calls": [],
+  "left": [
+    "Nobody has listened to the video yet. A program heard every line back, and I looked at one frame from every scene.",
+    "The card itself was never timed, so the time it would save is a guess until the owner picks a trial."
+  ],
+  "waits": []
+}
