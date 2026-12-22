@@ -1,0 +1,66 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGF46ePB45hzeeVUp7",
+  "ended": "2026-12-22",
+  "epics": [
+    "EDGES"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4138
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4142
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4147
+    }
+  ],
+  "did": "Your lists can now show what home keeps, not only what the phone was handed: they show more on a tap, search home, and let you pick several kinds of chip at once. Takes and the conveyor moved onto that shared list and kept everything they did, with the search box now holding still while home answers. Stop on an act over many really stops it, after the one in hand, and says how many were done.",
+  "calls": [
+    {
+      "title": "How a list that home pages and searches is built",
+      "options": [
+        "One shared list with optional parts, each screen still doing its own reading of home",
+        "A shared list that reads home itself",
+        "A second list for what home keeps"
+      ],
+      "chose": 0,
+      "why": "Each screen already reads home and knows which answer is stale, so a second reader would be one more thing to go wrong, and lists that don't need it don't change.",
+      "undo": "Take the optional parts back out of the shared list; C2691 says which."
+    },
+    {
+      "title": "Takes looks like your other lists",
+      "options": [
+        "One shared list, with its small differences in look",
+        "Keep a card for each take, as an option of the shared list",
+        "Keep the hand-built list"
+      ],
+      "chose": 0,
+      "why": "You asked for every list of one kind to be a collection. The orders sit over the chips, the takes share one card, and Play is outlined.",
+      "undo": "Bring the hand-built list back from before C2692."
+    },
+    {
+      "title": "What Stop does to an act on many",
+      "options": [
+        "Finish the one in hand, start no more, and say what was done",
+        "Only stop waiting, while the act goes on",
+        "Undo what was done"
+      ],
+      "chose": 0,
+      "why": "A button that says stop should stop, and nothing already kept should be taken back.",
+      "undo": "Record a call that moves C2693, and drop the stop from the run."
+    }
+  ],
+  "left": [
+    "While a stopped run you no longer wait on finishes its last take, tapping Keep on another take on Needs your attention does nothing and says nothing. It was so before, for longer.",
+    "The study list's reflections still open in a sheet, not under their row: moving them wasn't simpler, and the sheet was an earlier call."
+  ],
+  "waits": []
+}
