@@ -1,0 +1,63 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHZ8ZpH8tShSNsoDM1",
+  "ended": "2026-12-22",
+  "epics": [
+    "RUST-ROUNDS"
+  ],
+  "pulls": [
+    {
+      "kind": "pr",
+      "repo": "some-ui",
+      "number": 4154
+    },
+    {
+      "kind": "pr",
+      "repo": "some-ui",
+      "number": 4157
+    },
+    {
+      "kind": "pr",
+      "repo": "some-ui",
+      "number": 4165
+    }
+  ],
+  "did": "I made the Rust Rounds routine run every program where it can't read the routine's own settings, and refuse to run anything when it can't promise that. Then I added a command that clears old copies of the code from your box and keeps any copy you worked in. The routine now tells itself every problem with a week in one go, and doesn't rerun a what-if that hasn't changed. I also fixed the counts on your week: a ticket you answer point by point now counts as one ticket everywhere, on the week's own screens and on its card in Practice.",
+  "calls": [
+    {
+      "title": "When the routine can't keep a program away from its own settings",
+      "options": [
+        "Run it anyway, with a warning",
+        "Run nothing, and say why"
+      ],
+      "chose": 1,
+      "why": "What a program prints ends up in your week, so running it unprotected could leak a key. The cost is that such a Monday would put no new week.",
+      "undo": "Say so, and a session records a new call that moves C2761."
+    },
+    {
+      "title": "Which old copies of the code the clean-up command removes",
+      "options": [
+        "Keep the copies of every week your phone still holds",
+        "Keep what this week reads, and any copy you worked in"
+      ],
+      "chose": 1,
+      "why": "Your phone never lets a week go, so the first option would clear nothing. A past week's code is copied again when you open it.",
+      "undo": "Say so, and a session records a new call that moves C2762."
+    },
+    {
+      "title": "Whether a what-if that failed is run again when nothing about it changed",
+      "options": [
+        "Run it again every time",
+        "Keep its result until it changes"
+      ],
+      "chose": 1,
+      "why": "Each one can take up to 15 minutes, and most repeat rounds fix something else.",
+      "undo": "Say so, and a session records a new call that moves C2763."
+    }
+  ],
+  "left": [
+    "The checklist items from bringing back what a chat said are not box commands yet, because nothing writes or reads one until that story is built.",
+    "A copy of the code you built in stays on your box when you clear the others, because a file git ignores may still be yours."
+  ],
+  "waits": []
+}
