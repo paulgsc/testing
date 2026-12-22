@@ -1,7 +1,8 @@
 # Published data for some-ui's stages
 
-Three sets of data, each read by `paulgsc/some-ui`: Playoff Delta's season,
-the weekly call's weeks, and each release promo's fill and sample.
+Four sets of data, each read by `paulgsc/some-ui`: Playoff Delta's season,
+the weekly call's weeks, each release promo's fill and sample, and Rust Rounds'
+readings.
 
 ## Playoff Delta
 
@@ -23,7 +24,7 @@ it by hand from the Actions tab ("Run workflow").
 | `playoff-delta/<season>/<team>.json` | The story so far: one entry per completed week the team played |
 | `playoff-delta/<season>/narration/<team>-week-NN.json` | What is said over each scene of week NN's episode (`some-ui.pd-narration/1`); week 00 is the legend |
 | `playoff-delta/index.json` | Every fill above, by season, team and week, with its file's SHA-256 (`some-ui.pd-narration-index/1`): what home reads to keep each one |
-| `call/`, `promo/`, `sessions/`, `clips/index.json` | Below |
+| `call/`, `promo/`, `rust-readings/`, `sessions/`, `clips/index.json` | Below |
 
 ## Narration
 
@@ -84,6 +85,24 @@ On home, from `paulgsc/server` (its Makefile's `promo` target):
 ```
 make promo APP=suspender-ledger VERSION=0.3.1
 ```
+
+## Rust Rounds' readings
+
+The short readings beside each week's Rust Rounds exercises
+(`paulgsc/some-ui`, `packages/ui/rust-rounds`). The Monday session that
+writes the week publishes them with `pnpm monday put --testing <clone>`
+(`packages/ui/rust-rounds/ROUTINE.md`, "The week's readings"), and the
+owner's phone downloads the week's file to read offline.
+
+| Path | What |
+|---|---|
+| `rust-readings/<week>.json` | One week's readings (`some-ui.rust-readings/1`): for each, a passage copied from its source, its credit and link, and the same thing said plainly |
+| `rust-readings/LICENSES.md` | Whose the passages are, and the licences they are under |
+
+A passage is copied by code from the source's own page, up to 400 words. Its
+layout changes, a picture becomes its description, and the page's own marks
+(rule labels, footnote numbers, hidden lines) are left out. The plain version
+is written by the session and is not the source's.
 
 ## What this repository keeps: the guard
 
