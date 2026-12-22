@@ -1,0 +1,23 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKZkq8LNyPHXNLLvTj",
+  "ended": "2026-12-22",
+  "epics": [
+    "EDGES"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4161
+    }
+  ],
+  "did": "Built a first answer to why nothing on My data could be tapped. Nine of the thirteen kinds kept for good open a page, the other four say why they can't yet, and the charts and the receipts of what was deleted lead on too. While I built it, the owner widened the story to every screen, with a prototype first and no production code until they answer. The messages telling me so waited unread in my queue, so I finished and opened a draft before I knew. Nothing merged. The draft is held as input for the redesign, which another session owns. The lesson from the code is that a number on My data often doesn't match the list behind it: Jobs counts every event, and its page lists only applications.",
+  "calls": [],
+  "left": [
+    "#4161 is held as a draft until the owner answers the prototype on #3981. Its calls C2776 to C2778 land only if it merges.",
+    "A branch with three small links, claude/m1-sweep-edges-3981, is pushed with no pull request, held for the same answer.",
+    "None of it was tried on a phone, and GitHub's checks haven't run on it, since drafts skip them."
+  ],
+  "waits": []
+}
