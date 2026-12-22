@@ -1,0 +1,36 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUG2of7WUcnbnRHGWzf",
+  "ended": "2026-12-22",
+  "epics": ["EDGES"],
+  "pulls": [{ "repo": "some-ui", "kind": "pr", "number": 4124 }],
+  "did": "Built the EDGES foundation as worker E1. The edge type grew preview, up and across. A kind now declares its orders, filters, page edges and many-ready acts once, and one shared Collection component (TanStack Table's core underneath) draws it on the phone. My data's recordings list is its first user: sort, filter, select many and send them home again at once. Two fresh-context reviews, Codex and the coordinator's line pass checked it, and it merged on Dec 22.",
+  "calls": [
+    {
+      "title": "What a collection stands on",
+      "options": ["TanStack Table's core, folded in", "react-aria's GridList", "a desktop grid", "our own sort and filter"],
+      "chose": 0,
+      "why": "It is headless and adds no touch handlers or look of its own; only the declaration of a kind is ours.",
+      "undo": "Swap the row models in lib/collection for a plain sort and filter, and drop @tanstack/table-core."
+    },
+    {
+      "title": "The collection's first user",
+      "options": ["a kind's recordings in My data", "the Deleted page's receipts", "the overview's kinds", "the let-go feeds"],
+      "chose": 0,
+      "why": "It has the most real edges: Play here, what uses it, two row acts and Send again on many.",
+      "undo": "Restore MyDataKind's hand-built list from history."
+    },
+    {
+      "title": "Deleting many from a collection",
+      "options": ["keep My data's select-many delete as its own path, which only opens the one sheet", "delete one at a time only", "make delete an act"],
+      "chose": 0,
+      "why": "It keeps what the owner already had, behind the one sheet with a receipt each, while no act can discard.",
+      "undo": "Drop deletes from the collection and offer Delete… on each row only."
+    }
+  ],
+  "left": [
+    "E2 (Takes) and E3 (the study list) build on the collection; #3982 stays for Codex.",
+    "Small gaps: the selection isn't trimmed when the records change, and a malformed time from home sorts unstably."
+  ],
+  "waits": []
+}
