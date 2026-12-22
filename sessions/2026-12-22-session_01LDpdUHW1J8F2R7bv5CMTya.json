@@ -1,0 +1,63 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHW1J8F2R7bv5CMTya",
+  "ended": "2026-12-22",
+  "epics": [
+    "LEVERS"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4143
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4146
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4150
+    }
+  ],
+  "did": "The morning jobs run now reads each posting and works out its odds with code, by the same odds rules as before, instead of following written steps by hand. The phone app is about eleven percent smaller, because four things no screen on the phone used were taken out. And some-ui now talks to the server through a GitHub App you made once, so its token no longer has to be renewed by hand.",
+  "calls": [
+    {
+      "title": "The link a Greenhouse job carries when the company shows it on its own site",
+      "options": [
+        "The company's own link, though the run then can't tell when the job closes",
+        "Its link on the Greenhouse board, which leads to the same page",
+        "Both links, in a new field"
+      ],
+      "chose": 1,
+      "why": "The run can read that link back each morning and see when the job closes.",
+      "undo": "Say you want the company's own link, and a session changes one line. The run then can't see such a job close."
+    },
+    {
+      "title": "One GitHub App for both repositories, or one for each direction",
+      "options": [
+        "One app for both, set up once, with a key that can do more if it leaks",
+        "Two apps, each able to do less, at twice the setup",
+        "Keep the two tokens and renew them by hand"
+      ],
+      "chose": 0,
+      "why": "It is the least for you to set up and look after. Its key never expires, so it is the stronger secret to guard.",
+      "undo": "Say you want two apps. You would make a second one, and each repository would get its own."
+    }
+  ],
+  "left": [
+    "No full morning has used the new jobs steps yet. The first is December 23, and what to look for is written on issue 3716.",
+    "The smaller app hasn't been started on a phone or an emulator yet. Its first build in the pipeline waits for your approval.",
+    "The panel that helps debug pages on a development server crashes, because two of its parts are at versions that don't match. It was so before this work, and has no issue yet.",
+    "The look at why the routines drifted into asking the model to decide things wasn't started. It is a session of its own."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 4149
+    }
+  ]
+}
