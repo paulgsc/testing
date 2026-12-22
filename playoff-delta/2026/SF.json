@@ -3475,6 +3475,261 @@
           }
         }
       ]
+    },
+    {
+      "week": 15,
+      "record": {
+        "w": 12,
+        "l": 1
+      },
+      "game": {
+        "opponent": "LAC",
+        "won": true,
+        "relation": "other"
+      },
+      "pending": {
+        "before": 64,
+        "after": 48
+      },
+      "poles": {
+        "before": {
+          "us": {
+            "low": 12.0,
+            "high": 16.0
+          },
+          "division": {
+            "floor": 9.0,
+            "bloc": {
+              "teams": [
+                "LAR",
+                "SEA"
+              ],
+              "banked": 15.0,
+              "games": 2
+            },
+            "ceiling": {
+              "lose": 12.0,
+              "win": 12.0,
+              "team": "SEA"
+            }
+          },
+          "conference": {
+            "floor": 12.0,
+            "bloc": {
+              "teams": [
+                "DET",
+                "MIN",
+                "CHI"
+              ],
+              "banked": 31.0,
+              "games": 3
+            },
+            "ceiling": {
+              "lose": 15.0,
+              "win": 15.0,
+              "team": "CHI"
+            }
+          },
+          "held": 12.0,
+          "seeds": {
+            "best": 1,
+            "worst": 2
+          }
+        },
+        "after": {
+          "us": {
+            "low": 13.0,
+            "high": 16.0
+          },
+          "division": {
+            "floor": 10.0,
+            "bloc": {
+              "teams": [
+                "LAR",
+                "SEA"
+              ],
+              "banked": 17.0,
+              "games": 2
+            },
+            "ceiling": {
+              "lose": 12.0,
+              "win": 12.0,
+              "team": "SEA"
+            }
+          },
+          "conference": {
+            "floor": 12.0,
+            "bloc": {
+              "teams": [
+                "DET",
+                "CHI"
+              ],
+              "banked": 22.0,
+              "games": 1
+            },
+            "ceiling": {
+              "lose": 14.0,
+              "win": 14.0,
+              "team": "DET"
+            }
+          },
+          "held": 12.0,
+          "seeds": {
+            "best": 1,
+            "worst": 2
+          }
+        }
+      },
+      "results": [
+        {
+          "home": "LAC",
+          "away": "SF",
+          "winner": "SF",
+          "kind": "own",
+          "division": {
+            "cohort": "best",
+            "floor": 0.0,
+            "ceiling": 0.0
+          },
+          "conference": {
+            "cohort": "best",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "PHI",
+          "away": "SEA",
+          "winner": "SEA",
+          "kind": "inside",
+          "division": {
+            "cohort": "worst",
+            "floor": 1.0,
+            "ceiling": 1.0
+          },
+          "conference": {
+            "cohort": "forced",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "BUF",
+          "away": "CHI",
+          "winner": "BUF",
+          "kind": "exported",
+          "division": null,
+          "conference": {
+            "cohort": "best",
+            "floor": 0.0,
+            "ceiling": -1.0
+          }
+        },
+        {
+          "home": "WAS",
+          "away": "ATL",
+          "winner": "ATL",
+          "kind": "inside",
+          "division": null,
+          "conference": {
+            "cohort": "forced",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "NYG",
+          "away": "CLE",
+          "winner": "NYG",
+          "kind": "exported",
+          "division": null,
+          "conference": {
+            "cohort": "idle",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "GB",
+          "away": "MIA",
+          "winner": "GB",
+          "kind": "exported",
+          "division": null,
+          "conference": {
+            "cohort": "idle",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "TB",
+          "away": "NO",
+          "winner": "NO",
+          "kind": "inside",
+          "division": null,
+          "conference": {
+            "cohort": "forced",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "CAR",
+          "away": "CIN",
+          "winner": "CAR",
+          "kind": "exported",
+          "division": null,
+          "conference": {
+            "cohort": "idle",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "ARI",
+          "away": "NYJ",
+          "winner": "NYJ",
+          "kind": "exported",
+          "division": {
+            "cohort": "idle",
+            "floor": 0.0,
+            "ceiling": 0.0
+          },
+          "conference": {
+            "cohort": "idle",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "LAR",
+          "away": "DAL",
+          "winner": "LAR",
+          "kind": "inside",
+          "division": {
+            "cohort": "worst",
+            "floor": 1.0,
+            "ceiling": 0.0
+          },
+          "conference": {
+            "cohort": "forced",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        },
+        {
+          "home": "MIN",
+          "away": "DET",
+          "winner": "DET",
+          "kind": "inside",
+          "division": null,
+          "conference": {
+            "cohort": "forced",
+            "floor": 0.0,
+            "ceiling": 0.0
+          }
+        }
+      ]
     }
   ]
 }
