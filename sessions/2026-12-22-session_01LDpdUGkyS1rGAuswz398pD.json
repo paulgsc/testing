@@ -1,0 +1,18 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGkyS1rGAuswz398pD",
+  "ended": "2026-12-22",
+  "epics": [
+    "EXPLAIN"
+  ],
+  "pulls": [],
+  "did": "I started the video essay on using the PC's graphics card without running our code in Windows, then handed it to a fresh session before there was a video. I checked the facts at their sources and wrote the script. Two fresh reviewers read its first version and I fixed what they found. I drew the diagrams, drafted the notes and voiced 17 of the 61 lines. The main finding is that Microsoft says WSL, the Linux inside Windows, is not a security sandbox for running untrusted code, which corrects what we had said before about a sealed container there.",
+  "calls": [],
+  "left": [
+    "The other 44 lines, the final diagram clips, the video and its delivery, because the coordinator asked for the essay to be restarted in a fresh session.",
+    "A second review of the corrected script, because both reviewers read the version before the corrections.",
+    "A look at how captions and the cast sit over the diagrams, because the short test video was still being put together when I stopped it.",
+    "A line in the essay saying the earlier advice about the sealed container was wrong, because that request reached me at the handover."
+  ],
+  "waits": []
+}
