@@ -1,0 +1,27 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJFDLg6g9EQPaKhhDp",
+  "ended": "2026-12-23",
+  "epics": [
+    "STORAGE"
+  ],
+  "pulls": [],
+  "did": "Looked into why uBlock Origin stops blocking well after NixOS switches. The likely cause is Firefox's version moving on switches, sometimes backwards, which the nixpkgs wrapper allows without warning. dotfiles PR 63, merged, installs uBlock by Firefox policy and moves Firefox to ESR 153. It checked out on the box, but the owner says the problem persists, so the remaining tests are in dotfiles issue 77. Read-only audit of server's disk observability: the root disk has no alert and no history panel, filed as server#1654 under the STORAGE epic.",
+  "calls": [
+    {
+      "title": "Which Firefox ESR to pin",
+      "options": [
+        "firefox-esr, which is ESR 140 on 26.05",
+        "firefox-esr-153, the same major version the profile last ran"
+      ],
+      "chose": 1,
+      "why": "firefox-esr is still 140 on 26.05, thirteen major versions behind the 153 the profile was last opened with, and a downgrade is the suspected cause of the damage",
+      "undo": "Set programs.firefox.package back to pkgs.firefox in dotfiles nixos/configuration.nix"
+    }
+  ],
+  "left": [
+    "uBlock still under-blocks: the owner runs browser tests A, B and E, written up in dotfiles issue 77, which a ref here cannot name",
+    "The root disk alert and history panel are not built: server#1654, a story under the STORAGE epic"
+  ],
+  "waits": []
+}
