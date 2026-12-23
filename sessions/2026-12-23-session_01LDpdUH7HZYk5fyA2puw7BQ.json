@@ -1,0 +1,36 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUH7HZYk5fyA2puw7BQ",
+  "ended": "2026-12-23",
+  "epics": [
+    "SAY-IT"
+  ],
+  "pulls": [],
+  "did": "I looked for the best way to score how each word and sound was said, in English and in Korean. I measured the candidates on public recordings, never your voice, each scored twice, after phone-style compression and in two noisy rooms. Two open phoneme models running on home's CPU won: the same audio always gets the same score, and noise moves a word by about a point. Korean needed its own model plus pronunciation rules I wrote for how words are really said. Whisper's word confidence, which home keeps today, is not a pronunciation score. I built a private prototype of the phone flow, sketched the record a later growth video needs, and put everything on issue 4164.",
+  "calls": [
+    {
+      "title": "Score pronunciation on home's own CPU, sound by sound",
+      "options": [
+        "Two open phoneme models on home's CPU, English and Korean",
+        "Letter-by-letter models on home's CPU",
+        "Whisper's word confidence, which home already keeps",
+        "A hosted scorer such as Azure"
+      ],
+      "chose": 0,
+      "why": "Measured on public clips, it gives the same score for the same audio, barely moves in noise, and tells a wrong line from the right one. The others saturate, swing by up to 55 points, or score the word they misheard. A hosted scorer would receive your voice, so it stays your call.",
+      "undo": "Say you'd like a hosted scorer tried, or a different model, and the reach is redone with that as the pick; nothing is built yet."
+    }
+  ],
+  "left": [
+    "Nothing is built: the phone screen, the take kind and home's scoring step wait on your answers on issue 4164.",
+    "The reach's call is drafted but not landed; the first pull request for this story lands it, with the draft in the issue's comment.",
+    "No learner speech was measured, only fluent public readers, so the scores' spread on your own takes is unknown until you try it."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 4164
+    }
+  ]
+}
