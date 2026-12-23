@@ -1,0 +1,16 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKQWDcQLDSCEiu3h7M",
+  "ended": "2026-12-23",
+  "epics": ["EXPLAIN", "EDGES"],
+  "pulls": [{ "kind": "pr", "repo": "some-ui", "number": 4255 }],
+  "did": "Made three versions of an audio essay on why a number in the app should open what it counts. The owner was okay with the first and asked for more, sent voice notes on the second, and rejected the third. The essay took one case, a total that doesn't open, as its whole subject. The owner's point was a family: a record should open, play, be deleted with a confirmation that says what goes, and show what depends on it, without anyone having to ask. The story moves to a session of its own with the owner. Along the way we found what the idea is already called, drilling down and provenance, and timed our way of reading the recordings against asking home one question. With three thousand made-up records on a test machine it was about ten seconds against a blink. That is written up on server issue 1660. We also drafted a rule for every essay: never open on the listener.",
+  "calls": [],
+  "left": [
+    "The essay itself: the owner is taking it to a dedicated session. The scripts, research, listening tests and test code are kept for it in Drive.",
+    "Nobody has read the history of when play, delete and the note of what uses a recording were added, or whether the owner had to ask for each. The new essay rests on that.",
+    "Nobody has timed reading the recordings on the owner's own server, so how slow it is there isn't known.",
+    "Pull request 4255, the rule about openings, is still a draft: the coordinator merges it on its turn."
+  ],
+  "waits": []
+}
