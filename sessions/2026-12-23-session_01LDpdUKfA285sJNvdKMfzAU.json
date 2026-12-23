@@ -1,0 +1,49 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKfA285sJNvdKMfzAU",
+  "ended": "2026-12-23",
+  "epics": [
+    "HOST"
+  ],
+  "pulls": [],
+  "did": "Since my last note I made two conversation essays. The forcing-moments essay, 'Time is the first-class thing': I tested the owner's bets about the clock against eight seasons of play-by-play with a win-probability model of my own, cut A, B and C podcasts, cleaned the owner's section callouts out of them, and delivered cut B as a video, with a game clock in its header, to Drive; the owner uploaded it. The owner then caught a wrong stat in it, 2023's 'first in scoring', which counted only offensive drive points; I filed #3729 for a sanity pass on every number an essay says, and I ran that pass by hand from then on. Then a new essay: the owner and two AI agents drafted the 60 seconds of the game clock, with :00 rotating weekly, from a maximum-likelihood ranking fit on 2019 to 2025. Agent B won 2026 weeks 1 to 12; a God character then ran a round-robin proving who knew the optimal strategy, and the owner found it themselves. The script and recording page are written; the owner's six sections are not yet recorded.",
+  "calls": [
+    {
+      "title": "Which clock a score lands on",
+      "options": [
+        "The clock shown when the score happened, as the official scoring summary gives it",
+        "The clock at the scoring play's snap"
+      ],
+      "chose": 0,
+      "why": "It's the time a fan sees for a score, and it puts a touchdown and its try on the same second.",
+      "undo": "Rebuild model.py's events() on the snap clock and rescore; the draft itself doesn't change."
+    },
+    {
+      "title": "Who sits out the last round when 59 seconds don't divide by three",
+      "options": [
+        "Agent B, who had the first pick",
+        "A random manager",
+        "Leave two seconds undrafted"
+      ],
+      "chose": 0,
+      "why": "The first pick is the snake draft's biggest advantage, so the last round's gap goes against it.",
+      "undo": "Tell me; the draft would need replaying, since it's already done."
+    },
+    {
+      "title": "How to run the God round-robin",
+      "options": [
+        "Live: God a separate agent holding the result until the end, the agents and the owner answering for real",
+        "Scripted by me from the analysis"
+      ],
+      "chose": 0,
+      "why": "A real exchange shows real work, and God couldn't leak the result early; every number said was checked as it came.",
+      "undo": "Rewrite any line in script.json before voicing; roundrobin.json keeps the original."
+    }
+  ],
+  "left": [
+    "The clock draft essay waits on the owner's six recorded sections; then slicing, three new voices for God and the agents, A/B/C cuts of a script that runs about ten minutes, and the video. Steps are in scratch/convo-pd/clock-draft/README.md on the claude/convo-pd-scratch branch.",
+    "The published forcing-moments video keeps the wrong 2023 and 2026 scoring line; the owner chose not to correct or re-upload it.",
+    "#3729, the data-claim check in claims.ts, is filed and not built; the coordinator asked me not to start it."
+  ],
+  "waits": []
+}

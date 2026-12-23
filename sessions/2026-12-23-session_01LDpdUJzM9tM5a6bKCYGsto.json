@@ -1,0 +1,40 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJzM9tM5a6bKCYGsto",
+  "ended": "2026-12-23",
+  "epics": [
+    "HOST",
+    "CLOCK",
+    "QUIZ"
+  ],
+  "pulls": [],
+  "did": "This session began as the decision-graph ideation: private prototypes of a map of the owner's decisions (Decision Atlas, envctl five ways, a reprompt, and the first Satellites essay on envctl). Then it became the worker that makes the owner's conversation essays into private Drive folders: the Satellites series, the app-size essay, and the Clock essay through v2 (a 22-minute cut from the owner's own reading, with research charts and real code) and a v3 day-in-the-life pilot captured on the in-place dial and checked by cold readers. The owner then chose real phone recordings for v3, and the Clock essay moved to Codex in some-ui#3920. Nothing landed in any repo, by the brief.",
+  "calls": [
+    {
+      "title": "The v3 pilot's sample day seeded a work shift, so Clock's guesses and predictions read sensibly",
+      "options": [
+        "Seed no shift, so every entry is said",
+        "Seed a shift given ahead, labelled as a schedule"
+      ],
+      "chose": 1,
+      "why": "With no shift Clock guessed the person was still asleep in the car and offered 'Next: Sleep, now'; with one, its guesses and the 'From your timesheet' entries showed the said, scheduled and guessed kinds the pilot is about. It also surfaced the bug that a shift cut off a saying, fixed in #3898.",
+      "undo": "The pilot was replaced by the owner's phone recordings, so nothing remains to undo."
+    },
+    {
+      "title": "The pilot's cold viewers were fresh AI agents given frames every two seconds and the transcript",
+      "options": [
+        "Wait for a person to watch it",
+        "Use fresh agents now and say plainly that they are not people"
+      ],
+      "chose": 1,
+      "why": "The kit asked for a comprehension check before anything else was written, and agents could run it at once; the report named their limits (no motion, no voices).",
+      "undo": "Have a person watch the next cut before trusting its comprehension."
+    }
+  ],
+  "left": [
+    "The Clock essay v3: the final pilot and sections two to four were not made; Codex took the essay over in some-ui#3920, from the owner's own phone recordings.",
+    "The twenty cold-review findings on Clock v2 were never fixed, because v3 replaced v2.",
+    "Two local capture fixtures for the in-place dial (a seeded sample day and a still of Mochi for cutaways) were never landed, by the brief; they live only in this session's scratchpad."
+  ],
+  "waits": []
+}
