@@ -1,0 +1,84 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKbvoUXTg7ZcVVd7Qs",
+  "ended": "2026-12-23",
+  "epics": [
+    "HOME-STATE",
+    "GWB"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4231
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4238
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4249
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4258
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4264
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4284
+    }
+  ],
+  "did": "It worked on game recordings that stayed on the phone. Home had refused them, and after home was fixed the phone never offered them again. Now it does, once each time home changes. Then it found two more things that could still hold them: a phone whose storage was full, and an app opened before it could reach home. Each was reproduced with test code, and each has a fix. It also stopped one phone's copy of a study session from writing over the other phone's finish, and offers home a finish that was lost that way. Last, it built the part that shows on one phone what you typed on the other. None of this was tried on a real phone.",
+  "calls": [
+    {
+      "title": "How a reflection typed on one phone finds its study session on the other",
+      "options": [
+        "A session keeps its own id on home from now on, and older reflections are read in a place of their own",
+        "Match older reflections to a session by when each was said",
+        "Send home's id for the session with each reflection"
+      ],
+      "chose": 0,
+      "why": "Matching by time would sometimes put your words under the wrong session without saying so. One cost: if two phones came from one backup and both finish the same session, home keeps both, but one phone shows only its own.",
+      "undo": "Say so, and copies go home under a fresh id again. Sessions already sent keep the id they have."
+    },
+    {
+      "title": "What letting a reflection go on one phone does to the other",
+      "options": [
+        "It goes from that phone alone, and home and the other phone keep it",
+        "It goes from both phones, with home keeping a mark that you let it go",
+        "It shows again whatever home holds, let go or not"
+      ],
+      "chose": 0,
+      "why": "The screen has always said home keeps its copy, and nothing said what a second phone should do.",
+      "undo": "Say so, and a let go is sent home for the other phone to follow."
+    },
+    {
+      "title": "How the app says home didn't take a recording",
+      "options": [
+        "Once for each recording, over whatever screen is open, until you put it away",
+        "Only on the screen it was recorded on",
+        "Again after each version of home that still can't take it"
+      ],
+      "chose": 0,
+      "why": "The game screen already said it, and the recordings still sat there for ten days.",
+      "undo": "Say so, and the notice goes while the row keeps saying it."
+    }
+  ],
+  "left": [
+    "Reading one phone's reflections on the other, some-ui 4231, is written and reviewed but not merged. It waits on some-ui 4284, 4292 and 4248, and on a last rebase another session is doing.",
+    "Which of the two causes held the recordings on the real phone isn't known. Nobody has looked at that phone's screen for it yet.",
+    "Studio ideas, episode notes, Studio videos, shelf items and work tracker events that home refuses are still not offered again after home changes, some-ui 4252. Whether home ever wrongly refused one isn't known.",
+    "A recording only the phone has can wait behind a long run of other records, some-ui 4285. It is filed, not started."
+  ],
+  "waits": []
+}
