@@ -1,0 +1,80 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHXkUdk1gE4pvwkxQB",
+  "ended": "2026-12-23",
+  "epics": [
+    "RUST-ROUNDS"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4155
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4179
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4187
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4191
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4201
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4203
+    }
+  ],
+  "did": "Rust Rounds now has short readings beside its exercises, opened inside the app, and you can say a thought out loud as you read one. The routine replies to each thought the next morning, and Monday's run reads them all to shape the next week. The reply shows under the thought on the phone, kept so it reads away from home. The first week with readings is the second week of 2027. It also fixed something older: what you say is in the way, or about an error you pasted, now reaches Monday's routine even when home hears it late.",
+  "calls": [
+    {
+      "title": "The week's video essay doesn't use what you say on a reading",
+      "options": [
+        "The essay carries what was said on its readings, as the issue first listed",
+        "Only Monday's routine and the replies read it, never the essay"
+      ],
+      "chose": 1,
+      "why": "An essay answers the week's decisions, and a confusion said while reading isn't one of them.",
+      "undo": "Record a call that moves C2756 and let the essay's bundle carry the reflections too."
+    },
+    {
+      "title": "A thought home couldn't make out never gets a reply",
+      "options": [
+        "It waits for home to hear it better",
+        "It is refused for good, and you can say it again"
+      ],
+      "chose": 1,
+      "why": "Waiting would have home start the routine again and again for nothing.",
+      "undo": "Record a call that moves C2757 and let such a thought wait instead of being refused."
+    },
+    {
+      "title": "Last week's replies show on the new week's front page",
+      "options": [
+        "Leave them out once the new week opens",
+        "Keep them folded on the new week's front page"
+      ],
+      "chose": 1,
+      "why": "Sunday's thoughts are answered on Monday, when the new week is already open, so they would never be seen.",
+      "undo": "Record a call that moves C2758 and take the list off the front page."
+    }
+  ],
+  "left": [
+    "None of this has run on the owner's phone with the owner's home, or been written by the scheduled routine: the first week with readings is 2027-w02.",
+    "A phone shows replies only to thoughts said on that phone, since reading another phone's would need home's list of them too.",
+    "An older transcript put back from the archive could be read over a newer one (some-ui#4197). Nothing asks for one back today, so it can't happen yet.",
+    "The written rule for what the app counts as kept on home leaves out one item, the work tracker's records (some-ui#4204). It is a change to a document, not to the app."
+  ],
+  "waits": []
+}
