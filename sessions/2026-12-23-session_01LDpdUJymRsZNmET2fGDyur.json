@@ -1,0 +1,39 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJymRsZNmET2fGDyur",
+  "ended": "2026-12-23",
+  "epics": ["RUST-ROUNDS"],
+  "pulls": [
+    { "repo": "server", "kind": "pr", "number": 1639 },
+    { "repo": "server", "kind": "pr", "number": 1640 },
+    { "repo": "server", "kind": "pr", "number": 1643 }
+  ],
+  "did": "Home can now take a thought you say while reading a Rust Rounds chapter. It keeps the recording like any other take, never counts it as an answer, and lists it with the week, so Monday's routine can see it. Home also takes the question your phone will ask about that thought, and gives back what the routine said, for the phone to show beside the reading. Along the way, the name each Rust Rounds recording carries came to be read in one place instead of several.",
+  "calls": [
+    {
+      "title": "One narrow exception to a privacy rule",
+      "options": [
+        "Let one route name which of your reflections an answer is about",
+        "Copy the answers into a new table"
+      ],
+      "chose": 0,
+      "why": "The rule said nothing reads back the table of asks. The phone needs one thing from it, the name of the reflection, to put a reply in the right place. Only your own paired phone can ask, and it gets nothing else from that table. This session proposed it and the coordinating session decided it.",
+      "undo": "Remove the replies route and put the old sentence back in the privacy rules. The phone would then have no way to show a reply."
+    },
+    {
+      "title": "Tidy how recordings are named before adding more",
+      "options": [
+        "Make it a change of its own, before the replies",
+        "Put it inside the replies change"
+      ],
+      "chose": 0,
+      "why": "The coordinating session asked for the tidy-up and left where to put it open. On its own it could be shown to change nothing, and the replies stayed easy to review.",
+      "undo": "Nothing to undo: what home accepts and answers is the same."
+    }
+  ],
+  "left": [
+    "Deleting a reflection doesn't delete the routine's reply to it, because home never erases an ask or an answer. The phone is to hide such a reply.",
+    "The phone's half, the record button and showing the reply, is another session's work. Until it is on your phone, nothing here is visible to you."
+  ],
+  "waits": []
+}
