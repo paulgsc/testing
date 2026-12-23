@@ -1,0 +1,35 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGvvE3hfJNrRktQCAr",
+  "ended": "2026-12-23",
+  "epics": [],
+  "pulls": [],
+  "did": "Since my last note, you green-lit the kickers essay v2, so it is final. You then asked for a new essay from a 26-minute conversation you recorded with ChatGPT about whether you jinx underdogs. I made it a Drive folder, podcast/chatgpt-talk-2026-12-20, where you uploaded the recording. I transcribed it, split the two voices and folded the talk into one script for you to read in a single take, about 13 minutes aloud, as a Claude Doc called Video essay script (working title). On Dec 23 you said that script is stale: a jinx video essay and its research were already made, and that is sufficient. So nothing more is planned for it.",
+  "calls": [
+    {
+      "title": "Where the ChatGPT recording goes in Drive",
+      "options": [
+        "a new episode folder under podcast/",
+        "Inbox/"
+      ],
+      "chose": 0,
+      "why": "The Drive SOP makes podcast/<episode>/ the home for what an essay is made from; the topic wasn't known yet, so the folder is named by date.",
+      "undo": "Rename the folder, or move the recording to Inbox/."
+    },
+    {
+      "title": "One voice instead of a question-and-answer script",
+      "options": [
+        "fold ChatGPT's answers into the owner's own lines, as questions the owner asks themself",
+        "keep a second voice answering"
+      ],
+      "chose": 0,
+      "why": "You said you want to emerge as the authority and record it in one take.",
+      "undo": "Split the Act II answers back into a second speaker."
+    }
+  ],
+  "left": [
+    "The jinx script is set aside. If it is ever picked up, every number in it is ChatGPT's and unchecked: check them against nflverse play-by-play before recording.",
+    "The recording stays in its Drive folder, and the script stays as a doc. The kickers code is on some-ui's branch claude/nfl-kickers."
+  ],
+  "waits": []
+}
