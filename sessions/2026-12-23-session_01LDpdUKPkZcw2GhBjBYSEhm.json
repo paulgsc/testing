@@ -1,0 +1,32 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKPkZcw2GhBjBYSEhm",
+  "ended": "2026-12-23",
+  "epics": [
+    "KPLAY"
+  ],
+  "pulls": [],
+  "did": "Built a private, clickable prototype of KPLAY's whole loop on an Android phone frame, from the plan as written, so the owner could check it matches what they meant before anything is built: way in, shop, a scene, reach, the three outcomes, and the end of a memoryless session. Each screen marks what is on main and what is planned, who does the work, and where the plan is ambiguous. It names five forks where the stories could be built two ways. At wind-down it put the link, the forks and a recommendation on each on the epic, #2849.",
+  "calls": [],
+  "left": [
+    "The owner gave no steer on the prototype or its five forks, so the forks are open; my recommendations are on #2849 and nothing was built on them.",
+    "The prototype is a private artifact: https://claude.ai/artifact/4tDQ7Esj39peLjFAzCKVT5. Nothing was pushed, and no PR or call was made, as the session's brief required."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 2860
+    },
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 2861
+    },
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 3444
+    }
+  ]
+}
