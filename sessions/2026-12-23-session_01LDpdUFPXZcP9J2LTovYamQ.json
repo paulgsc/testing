@@ -1,0 +1,76 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFPXZcP9J2LTovYamQ",
+  "ended": "2026-12-23",
+  "epics": [
+    "EDGES"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4161
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4167
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4190
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4194
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4202
+    }
+  ],
+  "did": "You asked why nothing on My data could be tapped. Now its figures, charts and kinds open what they count: the number again, what it is made of, then the recordings. Settings, Home and What fills this phone do the same, and a kind with no page yet says so. For a moment after the app opens, some screens said a thing was only on this phone when home had it. The shared list of what home holds, your interview and Rust weeks, and My data's word sets now say they are checking, then what is true. Last, a check now stops a new phone screen from writing a number that opens nothing.",
+  "calls": [
+    {
+      "title": "Each kind My data keeps for good opens the page the app already reads it on",
+      "options": [
+        "Open the page the app has, and say plainly where there is none",
+        "Make a list of what this phone alone holds",
+        "Leave the kinds with no page as they were, with no word on why"
+      ],
+      "chose": 0,
+      "why": "A screen should show home's record, never this phone's alone, and a dead line should say why it is dead.",
+      "undo": "Call C2776 says what to take out for the rows to be plain text again."
+    },
+    {
+      "title": "The growth chart and the page it opens both count by the week a recording reached home",
+      "options": [
+        "Both by the week it reached home, with the week it was recorded beside it",
+        "The chart by arrival and its page by the day recorded, which could show different numbers",
+        "Both by the day recorded, which reads every recording each time and loses the drop when one is deleted"
+      ],
+      "chose": 0,
+      "why": "A step in the chart should open exactly the recordings it counted.",
+      "undo": "Call C2780 says how to open the chart by the week recorded instead."
+    },
+    {
+      "title": "What fills this phone splits recordings by My data's own places",
+      "options": [
+        "Split by My data's places, so each number opens just those recordings",
+        "Keep the old counts and open the kind's whole page, where the number isn't found again"
+      ],
+      "chose": 0,
+      "why": "Only on this phone used to include the ones going home, which My data counts apart.",
+      "undo": "Call C2790 says what to restore."
+    }
+  ],
+  "left": [
+    "Practice and study, Studio, Jobs and interviews, Rust Rounds and Game day, and Self's Trend still have numbers that open nothing. Each has its own issue, written for a session starting cold.",
+    "A full phone can still say home doesn't have its takes in the moment before the phone knows. It needs a change in several screens' stores, so it is its own issue, 4198.",
+    "None of this was seen on a phone, only in tests and on the phone test page."
+  ],
+  "waits": []
+}
