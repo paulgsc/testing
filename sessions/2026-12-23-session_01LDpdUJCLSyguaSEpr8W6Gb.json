@@ -1,0 +1,14 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJCLSyguaSEpr8W6Gb",
+  "ended": "2026-12-23",
+  "epics": [],
+  "pulls": [],
+  "did": "Started the Google rant conversation essay, a landscape essay in the owner's hide-behind-something style, with its own set, cover prop, landing beat and score. I published a private picks page that asks the owner for their points and how they'll record, and offers three previews each for the set, the prop, the beat where a point lands, the music direction and Tin Bird's role, with one suggested in each row. The owner hasn't saved answers yet, so nothing was built, recorded or sent to Drive.",
+  "calls": [],
+  "left": [
+    "Everything after the picks: slicing the take, Tin Bird's lines, the set, the score and the render all wait on the owner's saved answers on the picks page.",
+    "The page's source was never committed. It lives only in the published artifact, which a new session reads back before changing it."
+  ],
+  "waits": []
+}

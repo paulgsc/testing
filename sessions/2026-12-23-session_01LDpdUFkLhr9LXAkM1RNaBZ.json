@@ -1,0 +1,14 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFkLhr9LXAkM1RNaBZ",
+  "ended": "2026-12-23",
+  "epics": [],
+  "pulls": [],
+  "did": "Read home's code to see whether it uses its four processor cores. Batch and transcription work never get more than about two of them at once, partly by our own limits and partly by waste, such as the voice engine running on one thread. It wrote down the read-only commands that would measure it, and what each result would mean.",
+  "calls": [],
+  "left": [
+    "The measurements on home, which need the owner to run the commands in docs/reviews/cores.md on the server branch claude/cores-review.",
+    "The owner's prediction of the smallest hardware that would do, made before the numbers come back."
+  ],
+  "waits": []
+}

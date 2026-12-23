@@ -1,0 +1,16 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKqLh8K13f5T1DDJGH",
+  "ended": "2026-12-23",
+  "epics": [],
+  "pulls": [],
+  "did": "Worked out that the Play Console account is the paid, verified one, not the free limited route, and reworked the developer verification checklist to match: the account is done, the name is accepted, device authorization is skipped, and the register step is written for Play Console. Store publishing tasks on the app's dashboard aren't needed for a sideloaded app.",
+  "calls": [],
+  "left": [
+    "Register the package with the CI signing key's fingerprint in Play Console: the owner's step.",
+    "Keep an offline copy of the signing key: the owner's step.",
+    "Test-install the latest APK, once the package is registered.",
+    "Look at Google's enforcement dates again early in 2027, since they may move."
+  ],
+  "waits": []
+}
