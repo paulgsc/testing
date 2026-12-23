@@ -1,0 +1,115 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFwMVUvfrCh7GuJ4Eh",
+  "ended": "2026-12-23",
+  "epics": [
+    "CONSERVE"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1617
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1619
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1621
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1622
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1624
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1625
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1626
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1627
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1629
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1631
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1633
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1634
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1635
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1637
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1646
+    }
+  ],
+  "did": "Home now tells you about failures it used to keep to itself. If the clips worker or the Rust Rounds recorder stops, if the server panics, if a clip walk keeps failing, if an essay folder can't be read, or if ESPN's answers stop making sense, you hear on Slack. Every error counts, whatever the log is set to show. A voice note home itself failed to process is no longer blamed on the recording, and a slow GitHub no longer looks like a dead mailbox. The pull request that carries home's routes into the app now uses a GitHub App instead of a token that expires.",
+  "calls": [
+    {
+      "title": "A team's season with no games in it isn't a failure",
+      "options": [
+        "Count it, so a changed ESPN page is noticed",
+        "Leave it to the dashboard, since it is ordinary for months a year"
+      ],
+      "chose": 1,
+      "why": "Held open, it would have paged you all off-season with nothing to fix.",
+      "undo": "Count a season answered with no games as unreadable, in the game feed's still_unreadable."
+    },
+    {
+      "title": "How long the PR gate waits before it says a check never ran",
+      "options": [
+        "Fail on the first look, as before",
+        "Look again three times over half a minute"
+      ],
+      "chose": 1,
+      "why": "GitHub's list came back empty once and failed a healthy pull request.",
+      "undo": "Empty LIST_AGAIN_SECONDS in scripts/pr_gate.py."
+    }
+  ],
+  "left": [
+    "A stored essay week that stops reading is still never told (server#1178): the rule as written doesn't allow holding it open, and the rule was kept.",
+    "Three small gaps in the game feed (server#1185): a scoreboard that lost its games list, a kickoff time that doesn't read, and a finished game whose page lost its header. Each is rare, so the likely failures came first.",
+    "A preview clean-up that can't read a file's age keeps the file without saying so (server#1187). It's small, and older than this work.",
+    "The low-risk leftovers (server#1188), the count of files the indexes skip (server#1200) and the small board reads (server#1179) weren't started, since the more harmful ones came first."
+  ],
+  "waits": []
+}
