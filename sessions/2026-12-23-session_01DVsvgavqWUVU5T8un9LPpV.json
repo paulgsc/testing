@@ -1,0 +1,26 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01DVsvgavqWUVU5T8un9LPpV",
+  "ended": "2026-12-23",
+  "epics": [],
+  "pulls": [],
+  "did": "Made the first APK-sessions promo short, TOPIK Study on the phone, from the owner's own Studio takes, and muted edits for LeetType and Bites. Wrote a phone-screen recorder on a branch and a shorts pipeline in the build-journal skill. Main's video-render pipeline has since replaced all of it.",
+  "calls": [
+    {
+      "title": "Tightened the LeetType and Bites primers before they were recorded",
+      "options": [
+        "Keep the first drafts",
+        "Cut each line to about twenty words"
+      ],
+      "chose": 1,
+      "why": "In the TOPIK takes, long lines were skipped or ad-libbed",
+      "undo": "Use the first drafts kept in the build-journal skill's history"
+    }
+  ],
+  "left": [
+    "LeetType and Bites shorts were never recorded; main's video-render pipeline supersedes how they were made",
+    "The TOPIK upload, its Publish ledger row and the episode folder names were never confirmed by the owner",
+    "Branch claude/affectionate-goldberg-xempnp (recorder e856a53) was never merged; superseded and safe to delete"
+  ],
+  "waits": []
+}
