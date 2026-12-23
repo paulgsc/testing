@@ -1,0 +1,66 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGWJdQ4BWAyq8q5xXT",
+  "ended": "2026-12-23",
+  "epics": [
+    "HOME-STATE"
+  ],
+  "pulls": [
+    {
+      "kind": "pr",
+      "repo": "some-ui",
+      "number": 4219
+    }
+  ],
+  "did": "What you play on one phone now counts on the other, for LeetType and for the Rust Rounds cards. A LeetType file opens where you left it on either phone, with the rounds either one parked, and cards you played on one phone are no longer new on the other. Each phone still keeps and sends only its own record. Studio's sittings and how each one went are not read back, because no phone screen could show them.",
+  "calls": [
+    {
+      "title": "Studio's sittings are not read back to the other phone",
+      "options": [
+        "Say they are never read back, until a screen can show them",
+        "Keep a copy on each phone that no screen opens"
+      ],
+      "chose": 0,
+      "why": "Time spent counts only a video kept on that phone, and a video doesn't cross phones.",
+      "undo": "Once a video crosses phones, name a reader for them in the table of kinds."
+    },
+    {
+      "title": "When the other phone's play shows",
+      "options": [
+        "As a screen opens, or as you next tap",
+        "The moment home answers, moving what is on screen",
+        "Only once home has answered, so the first screen waits"
+      ],
+      "chose": 0,
+      "why": "A button shouldn't move under your thumb because home answered.",
+      "undo": "Let the screens listen for home's answer while they show."
+    },
+    {
+      "title": "How much of the other phone's play each phone keeps, and what goes when it's full",
+      "options": [
+        "Half a megabyte for LeetType and half for the cards, the oldest going first, and all of it when the phone is full",
+        "One megabyte each",
+        "No limit"
+      ],
+      "chose": 0,
+      "why": "It shares a small space with the phone's own record, and home keeps every session anyway.",
+      "undo": "Change one number."
+    },
+    {
+      "title": "How much one read asks of home",
+      "options": [
+        "Eight sessions, the newest first, the rest on later openings",
+        "All of them at once"
+      ],
+      "chose": 0,
+      "why": "Sixty at once kept the phone busy with home for about eighty seconds.",
+      "undo": "Change one number, or let home give many in one answer."
+    }
+  ],
+  "left": [
+    "It hasn't been tried on two real phones: that needs a phone build with it.",
+    "A video made in Studio doesn't cross phones. That is a story of its own, left with the coordinator to file.",
+    "Clock's own read of home isn't held while the phone is away from home. There is no Clock work now, so it was only reported."
+  ],
+  "waits": []
+}
