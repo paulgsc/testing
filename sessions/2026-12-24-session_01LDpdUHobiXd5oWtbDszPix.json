@@ -1,0 +1,59 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHobiXd5oWtbDszPix",
+  "ended": "2026-12-24",
+  "epics": [
+    "EXPLAIN"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4338
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4407
+    }
+  ],
+  "did": "It made one video guide, How to read my server: how the owner sees how their home server is doing, from Grafana, lazydocker and a few commands. It went through three versions as a podcast. The owner's own recorded voice opens the last one, and eight questions organise it. The owner approved it, it became an eighteen minute video, and they uploaded it to YouTube. Along the way it found that a video of about a hundred spoken lines failed at its music, and fixed that. It then changed the essay guide, so that each essay looks back at the last five and no voice speaks as Claude.",
+  "calls": [
+    {
+      "title": "How the look-back works",
+      "options": [
+        "Each essay's short record lives on the Essay Ledger, and the next session reads the newest five",
+        "A file for each essay in the repository, with a check",
+        "A list of allowed openings to choose from"
+      ],
+      "chose": 0,
+      "why": "The owner asked for a look-back and left the how to Claude, and wants what belongs to one essay kept out of main.",
+      "undo": "Take the look-back out of rule seven of the essay guide and out of the skill. The records can stay."
+    },
+    {
+      "title": "How far 'no voice is Claude' goes",
+      "options": [
+        "No voice speaks as Claude, and the credits keep the name",
+        "Take the name out of the credits too"
+      ],
+      "chose": 0,
+      "why": "The owner wants it said that Claude generated the essay, and doesn't want a voice to suggest they are affiliated with it.",
+      "undo": "Record a call that moves C2992, and change the line in the essay guide."
+    },
+    {
+      "title": "No music under the server video",
+      "options": [
+        "Leave it out, as in the podcast the owner approved",
+        "Keep the quiet music the other videos have"
+      ],
+      "chose": 0,
+      "why": "The owner had approved the sound without it.",
+      "undo": "Render the video again with the music on. What it was made from is in Drive."
+    }
+  ],
+  "left": [
+    "No one checked the opinions on which Grafana panels to keep, change or drop against the live pages. They rest on the code and one day's pictures, and nothing was removed.",
+    "The tool that hears a whole recording of the owner's crashed on one of theirs, inside the speech library. Hearing only the parts used worked, and the cause wasn't fixed."
+  ],
+  "waits": []
+}
