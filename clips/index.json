@@ -54,6 +54,48 @@
           { "file": "after/5-heard.png", "label": "A spoken take home is hearing", "sha256": "66c638e72e85dc4980ce632469b4d3645b4be31907067e6a57e294f78d4adafb" }
         ]
       }
+    },
+    {
+      "id": "wing-bar-on-scroll",
+      "title": "The menu at the bottom of the phone goes away as you scroll down a page and comes back as you scroll up",
+      "app": "studio",
+      "change": { "repo": "some-ui", "kind": "pr", "number": 4365 },
+      "landed": "2026-12-24",
+      "before": {
+        "made": "session",
+        "snips": [
+          { "file": "before/01-down.png", "label": "Scrolled down a page: the menu still covers the foot of it" }
+        ]
+      },
+      "after": {
+        "made": "session",
+        "snips": [
+          { "file": "after/01-shown.png", "label": "The top of the page, with the menu" },
+          { "file": "after/02-down.png", "label": "Scrolled down: the menu is gone, and the page shows to its foot" },
+          { "file": "after/03-up.png", "label": "Scrolled up a little: the menu is back" }
+        ]
+      }
+    },
+    {
+      "id": "tab-bar-after-tap",
+      "title": "The tabs at the bottom of the session composer go away as you scroll down, after a tap on one of them too",
+      "app": "session-composer",
+      "change": { "repo": "some-ui", "kind": "pr", "number": 4367 },
+      "landed": "2026-12-24",
+      "before": {
+        "made": "session",
+        "snips": [
+          { "file": "before/01-down.png", "label": "A tab tapped, then scrolled down: the tabs stay, and take the foot of the screen" }
+        ]
+      },
+      "after": {
+        "made": "session",
+        "snips": [
+          { "file": "after/01-tapped.png", "label": "Arrange tapped, with the tabs" },
+          { "file": "after/02-down.png", "label": "Scrolled down: the tabs are gone, and more of the timeline shows" },
+          { "file": "after/03-up.png", "label": "Scrolled up a little: the tabs are back" }
+        ]
+      }
     }
   ]
 }
