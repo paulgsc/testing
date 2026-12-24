@@ -1,0 +1,67 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKevdhENCi9gYbb91z",
+  "ended": "2026-12-24",
+  "epics": [
+    "CI-COST"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4374
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4375
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4376
+    }
+  ],
+  "did": "You asked whether anyone would care why one check takes twenty minutes when the rest take two, so I looked. It ran more than three hundred browser tests one at a time, on a machine that can run four, and one test drew a hundred and forty-four essays by making all of them again for each one. It now takes about eight and a half minutes instead of about twenty-four, with every test kept. The video tests had the same trouble, drawing the same pictures over and over; when they run, the unit tests now take six minutes instead of eleven. I also measured why a change sets off the checks several times. Mostly it is drafts, which cost almost nothing now, and the rule of reviewing before running has halved what each change uses. The biggest waste left was the bot that proposes updates, which kept re-running its own changes; a change that stops that is in. My survey asked GitHub so much, so fast, that it blocked every session for about eight minutes, so there is now a rule about that too.",
+  "calls": [
+    {
+      "title": "How to make the slow browser check faster",
+      "options": [
+        "Fix what made it slow, and give only the video renders a machine of their own",
+        "Split it over several machines",
+        "Fix what made it slow, and leave the video renders in it"
+      ],
+      "chose": 0,
+      "why": "Every extra machine spends about two minutes getting ready, and the machines are shared with everything else. The video renders take about seven minutes and are compared exactly, so they are better off alone.",
+      "undo": "Put the video renders back in the browser check, and set its tests back to one at a time."
+    },
+    {
+      "title": "The update bot stops refreshing its own changes",
+      "options": [
+        "Turn it off, and bring each one up to date when its turn to merge comes",
+        "Leave it on, at a full run of the checks each time",
+        "Leave it on, but don't check its refreshes until someone asks"
+      ],
+      "chose": 0,
+      "why": "Twenty of its changes used about seven thousand machine minutes in two weeks, against about twelve thousand for everyone else's. The price is that they go stale while they wait.",
+      "undo": "Take the three lines out of the bot's settings, and its rule out of the coordinator's guide."
+    },
+    {
+      "title": "The security scan still runs on drafts",
+      "options": [
+        "Leave it as it is",
+        "Replace it with one of our own that skips drafts"
+      ],
+      "chose": 0,
+      "why": "The coordinator's decision, on my numbers: it uses about six thousand machine minutes a week, but they are free on public code, and I found nothing it holds up.",
+      "undo": "Turn the built-in scan off in each repository's settings, which only you can do, and add our own."
+    }
+  ],
+  "left": [
+    "GitHub keeps refreshing the update bot's open changes until thirty days after each was opened, so the coordinator has set them to draft meanwhile.",
+    "Three of the update bot's changes fail their checks: Playwright, TypeScript and the linter. Playwright can't pass until the picture the videos are drawn in moves with it. All three wait until fewer changes are in line.",
+    "When the burn-in recorder's tests also run, the browser check may still take about thirteen minutes. That is an estimate; it hasn't been seen yet.",
+    "The figures for the server's machine minutes are estimates from a sample, because I hit GitHub's limit partway."
+  ],
+  "waits": []
+}
