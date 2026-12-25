@@ -1,0 +1,193 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFGjHNroLtH2MBVHjD",
+  "ended": "2026-12-25",
+  "epics": [
+    "HOME-STATE"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4283
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4287
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4288
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4294
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4314
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4318
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4326
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4342
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4346
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4350
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4354
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4380
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4398
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4411
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4414
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4423
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4429
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4434
+    }
+  ],
+  "did": "This session worked on making home the one true store, with the phone keeping only what it hasn't sent and a small cache. Every kind of record now says what the phone keeps of it, and a check stops the list of kinds kept whole from growing. While Clock or a study screen is open, it catches up when the other phone writes home. Rust Rounds' cards read what home says was played, and a sitting leaves the phone once home holds it. A study session's stops, and how often it was opened, go home, and no stop is dropped for a later one. A recording only the phone has goes home first, and what home refused is offered again once home changes. A recording whose line an older build couldn't read is found again instead of sitting on the phone unseen, and one let go before home has it arrives already set aside. Last, the quick answers after a session go home too, and an old answer no longer takes the place of a newer one.",
+  "calls": [
+    {
+      "title": "What a phone keeps of each kind of record (C2923)",
+      "options": [
+        "What it hasn't sent, plus a small cache of records or of an answer from all of them",
+        "A cache big enough for every record where a screen needs them all",
+        "The same small window of records for every kind"
+      ],
+      "chose": 0,
+      "why": "A cache of everything is the old store under another name, and a small window would show an old card as new when away from home. An answer the phone doesn't have reads as unknown.",
+      "undo": "Record a call that moves this one, restore the earlier contract in kinds.ts, and drop its keeps field and check."
+    },
+    {
+      "title": "How an open screen hears of the other phone (C2924)",
+      "options": [
+        "A socket that says which kind moved, and the screen then reads it",
+        "Each open screen asks home on a timer",
+        "The socket carries the records themselves"
+      ],
+      "chose": 0,
+      "why": "It costs home almost nothing while nothing moves, and every kind keeps its one way in. A missed message costs only a wait.",
+      "undo": "Record a call that moves this one, and have the screens read only as they open and as the app comes to the front."
+    },
+    {
+      "title": "Which sittings a copy for a tutor carries (C2925)",
+      "options": [
+        "The sittings on the phone, with a line for the tutor when they aren't all",
+        "Every sitting, asked of home at the tap",
+        "A copy that home writes"
+      ],
+      "chose": 0,
+      "why": "Asking home for all of them means a wait, nothing to copy away from home, and a text too long for a chat.",
+      "undo": "Drop the line about what is left out, or have the copy ask home for the sittings it lacks."
+    },
+    {
+      "title": "When a Rust Rounds sitting leaves the phone (C2926)",
+      "options": [
+        "Once home, asked again, gives back that very version and the phone has the answer it needs in its place",
+        "The moment home holds it",
+        "On what home once said it holds, without asking again",
+        "Only past a number of sittings"
+      ],
+      "chose": 0,
+      "why": "No card turns from played to unknown by its leaving, and a home put back from an older copy before then is sent the sitting again first.",
+      "undo": "Have leaveSittings let go of nothing, and record a call that moves this one. Home keeps every sitting, and Rust Rounds reads them back as far as its copy has room."
+    },
+    {
+      "title": "How many session stops and counts stay on the phone (C2927)",
+      "options": [
+        "Those of every session on the phone, and the newest 50 of sessions that left",
+        "The newest 50, whatever their session",
+        "Every one, though home has them too"
+      ],
+      "chose": 0,
+      "why": "A session still on the phone keeps saying it was cut short, and the rest doesn't pile up.",
+      "undo": "Take the kind out of the drain and kinds.ts, and lift the limit of 50. Home keeps what it was sent."
+    },
+    {
+      "title": "What becomes of an unsent recording found again (C2929)",
+      "options": [
+        "It waits with its item, then goes home set aside once that was sent without it",
+        "It goes home as any other, to be heard there",
+        "It goes home as soon as it is found",
+        "It is deleted as a draft"
+      ],
+      "chose": 0,
+      "why": "The owner never replaced it and never sent it, so it is kept, and nothing at home hears it or passes its words on.",
+      "undo": "Have the desk's clean-up delete every take it is given, and record a call that moves this one."
+    },
+    {
+      "title": "Quick answers let go on the phone (C3013)",
+      "options": [
+        "Home is told how they last stood, sent before or not",
+        "Only what home may already hold is corrected, by the phone's memory of what it sent",
+        "Home is told nothing"
+      ],
+      "chose": 0,
+      "why": "An answer taken back just before would else stay on home for good, and the phone can lose its memory of what it sent.",
+      "undo": "Have letting go note nothing for home, take the line off the Let go sheet, and record a call that moves this one."
+    }
+  ],
+  "left": [
+    "The other phone doesn't show a session's stops, counts and quick answers yet, because no screen reads them back from home. That is issue 4281.",
+    "17 kinds are still kept whole on the phone, because each needs something first. The check on kinds lists them, with what each waits on.",
+    "Two phones trading changes to the study list have no test that they don't keep waking each other, because it needed two changes that were landing separately.",
+    "Written reflections and LeetType answer notes in a list set aside are still not found again (issue 4421), and a game bite home deleted can keep its sound on the phone (issue 4422). Both were left for a fresh session.",
+    "In three rare places a recording found again waits on the phone where no screen shows it (issue 4436).",
+    "A soundbite let go before home has it waits until its page is opened, and Settings doesn't say why (issue 4437).",
+    "A record that is written late can take a newer one's place on home, because home never asks which was made first (issue 4431).",
+    "Nothing was tried on a real phone or against the owner's home, because that waits on the next phone build."
+  ],
+  "waits": []
+}
