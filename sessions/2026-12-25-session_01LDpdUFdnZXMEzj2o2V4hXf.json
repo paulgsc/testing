@@ -1,0 +1,88 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFdnZXMEzj2o2V4hXf",
+  "ended": "2026-12-25",
+  "epics": [
+    "HOME-STATE",
+    "SETTINGS-MAP"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1685
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4199
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4383
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4390
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4393
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4412
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4420
+    }
+  ],
+  "did": "I coordinated the run about nothing you say or save being lost between the phone and home, from the evening of December 22 to the evening of December 24. I put finished work in the queue one change at a time, had each one read by someone who hadn't written it, and sent several back because that reading found a real fault. I carried home's releases as far as the one that went live at half past six on December 24. Home now takes the game recordings it used to refuse, and a second copy of its database has been started on another disk. A session you reflected on only by voice is now picked up by the daily reflections. I passed work between home and the sessions, kept the epics and both ledgers, and sent you the builds. You asked for a new coordinator, and it took over with your go-ahead.",
+  "calls": [
+    {
+      "title": "What to do while the weekly limit is close",
+      "options": [
+        "Start no new sessions until it resets on Monday, and finish what is running",
+        "Keep starting sessions and risk everything stopping at once"
+      ],
+      "chose": 0,
+      "why": "Work already under way would have stopped half done if the limit ran out.",
+      "undo": "Say to start them now; the waiting stories are listed for the new coordinator."
+    },
+    {
+      "title": "App changes while a phone build waits for you",
+      "options": [
+        "Hold them for about two hours, so the build you were sent stays the one to approve",
+        "Keep merging, and send a new link each time"
+      ],
+      "chose": 0,
+      "why": "Each app change cancels the waiting build and makes its link useless.",
+      "undo": "Say not to hold; the newest waiting build is always on the same page."
+    },
+    {
+      "title": "A found-again recording you never sent",
+      "options": [
+        "It may go home, marked so its words go no further",
+        "It goes home like any other, and its words are handed on",
+        "It stays on the phone until you decide"
+      ],
+      "chose": 0,
+      "why": "Home hands on a note's words by what kind it is, whether or not you sent it, and nobody had asked you.",
+      "undo": "Say such recordings should wait on the phone, or be treated like the ones you send."
+    }
+  ],
+  "left": [
+    "The game feed's cleaning hasn't had its trial run: the second copy of the database and a newer database program come first, and nothing is deleted before your yes.",
+    "The second copy of the database isn't proven yet: it needs a few nights, and a last look after December 27.",
+    "The answers to the three quick questions don't go home yet: home first gets a check that nothing there passes them on.",
+    "The two phones following each other hasn't been tried on real phones: it needs the build that is waiting for approval.",
+    "Whether home's charts tool can read the main database isn't known: the question is in the last paste for the desktop."
+  ],
+  "waits": []
+}
