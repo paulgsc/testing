@@ -1,0 +1,216 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGmyTbTzkbpiuiZxKs",
+  "ended": "2026-12-25",
+  "epics": [
+    "HOME-STATE",
+    "SETTINGS-MAP",
+    "TAKES"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "number": 4212,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4213,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4239,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4246,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4254,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4256,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4266,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4267,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4268,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4275,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4332,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4360,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4364,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4371,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4381,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4385,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4403,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4404,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4405,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4406,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4410,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4413,
+      "kind": "pr"
+    },
+    {
+      "repo": "some-ui",
+      "number": 4428,
+      "kind": "pr"
+    }
+  ],
+  "did": "I worked on nothing you say being lost between the phone and home. What you say is now kept as soon as its sound is stored, on a full phone too, and if the app is killed just after. A take you set aside no longer comes back as current after a kill. A take lost after you leave its screen is now said wherever you are. A link to a video or interview the phone lacks opens nothing in its place, and a take home couldn't hear leads back to its scene. Each phone also tells home how it is running, and what home refused is counted and offered again once home changes. None of it has been tried on an Android phone yet.",
+  "calls": [
+    {
+      "title": "A link to a video or interview this phone doesn't have opens none in its place",
+      "options": [
+        "Open none, say so, and list what can be opened",
+        "Open the one worked on last, with a notice over it",
+        "Draw no link where the phone doesn't hold what it opens"
+      ],
+      "chose": 0,
+      "why": "Record is one tap away, so opening another video could put a line in the wrong one.",
+      "undo": "Ask for the video worked on last to open again, with a notice. The call is C2830."
+    },
+    {
+      "title": "A take is kept once its sound is stored, even when the phone has no room to list it",
+      "options": [
+        "Show it as kept, and list it when there is room",
+        "Delete the sound and say it was lost, as before",
+        "Keep it aside and say it couldn't be added yet"
+      ],
+      "chose": 0,
+      "why": "The sound and what it answers are both stored, so nothing of what you said is missing.",
+      "undo": "Ask for a take that can't be listed to be said as lost again. The call is C2834."
+    },
+    {
+      "title": "A take lost after you leave its screen is said by the app's own notice",
+      "options": [
+        "The app's notice says it once, wherever you are",
+        "The screen you left says it when you come back",
+        "Both say it"
+      ],
+      "chose": 0,
+      "why": "The screen you left said it only if you came back to the same card, so a loss could go unsaid.",
+      "undo": "Ask for the screen to say it on return instead. The call is C2832."
+    },
+    {
+      "title": "The link from a take home couldn't hear opens Record straight at its scene",
+      "options": [
+        "Straight to Record at the scene, and the page says what is missing",
+        "The video's Start, with one more tap to Record",
+        "A link only where this phone has the video"
+      ],
+      "chose": 0,
+      "why": "You follow it to say the line again, so it goes where you say it.",
+      "undo": "Ask for the link to open the video's Start. The call is C2831."
+    },
+    {
+      "title": "An interview take leads to the week it was said in",
+      "options": [
+        "Its own week, closed or not",
+        "This week's question or card of the same name",
+        "No link once its week has closed"
+      ],
+      "chose": 0,
+      "why": "Every week has an opening card with its own words, so the link could open the wrong one without saying so.",
+      "undo": "Ask for these links to open this week's again. The call is C2833."
+    },
+    {
+      "title": "Each phone tells home how it is running, in one report that is written over",
+      "options": [
+        "One report of everything, written over",
+        "The version alone",
+        "A log of reports that home keeps",
+        "A new page for the phones"
+      ],
+      "chose": 0,
+      "why": "You can see at home what a phone still holds or was refused, and it carries counts and names only, never your words.",
+      "undo": "Ask for the phones to stop sending it. The call is C2975."
+    },
+    {
+      "title": "While you speak a note on a file, its bar holds still, and moving the bar opens no note",
+      "options": [
+        "Hold the bar while a note is open, and ask for a note after a move",
+        "Let the bar move and keep the note's time",
+        "Open a note wherever the bar is moved to, as before"
+      ],
+      "chose": 0,
+      "why": "A note was being kept at the wrong time, because its moment moved after the pause.",
+      "undo": "Ask for moving the bar to open a note again. The call is C2905."
+    }
+  ],
+  "left": [
+    "Nothing was run on an Android phone or emulator, because this session had none. The checks were unit tests, and phone-size screens in a browser for some of it.",
+    "Two rare losses remain, and the promises name them. If the phone's sound store refuses a change just before the app is killed, that change can be lost. A take that failed outright is told but not held to try again, which is issue 4224.",
+    "A video whose takes have all gone home drops off the list on Studio's Start. I found it by reading, and it is issue 4432.",
+    "Usage notes home refused can fill the 500 places and keep new ones out. Dropping any needs your answer first, though a bound of their own may avoid that. It is issue 4372, and it hasn't been seen to happen.",
+    "Two more found and not started: a Clock record home refused is offered again only at a fresh start, issue 4369, and a day's untouched picks can go unsaid, issue 4395."
+  ],
+  "waits": []
+}
