@@ -1,0 +1,214 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKK5Y7CqZdfYRfaTgS",
+  "ended": "2026-12-25",
+  "epics": [
+    "HOME-STATE",
+    "JOBMAIL"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4293
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4297
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4299
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4301
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4309
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4327
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4330
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4331
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4339
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4341
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4352
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4355
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4356
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4417
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1703
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1704
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1711
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1714
+    }
+  ],
+  "did": "Home is now written down as your own store: the rules that made each new kind of record argue its way there are gone, and three short ones keep what was real, that the phone's key goes only to your home, that nothing leaves the phone before home has it, and that what you say of a session goes past home only in the listed ways. What you say or write for a routine leaves the online mailbox after thirty days, once home has its own copy, but for notes on episodes, which wait ninety. Slack tells you when something you sent has waited three days for an answer. The daily mail check knows what you applied to over the last hundred and fifty days without the old files. One thing home can't take no longer holds up the rest of what the phone sends. A session you reflected on only by voice is answered like a written one.",
+  "calls": [
+    {
+      "title": "What replaces the rules that kept home at arm's length",
+      "options": [
+        "Retire three rules and write three short ones for what was real in them",
+        "Narrow each old rule in place",
+        "Keep the lists of who may ask home, and fill them from the one table of kinds"
+      ],
+      "chose": 0,
+      "why": "You said home is your own database, and each new kind of record had to be argued into five lists.",
+      "undo": "Bring the three rules, their lists and their tests back from the history."
+    },
+    {
+      "title": "What stops a reflection being shared by mistake",
+      "options": [
+        "Keep the list of which parts of the app may read one",
+        "Watch only the ways out, such as the share sheet",
+        "Watch the ways out and everything that reaches one"
+      ],
+      "chose": 0,
+      "why": "Watching only the ways out is looser: a new part could read a reflection and pass it on through a helper.",
+      "undo": "Drop the list and watch each way out instead."
+    },
+    {
+      "title": "What the hundred and fifty day list of applications holds",
+      "options": [
+        "A hundred and fifty days by age, with counts for how the scores did",
+        "Only applications still open",
+        "Every pick ever taken, for good",
+        "Fetch each old file back when it is needed"
+      ],
+      "chose": 0,
+      "why": "You agreed to the list, and nothing said what is in each entry. A late reply to a closed application would match nothing in a list of open ones.",
+      "undo": "Take the list out of home's index and have the mail check fetch the old files again."
+    },
+    {
+      "title": "What leaves the mailbox after thirty days",
+      "options": [
+        "Your words, your asks, pickups and their answers at thirty days, and episode notes at ninety",
+        "Everything at thirty days",
+        "Episode notes at thirty days too",
+        "A pickup nobody answered stays until someone does"
+      ],
+      "chose": 0,
+      "why": "Home can't yet tell whether an episode note was filed, so one could have left early with nobody told.",
+      "undo": "Give those folders the longer wait again."
+    },
+    {
+      "title": "What a routine hears about a voice note with nothing to hear",
+      "options": [
+        "A note that says so, for every kind a routine reads",
+        "The same, for Jobs notes alone",
+        "The routine gives up after two days and never learns why"
+      ],
+      "chose": 0,
+      "why": "A routine waited for good on a silent note.",
+      "undo": "File such a note for the two weekly kinds alone."
+    },
+    {
+      "title": "When Slack says a routine hasn't answered you",
+      "options": [
+        "One alert for all of it, after three days and then on Mondays",
+        "An alert for each kind",
+        "An alert that stands until the answer comes",
+        "After one day"
+      ],
+      "chose": 0,
+      "why": "It tells you before anything leaves the mailbox and still keeps Slack quiet most of the time.",
+      "undo": "Change the days or the Monday in the alert."
+    },
+    {
+      "title": "What becomes of a take no pickup took in thirty days",
+      "options": [
+        "Home moves it back to Cooking and the phone says why",
+        "Home puts it in the mailbox again by itself",
+        "It stays at Ready for pickup",
+        "It goes to Canned"
+      ],
+      "chose": 0,
+      "why": "Ready for pickup no longer meant anything would pick it up, and putting it back would outstay the thirty days you agreed to.",
+      "undo": "Stop home moving it. Moves already made stay in its history."
+    },
+    {
+      "title": "Whether an old reflection only spoken still gets its word sets",
+      "options": [
+        "Yes, exactly as a written one does, newest first",
+        "Only its feedback on the app is taken",
+        "Only ones said from now on"
+      ],
+      "chose": 0,
+      "why": "You asked for a word set for each study reflection, with no limit on how long it had waited.",
+      "undo": "Leave out the ones older than a day you name."
+    }
+  ],
+  "left": [
+    "A take whose pickup never reaches the mailbox still says Ready for pickup for good (server issue 1712). It was filed and not started.",
+    "Home still can't tell whether a note on an episode was filed as an issue, so those keep the ninety day wait (server issue 1713).",
+    "Your answers to the three quick questions still stay on the phone, because sending them home needs your word.",
+    "The branch claude/home-is-the-store-4278-main-merged was only a safe copy of the work and can be deleted."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 4425
+    },
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 3910
+    }
+  ]
+}
