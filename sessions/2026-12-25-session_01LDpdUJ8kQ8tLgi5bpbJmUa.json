@@ -1,0 +1,126 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJ8kQ8tLgi5bpbJmUa",
+  "ended": "2026-12-25",
+  "epics": [
+    "SETTINGS-MAP",
+    "HOME-STATE"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4207
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4216
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4221
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4302
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4307
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4308
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4310
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4313
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4316
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4325
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4366
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4368
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4391
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4392
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4418
+    }
+  ],
+  "did": "I worked on nothing you say or save being lost between the phone and home. A recording leaves the phone only once the home it is paired with now has it, and is kept here and sent again if home has lost its sound. Takes, My data and the Soundbites page now say the same thing about where each recording is: on home, on this phone, or both. When the phone can't keep something, it says so over the screen instead of dropping it quietly. A soundbite that home refused for good, because it had been marked before home's answer was heard, now goes home and can leave the phone. A finished session you play again no longer offers a Got to go button that didn't work. I also made tests run when the files they read change, and gave slow ones more time.",
+  "calls": [
+    {
+      "title": "How often the phone says it couldn't keep something",
+      "options": [
+        "Each time for an answer or a choice, once for what is written again and again",
+        "Each time for everything",
+        "Once for everything"
+      ],
+      "chose": 0,
+      "why": "On a full phone, saying it every time would come up at nearly every word read aloud, and saying it once would make a second refused tap look as if it worked.",
+      "undo": "Say which things should speak each time or once; each has its own entry in one table."
+    },
+    {
+      "title": "What a finished session does when you play it again",
+      "options": [
+        "It keeps no stopping place and has no Got to go button",
+        "It can be picked up where you left it, like a new one"
+      ],
+      "chose": 0,
+      "why": "The button offered to pick a replay up within thirty minutes, which never worked, and pressing it made the finished session read as cut short.",
+      "undo": "Ask for replays to be picked up; the finished session's own record has to be protected first."
+    },
+    {
+      "title": "What a soundbite's row says while home has its sound but not what was noted with it",
+      "options": [
+        "On home and this phone, with the reason it stays",
+        "Only on this phone, until home has both",
+        "A place of its own for that state"
+      ],
+      "chose": 0,
+      "why": "One recording should say one place everywhere, and home does have the sound; the reason under it says what is still to go.",
+      "undo": "Ask for the row to say Only on this phone until home has both."
+    }
+  ],
+  "left": [
+    "No notice before the shared marks or the set-aside marks drop their oldest. It would take more than fifty shared sessions, or five hundred recordings set aside while home can't be told, and I found no ordinary way to the second. Issue 2122 has the reasons and stays open.",
+    "A recording that home's list stops naming still counts as home's, so the last copy could leave the phone. Issue 4370 has that question, and it isn't settled."
+  ],
+  "waits": []
+}
