@@ -56,9 +56,14 @@
       "repo": "server",
       "kind": "pr",
       "number": 1771
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1786
     }
   ],
-  "did": "It ran the rest of the big batch that keeps what you say and save from getting lost between your phones and home. On Christmas night it checked and merged the last pull requests, and home went through its releases and came out healthy. You asked about a mini PC, and the answer was no for now, since nothing measured says home is too small. It packed your animated drama into one file you can carry to another account, rebuilt the whole film from it to be sure, and wrote a guide so a new account can run a coordinator of its own. Before the week turned over it fixed three small things: old reflections home kept calling unanswered, a video that vanished from Studio's list once its recordings went home, and a new video that could hide the Stop button while you were recording.",
+  "did": "It ran the rest of the big batch that keeps what you say and save from getting lost between your phones and home. On Christmas night it checked and merged the last pull requests, and home went through its releases and came out healthy. You asked about a mini PC, and the answer was no for now, since nothing measured says home is too small. It packed your animated drama into one file you can carry to another account, rebuilt the whole film from it to be sure, and wrote a guide so a new account can run a coordinator of its own. Before the week turned over it fixed three small things: old reflections home kept calling unanswered, a video that vanished from Studio's list once its recordings went home, and a new video that could hide the Stop button while you were recording. Last, it turned off Metabase on home, as you asked, since that could write to your live database.",
   "calls": [
     {
       "title": "Whether the database fix goes to home on the last evening",
@@ -84,13 +89,8 @@
   "left": [
     "The database fix, server pull request 1752, is ready to be brought up to date and released by itself.",
     "The nine old reflections should leave home's list after the next daily run. Then some-ui issue 4415 can close.",
-    "None of the newest phone work has been tried on a real phone yet."
+    "None of the newest phone work has been tried on a real phone yet.",
+    "Metabase's old settings and address still need tidying, and a check that no other tool can write to the database. Server issue 1785 lists them."
   ],
-  "waits": [
-    {
-      "repo": "server",
-      "kind": "issue",
-      "number": 1785
-    }
-  ]
+  "waits": []
 }
