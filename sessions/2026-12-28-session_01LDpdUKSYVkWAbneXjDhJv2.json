@@ -1,0 +1,96 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKSYVkWAbneXjDhJv2",
+  "ended": "2026-12-28",
+  "epics": [
+    "HOME-STATE",
+    "STORAGE"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4443
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4444
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4446
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4430
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4433
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4434
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4435
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4426
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1781
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1771
+    }
+  ],
+  "did": "It ran the rest of the big batch that keeps what you say and save from getting lost between your phones and home. On Christmas night it checked and merged the last pull requests, and home went through its releases and came out healthy. You asked about a mini PC, and the answer was no for now, since nothing measured says home is too small. It packed your animated drama into one file you can carry to another account, rebuilt the whole film from it to be sure, and wrote a guide so a new account can run a coordinator of its own. Before the week turned over it fixed three small things: old reflections home kept calling unanswered, a video that vanished from Studio's list once its recordings went home, and a new video that could hide the Stop button while you were recording.",
+  "calls": [
+    {
+      "title": "Whether the database fix goes to home on the last evening",
+      "options": [
+        "Put it in tonight, since its backup is now whole",
+        "Make it the first job next week"
+      ],
+      "chose": 1,
+      "why": "If home had trouble after it, there might not have been enough limit left to notice and help.",
+      "undo": "Rebase and release server pull request 1752 at any time."
+    },
+    {
+      "title": "What happens to a recording under way when a new video lands in Studio",
+      "options": [
+        "End the recording and open the new video",
+        "Stay with the recording and let the new video wait on the list"
+      ],
+      "chose": 1,
+      "why": "Ending it would cut you off in the middle of a line.",
+      "undo": "Revert some-ui pull request 4446."
+    }
+  ],
+  "left": [
+    "The database fix, server pull request 1752, is ready to be brought up to date and released by itself.",
+    "The nine old reflections should leave home's list after the next daily run. Then some-ui issue 4415 can close.",
+    "None of the newest phone work has been tried on a real phone yet."
+  ],
+  "waits": [
+    {
+      "repo": "server",
+      "kind": "issue",
+      "number": 1785
+    }
+  ]
+}
