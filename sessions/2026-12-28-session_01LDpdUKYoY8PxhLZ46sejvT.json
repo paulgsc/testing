@@ -1,0 +1,71 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKYoY8PxhLZ46sejvT",
+  "ended": "2026-12-28",
+  "epics": [
+    "HOME-STATE",
+    "JOBS"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4454
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4455
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4457
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4461
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4463
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4466
+    }
+  ],
+  "did": "I closed five gaps where something you recorded or wrote could go missing between the phone and home. A soundbite you let go before home had it now goes home with its mark without you opening its page. A recording you deleted for good goes from the phone even when this version can't read its entry, and one found again that no screen shows goes home, set aside. Words and answers an older version of the app couldn't read come back once a version can. And the job picks you left untouched on a day are said again when a morning run misses the file, or when you use two phones.",
+  "calls": [
+    {
+      "title": "What becomes of a recording found again that no screen can show",
+      "options": [
+        "Send it home set aside, so home keeps it and nothing hears it",
+        "Show each one somewhere on the phone and wait for you to say",
+        "Leave it waiting on the phone, unshown"
+      ],
+      "chose": 0,
+      "why": "Left on the phone, nobody would ever see it. Home keeps it, and it's in My data.",
+      "undo": "Say so, and a call that moves C3019 takes the step out. What already went home stays there, set aside."
+    },
+    {
+      "title": "Whether words an older version moved aside come back",
+      "options": [
+        "Bring back what at worst shows once more, such as a written reflection",
+        "Bring back everything, answers you took back included",
+        "Bring back nothing from before now"
+      ],
+      "chose": 0,
+      "why": "A written line that shows once more can be let go again. An answer you took back shouldn't be given again for you.",
+      "undo": "Say so, and a call that moves C3020 changes which lists do it. The copies stay on the phone either way."
+    }
+  ],
+  "left": [
+    "The part of the job picks for two phones waits, reviewed, in some-ui pull request 4466, until home runs the server release that keeps the days with each file.",
+    "Quick answers, session stops and counts an older version moved aside before now stay in their copy on the phone, unshown, since bringing one back could undo something you did. Issue 4460 has them, with the other lists that do the same."
+  ],
+  "waits": []
+}
