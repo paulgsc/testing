@@ -1,0 +1,125 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKWY7778kvoxdrcqib",
+  "ended": "2026-12-29",
+  "epics": [
+    "MIC",
+    "SETTINGS-MAP",
+    "HOME-STATE"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4476
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4477
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4480
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4481
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4484
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4489
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4496
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4501
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4523
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4525
+    }
+  ],
+  "did": "This session finished stories that were nearly done and waited on nobody. The microphone epic closed: any new way around the shared recording kit now fails a check, and a voice note on a Jobs form you gave up on now goes home by itself. When the phone can't save a take on the interview week, the Rust week, an idea said again, a spoken reflection, a day said in Clock, a Quickfire card, or a take back in Studio, the app holds it and offers Try again. Settings shows the largest Korean thing you can keep to replay, and what home keeps back is said where it is listed. A pasted scene the phone can't hold says so. Cards that open something all look alike, and the long video commands say where they are as they go. A game bite no longer says it is on home once the phone has paired with another home. Last came two faults of one kind: if Android ended the app right after a tap, a study session you let go, or an item you removed from Korean's shelf, could come back. Both now stay gone.",
+  "calls": [
+    {
+      "title": "When a Jobs voice note on a form nobody finished goes home",
+      "options": [
+        "File it once its pick has closed and the form has gone unused for three days",
+        "File it the moment its pick lapses",
+        "Show the room these notes take",
+        "Leave them on the phone"
+      ],
+      "chose": 0,
+      "why": "Sending to home is the default, and three days is as long as a pick waits, so a form you go back to still has its notes.",
+      "undo": "Move call C3042, and the notes stay on the phone until the form is recorded."
+    },
+    {
+      "title": "What Try again does with a take the phone refused",
+      "options": [
+        "Make only the refused write again, and let the next start place it",
+        "Run the screen's whole keep again, so it shows at once",
+        "Note each take's start, so the next opening can say one never ended"
+      ],
+      "chose": 0,
+      "why": "A late take keeps the time it was said and what it was about, and never takes the place of something said since.",
+      "undo": "Move call C3043, and a refused take is said to be lost, as before."
+    },
+    {
+      "title": "Which of home's size limits Settings shows",
+      "options": [
+        "One row on Settings, Phone, for the largest Korean thing kept to replay",
+        "One row for the largest record home takes",
+        "A row for each kind's own bound",
+        "A row for the batch of a hundred too"
+      ],
+      "chose": 0,
+      "why": "Home's limit differs by kind, so one number for all of them would not be true, and this is the one the phone's own Keep refuses at.",
+      "undo": "Move call C3044 and add the rows."
+    },
+    {
+      "title": "Studio's Record stays off the shared recording kit",
+      "options": [
+        "Count its exemptions in a list a new one has to change",
+        "Rewrite Studio's machine onto the kit",
+        "Leave the guard open until Record is rewritten"
+      ],
+      "chose": 0,
+      "why": "Nothing is wrong with Record today, and the list stops the exemptions from growing.",
+      "undo": "Move call C3040 and take up the rewrite, number 2442."
+    }
+  ],
+  "left": [
+    "A refused take is still lost, and said so, in Jobs, the drama's next scene, a new idea, the answers to Claude's questions, Rust Rounds cards, LeetType, the shop, the grammar lens, video and episode notes, soundbites and Studio's own takes: one kept late could land in the wrong place. Number 4224 stays open with the reason for each.",
+    "The long commands' progress, number 2793, is open for home's part and for the promo and explainer recordings here, which don't say it yet.",
+    "Word sets and other things too large for home still read as waiting, number 4494: found beside the other work and filed.",
+    "A test of the sharing marks fails now and then on a busy machine, with no cause found yet, number 4495.",
+    "Nothing here was tried on a real phone; it rests on tests."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 4499
+    }
+  ]
+}
