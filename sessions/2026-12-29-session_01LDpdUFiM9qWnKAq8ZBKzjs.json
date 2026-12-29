@@ -1,0 +1,95 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUFiM9qWnKAq8ZBKzjs",
+  "ended": "2026-12-29",
+  "epics": [
+    "ORCH"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4504
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4508
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4509
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4510
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4511
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4516
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4519
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4526
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4529
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4535
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4538
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1813
+    }
+  ],
+  "did": "You asked for the security notices and the Dependabot updates to be cleared. Server has no open alerts now. Some-ui has ten, none critical: nine are in the engine that voices your essays, and one, in an image library that voice loads, has no fixed release yet. The essay voice also dropped the packages it never used, and a whole eighteen-line essay came out exactly the same, byte for byte. The build tools, TypeScript, the browser that draws your videos, and the parts behind the phone's menus and dialogs moved up too. On the way, a few slow tests turned out to be close to their time limit, or past it, on a busy machine, so each was split up or given less to do.",
+  "calls": [
+    {
+      "title": "When a Playwright update is proven enough to merge",
+      "options": [
+        "The proof the render image already runs before it is published",
+        "The same proof, run again on home by you"
+      ],
+      "chose": 0,
+      "why": "No session can reach home to run it, so every update waited on you. An image that fails the proof is never published. It doesn't show that home's own processor draws the same bytes.",
+      "undo": "Record a call that moves C3058, and put the home step back in the Dependabot file's Playwright note."
+    }
+  ],
+  "left": [
+    "The essay voice's nine alerts: closing them changes how the voice sounds, so the update is a draft until you have heard it.",
+    "The Pillow alert: no fixed release exists yet. The essay voice loads that library but opens no image with it.",
+    "Capacitor 9, which the phone app runs on: all of it has to move together, with a build of the app, so it needs a pull request of its own."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 4536
+    }
+  ]
+}
