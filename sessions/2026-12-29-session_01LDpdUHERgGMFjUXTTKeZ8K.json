@@ -1,0 +1,110 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHERgGMFjUXTTKeZ8K",
+  "ended": "2026-12-29",
+  "epics": [
+    "STORAGE",
+    "HOME-STATE"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1684
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1688
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1693
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1709
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1716
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1720
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1721
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1722
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1727
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1733
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1772
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1775
+    }
+  ],
+  "did": "It worked on one thing: that nothing you say or save is lost once it is at home. Home now tells you when the database's backup stops, and keeps a second copy of the whole database on the other disk. That copy is made every hour and tried by a real restore each day, and an older one is held back whenever the newest lacks a recording or a written word of yours. Home runs a newer version of its backup program, and refuses a backup with files missing when it updates. Your other phones hear within a second when one of them changes something. A voice note you let go before it reached home now arrives already set aside, so home doesn't listen to it, unless it is a note for Jobs. And home notes which study session you deleted and when, and nothing else, so it can tell that from a session that was lost.",
+  "calls": [
+    {
+      "title": "What the second copy does when a different database turns up",
+      "options": [
+        "Try to tell a harmless restart from another database",
+        "Never judge, only begin a new copy and leave the one before as it is"
+      ],
+      "chose": 1,
+      "why": "Six reviews each found a case where the judging got it wrong, and a wrong guess could lose a day. Beginning a new copy costs two more restores when nothing was wrong, and loses nothing.",
+      "undo": "Revert server pull request 1733, as call C2943 says."
+    },
+    {
+      "title": "What to do about damage deep inside a copied file",
+      "options": [
+        "Compare every file whole each hour, and begin a new copy when one differs",
+        "Compare each file's size and first bytes, and say in the guide what that misses"
+      ],
+      "chose": 1,
+      "why": "Comparing whole files took the damaged version whenever the backup's was the bad one, and nothing after it could be restored for up to a day. Comparing two versions doesn't say which is the good one. The damage is seen at the next restore, about a day later at most while snapshots are daily.",
+      "undo": "Build server issue 1736, which tells of such damage without acting on it."
+    },
+    {
+      "title": "Whether to stop the backup program restarting with every release",
+      "options": [
+        "Fix it now",
+        "Leave it open"
+      ],
+      "chose": 1,
+      "why": "Home's own files showed one whole extra copy in sixty four hours, over many releases. That costs some eighteen gigabytes for about three days each time, which is little next to the work.",
+      "undo": "Take up server issue 1302. The second copy's log now shows each time it happens."
+    }
+  ],
+  "left": [
+    "Damage inside a copied file isn't told until the next restore. Server issue 1736 is to tell of it.",
+    "Deleting a study session still leaves how each part of it went, why it was stopped, and your answers. What taking those too would need is written on server issue 1717.",
+    "Nobody has watched two real phones tell each other of a change yet. Each half is tested against the same messages."
+  ],
+  "waits": []
+}
