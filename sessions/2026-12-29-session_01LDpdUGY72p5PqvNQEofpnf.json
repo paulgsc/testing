@@ -1,0 +1,73 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGY72p5PqvNQEofpnf",
+  "ended": "2026-12-29",
+  "epics": [
+    "HOME-STATE"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4458
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4468
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4487
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4505
+    }
+  ],
+  "did": "Your older study sessions now leave the phone once home has them. The newest twenty stay whole. Each older one still shows in your study list and in the export, and opens from home. A session leaves only when home, asked in the last two minutes, lists that very session as it stands and has had it for a day. Three readers and thousands of random orders of events looked for a way one could leave too early; what they found in between was fixed, and none is known now. On the way I also fixed a session finished offline, which wasn't stored until the phone was back online. None of this has been tried on a phone.",
+  "calls": [
+    {
+      "title": "How many study sessions a phone keeps whole",
+      "options": [
+        "The newest twenty whole, and a line for each older one",
+        "A hundred whole, with no room for lines",
+        "None whole, so nothing opens away from home",
+        "Older ones left out of the list"
+      ],
+      "chose": 0,
+      "why": "You said a few slots that cycle out, not how many. Twenty is what the shelf and the written reflections keep, and it's the recent ones that get reopened.",
+      "undo": "Change the number in one place, KEPT_HERE for the phone's own and WHOLE_AT_HOME for home's (C2940)."
+    },
+    {
+      "title": "How the phone tells a session you let go from one that left by itself",
+      "options": [
+        "Remember the ones you let go by hand",
+        "Remember the ones that left, and take any other missing one as let go",
+        "Show whatever home holds, let go or not"
+      ],
+      "chose": 0,
+      "why": "A lost record then shows a session again, rather than hiding one you never let go.",
+      "undo": "Record a call that moves C3004."
+    },
+    {
+      "title": "When an older session may leave the phone",
+      "options": [
+        "Once home's list has it exactly, and has had it for a day",
+        "The moment home lists it",
+        "Only after home is asked about each one by itself"
+      ],
+      "chose": 0,
+      "why": "A day lets home's hourly second copy take it first, since the phone keeps only a line of it afterwards.",
+      "undo": "Record a call that moves C3005 and drop the leaving from the sessions' copy: nothing more leaves, and what left still shows from home."
+    }
+  ],
+  "left": [
+    "A session you let go while it is still on the phone can show again if the app is killed in that moment. It happened before this work too, and nothing is lost: some-ui issue 4506.",
+    "Three rare gaps found in review were filed and not fixed, to keep this story to its point: quick changes in a row can drop a save (4490), the phone's database can get stuck refusing writes (4491), and a session made just as the app is killed stays a draft (4492).",
+    "Nothing was run on an Android phone or emulator; the checks that ran are the tests and the screen-fit pages."
+  ],
+  "waits": []
+}
