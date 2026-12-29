@@ -1,0 +1,192 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJGeQxa1LqYqBFBvig",
+  "ended": "2026-12-29",
+  "epics": [
+    "LANE",
+    "HOME-STATE",
+    "HOME-FIRST"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1680
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1681
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1686
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1687
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1690
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1697
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1699
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1701
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1705
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1707
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1708
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1723
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1724
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1759
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1761
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1763
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1781
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1789
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1792
+    }
+  ],
+  "did": "Home had stopped rendering your essays and the report, because each job asked for more free memory than home had. A job now asks only for what it really holds, one with no room lets the next go first, and home tells you when nothing can start. Studio's Watch events reach home again after you record. A routine that waits for a voice note is told when home heard nothing in it, and the Jobs run no longer waits for a note you deleted. Home now keeps the notes around your study sessions, can say which Rust Rounds cards you have played, and shows how each phone is running. It also puts a small note of versions and counts in the online mailbox. A session you reflected on only by voice is now answered like a written one, and Slack tells you if one waits three days. The old ones Drive had already answered have left the list, and the last four from October are due by the end of the year. A test now fails if a phone can report a name home doesn't know. And home can keep which days' job picks a phone told the routine you left alone, so your two phones won't each assume the other said it.",
+  "calls": [
+    {
+      "title": "The phones' note goes in the mailbox folder that already holds home's views",
+      "options": [
+        "In the index folder, beside home's other views",
+        "In the deployed folder, or one of its own"
+      ],
+      "chose": 0,
+      "why": "A folder of its own adds a request to every pass home makes, and this is one more view of what home holds.",
+      "undo": "Ask for a folder of its own, and raise the limit on home's idle requests to match."
+    },
+    {
+      "title": "A phone newer than home is still heard",
+      "options": [
+        "Leave out a name home doesn't list, and count it",
+        "Refuse the whole report"
+      ],
+      "chose": 0,
+      "why": "A phone updated before home would otherwise go quiet just when you want to know how it is running.",
+      "undo": "Have home refuse a report with a name it doesn't list."
+    },
+    {
+      "title": "How much room the two new records may take",
+      "options": [
+        "64 MiB for session notes and 1 MiB for how phones run",
+        "No limit until there is a real size to go by"
+      ],
+      "chose": 0,
+      "why": "Every store on home has a limit. Past it you are told, and nothing is deleted.",
+      "undo": "Change either number in home's list of limits."
+    },
+    {
+      "title": "A session only an older lesson seems to answer",
+      "options": [
+        "Answer it, even if that makes a second lesson",
+        "Count it as answered"
+      ],
+      "chose": 0,
+      "why": "Counted as answered, what you said might never be read.",
+      "undo": "Drop the sentence in the routine's step 3 that starts 'But when every file'."
+    },
+    {
+      "title": "Which of two pull requests renames its migration",
+      "options": [
+        "The one with the higher number",
+        "Whichever would merge second"
+      ],
+      "chose": 0,
+      "why": "The higher number is known at once, and the merge order isn't.",
+      "undo": "Change the rule in the migration version check."
+    },
+    {
+      "title": "When a session you only spoke about is listed for an answer",
+      "options": [
+        "Once home has heard words in one of its notes",
+        "As soon as a note arrives"
+      ],
+      "chose": 0,
+      "why": "Before that there is nothing to answer, and one home heard nothing in would be listed for good.",
+      "undo": "List every spoken session, heard or not."
+    },
+    {
+      "title": "Old silent notes are answered without a stored verdict",
+      "options": [
+        "Tell the routine nothing was said, and store nothing",
+        "Store a verdict for each one now"
+      ],
+      "chose": 0,
+      "why": "A stored verdict would have added old notes to the list that needs your attention.",
+      "undo": "Store the verdict for the two notes from before verdicts were kept."
+    }
+  ],
+  "left": [
+    "The last four October sessions you only spoke about. The run of December 29 asked for their words back, so the next two runs should answer them.",
+    "A preview, a clip walk and a conversation still can't start with the memory home has free: none has been measured yet, so each asks for the most it may use. Freeing memory once, or changing the limit, is yours to decide.",
+    "Whether Slack should tell you once, instead of every time, about an essay refused for its content. The question is with you."
+  ],
+  "waits": [
+    {
+      "repo": "server",
+      "kind": "issue",
+      "number": 1671
+    }
+  ]
+}
