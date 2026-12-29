@@ -1,0 +1,78 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKBqiJ4jtFSnpzS8hA",
+  "ended": "2026-12-29",
+  "epics": [
+    "HOME-STATE"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4456
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4467
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4462
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4497
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4534
+    }
+  ],
+  "did": "Your two phones now agree on more of what happens around a study session, and nothing leaves a phone on an old word from home. A session you cut short on one phone says so on the other, and the three quick answers show and change on both. A record now leaves the phone only once home says, today and under the pairing the phone has now, that it holds that very record. The study context you share with an agent has the notes that had already left the phone, and says when home didn't give them. And a write that reaches home late no longer takes the place of a newer one: home has run its half since release 440, and the phone's half works once the phone has a new build. None of it was tried on a phone.",
+  "calls": [
+    {
+      "title": "Where a cut-short session's reason and its quick answers can be changed",
+      "options": [
+        "Show the stop on both phones, pick its reason where it stopped, and change the quick answers on either",
+        "Let either phone pick the reason too",
+        "Show the quick answers on the other phone without changing them there"
+      ],
+      "chose": 0,
+      "why": "The reason is asked of whoever was interrupted, on the phone in their hand, and a stop has nothing that says which of two picks came later. The quick answers already took a tap on either phone.",
+      "undo": "Ask for the reason on both phones, and give each pick a time so the later one stands."
+    },
+    {
+      "title": "What an export for an agent takes from home",
+      "options": [
+        "What home holds of the sessions the export lists, whichever phone noted it",
+        "Everything home holds, the other phone's own sessions too",
+        "Only what this phone noted"
+      ],
+      "chose": 0,
+      "why": "The notes that left the phone were missing and the file didn't say so. It still goes only when you tap, to where you pick.",
+      "undo": "Have the export read only what the phone still keeps."
+    },
+    {
+      "title": "How home knows a write came late",
+      "options": [
+        "The phone numbers its writes, and home refuses one no higher than the last it had from that phone",
+        "Each write names the version it follows",
+        "Each write carries the phone's time"
+      ],
+      "chose": 0,
+      "why": "One rule covers every kind, with no clock to be wrong. In a rare case an older write can still stand: the phone lost its count and restarted with a write still on its way. The clock would have closed that, and told home when you open the app.",
+      "undo": "Stop the phone numbering its writes; home takes them as before."
+    }
+  ],
+  "left": [
+    "Late writes are caught only once the phone has a build with pull request 4534; home has run its half since release 440.",
+    "Late writes of feed videos, voice notes, practice sessions and the opened routine, issue 4503: home doesn't number them yet.",
+    "A quick answer taken back on a full phone can be lost where a stored row can't be read, issue 4493: rare, and there before this work.",
+    "A pull on Studio's feedback notes counts as checked though the app was left before home answered, issue 4502: it puts itself right at the next look."
+  ],
+  "waits": []
+}
