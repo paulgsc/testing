@@ -1,0 +1,121 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHhGUC1JED3JBuB81n",
+  "ended": "2026-12-29",
+  "epics": [
+    "RELEASE",
+    "STORAGE",
+    "HOME-STATE",
+    "RUST-ROUNDS"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1740
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1747
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1752
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1754
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1755
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1765
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1770
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1773
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1774
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1776
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1796
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1803
+    }
+  ],
+  "did": "This session worked on the server, in twelve pull requests, all merged. Home's release no longer starts its checks over each time a new render image appears. The server's Rust tests used to take about fifteen to twenty-five minutes on GitHub and now take about six, they run whenever a file they read changes, and the tests that need the message broker really run. Home moved to a newer SQLite, because the old one had a bug that could damage a database; no damage was ever seen, and the first daily copy after the move was proven whole. A phone's late save can no longer replace its newer one. And a week of Rust Rounds can now hold TypeScript exercises, which home keeps and shows but never tries to run as Rust.",
+  "calls": [
+    {
+      "title": "The Rust tests are built without debug information",
+      "options": [
+        "No debug information",
+        "Line numbers only",
+        "Full debug information, as before"
+      ],
+      "chose": 0,
+      "why": "It was the quickest to build and took about a third of the disk. A failed test still names its file and line; only a full backtrace says less.",
+      "undo": "Remove the one setting from the test job in test.yml. The comment beside it says how to get the detail back for a single run."
+    },
+    {
+      "title": "A phone's write numbers are not dropped when it signs out",
+      "options": [
+        "Drop them at every sign-out",
+        "Leave them until room is needed or home restarts"
+      ],
+      "chose": 1,
+      "why": "Sessions end in several places, and one that was missed would go unnoticed. No request can match an ended session again, and the list holds at most 1,024.",
+      "undo": "Drop a session's entries wherever a session ends; the numbers live in write_order.rs alone."
+    },
+    {
+      "title": "One route still writes without the new order",
+      "options": [
+        "Order the batch route too",
+        "Leave it, say so, and file its removal"
+      ],
+      "chose": 1,
+      "why": "Nothing on some-ui's main calls it, and one number could only order a whole batch.",
+      "undo": "Order it, or remove it: server issue 1797 holds both the reason and the work."
+    }
+  ],
+  "left": [
+    "Removing the batch route that writes without the order (server issue 1797): nothing calls it, so it can wait.",
+    "One search for unpicked voice takes does more work on the new SQLite than on the old (server issue 1787). It was measured on generated data, not on home, and at today's sizes it should cost a few milliseconds.",
+    "Whether home itself waits on the lock that slowed the tests (server issue 1767): it needs a measurement on home.",
+    "If home is rolled back past the TypeScript change while it holds a TypeScript week, the older build queues those programs as Rust for good. It wastes runner time only, and nothing in the change could prevent it.",
+    "Home has run both the write order and the TypeScript weeks since release 440, but neither had been seen in use when this was written: no phone numbers its writes yet, and no TypeScript week had been sent."
+  ],
+  "waits": [
+    {
+      "repo": "server",
+      "kind": "issue",
+      "number": 1664
+    }
+  ]
+}
