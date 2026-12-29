@@ -1,0 +1,58 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKovcxe582ZT1iKjWt",
+  "ended": "2026-12-29",
+  "epics": [
+    "QUICKFIRE"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1807
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1814
+    }
+  ],
+  "did": "Built home's half of Quickfire, the short multiple-choice cards. Each week's cards now reach your phone through home, and home keeps every pick you make and the reasons you speak. Home never says whether a pick was right. The weekly essay about them is yours alone: only your account can list it or play it, and it goes if your account does. The first design kept a private essay beside the public ones, and a review found ten problems in it, six from that one choice. So the design changed instead of being patched: a private essay is now just its file, under a name no other essay can have. Another session found that the video of a replaced essay could outlive a recording you deleted. That was reproduced and fixed, for public essays too.",
+  "calls": [
+    {
+      "title": "What home does with the answers to the cards",
+      "options": [
+        "Store them away unread",
+        "Check each pick against them"
+      ],
+      "chose": 0,
+      "why": "You asked not to be told whether a pick was right, and home can't let slip what it never reads.",
+      "undo": "Have home read the answers once a week has closed."
+    },
+    {
+      "title": "A pick made after the week has closed",
+      "options": [
+        "Keep it",
+        "Refuse it"
+      ],
+      "chose": 0,
+      "why": "It is still something you did, and a phone away from home may send it late.",
+      "undo": "Have home refuse a pick made after the set's last day."
+    },
+    {
+      "title": "How a private essay is stored",
+      "options": [
+        "Only as its own file, under a name no other essay can have",
+        "As an entry among the public essays, marked private"
+      ],
+      "chose": 0,
+      "why": "Marked entries could outlive their account, or replace a public essay of the same name.",
+      "undo": "Put private essays back among the public ones, with a mark for whose each is."
+    }
+  ],
+  "left": [
+    "An essay's record that it was withdrawn could be written just after its account is deleted. It is older than this work, unlikely, and has not been seen to happen. It has its own issue and is not started.",
+    "If home ever went back to a version from before private essays, it would still play a finished one to a paired phone that asked for it by its exact name."
+  ],
+  "waits": []
+}
