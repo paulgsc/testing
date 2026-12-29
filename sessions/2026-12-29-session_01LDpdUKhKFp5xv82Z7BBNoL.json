@@ -1,0 +1,25 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKhKFp5xv82Z7BBNoL",
+  "ended": "2026-12-29",
+  "epics": [],
+  "pulls": [],
+  "did": "Packed what another session needs to make a video essay about vibe coding a take-home. You then ruled that the test itself is confidential, so the pack tells only the process: who decided what, how the work was checked, the prediction you weren't shown first, and what the harness should do better. It holds your own lines, the decisions and what each was worth, the numbers, picture ideas and a brief. Fresh readers looked for anything that would help someone about to take the test, and what they found was cut.",
+  "calls": [
+    {
+      "title": "How much of the process to leave out so the test stays confidential",
+      "options": [
+        "Also leave out how long the work took and how big the program was",
+        "Keep those numbers, as part of the telemetry"
+      ],
+      "chose": 0,
+      "why": "They say how big the test is, which helps someone about to take it. The coordinator still has them, to compare with the next run.",
+      "undo": "Tell the session making the essay that it may use the time and the program's size, and give it the numbers."
+    }
+  ],
+  "left": [
+    "Your trimmed speaking lines wait for your yes, since a copy of your voice will say them.",
+    "The recorder can't yet put the moderator, the agent and a copy of your voice in one script. The essay's session has to solve that first."
+  ],
+  "waits": []
+}
