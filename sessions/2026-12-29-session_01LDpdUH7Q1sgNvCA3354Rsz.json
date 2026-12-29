@@ -1,0 +1,90 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUH7Q1sgNvCA3354Rsz",
+  "ended": "2026-12-29",
+  "epics": [
+    "QUICKFIRE"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4488
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4513
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4514
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4518
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4539
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4544
+    }
+  ],
+  "did": "Quickfire's week can now become a video essay that teaches. For each card it asks the question, plays your own reason, then says what is right, why, and why each other choice isn't. It is one essay a week, with a chapter for each language, and it keeps no score. The Account screen and the assurance ledger now say what happens to an essay made from your own answers, in the terms you agreed to. The review of that also found a case where a video could have outlived a recording you deleted, and home's side was fixed before it landed. No essay has been made from a real week yet.",
+  "calls": [
+    {
+      "title": "One essay a week",
+      "options": [
+        "One essay a week, with a chapter for each language",
+        "One essay for each language's set"
+      ],
+      "chose": 0,
+      "why": "You said the cards become their own video essay at the week's end, and each upload is work by your own hand.",
+      "undo": "Record a call that moves C3046."
+    },
+    {
+      "title": "How long the essay is, and how much it teaches",
+      "options": [
+        "About twenty minutes and twelve cards taught, the rest named in the description",
+        "Hold the week itself to twelve cards",
+        "Keep the twelve minutes other cards essays have"
+      ],
+      "chose": 0,
+      "why": "Twelve cards at about a minute each leave room for your own voice, and the essay's length shouldn't decide how much you practise.",
+      "undo": "Record a call that moves C3048."
+    },
+    {
+      "title": "Which cards a big week teaches first",
+      "options": [
+        "Picked wrong, then a reason you said, then no pick, then picked right",
+        "Picked wrong, then no pick, then every right card"
+      ],
+      "chose": 0,
+      "why": "Hearing your own reasons is the point of the essay, and a card with no pick helps you more than one you knew.",
+      "undo": "Record a call that moves C3049."
+    },
+    {
+      "title": "A week you didn't touch",
+      "options": [
+        "No essay for a week with no pick and no reason",
+        "An essay for every closed week"
+      ],
+      "chose": 0,
+      "why": "It would teach cards you never saw. Its facts may be asked again in a later week.",
+      "undo": "Record a call that moves C3072."
+    }
+  ],
+  "left": [
+    "The first real essay, since no week has been picked or spoken for on the phone yet. The Quickfire essay issue says what to check when home renders it.",
+    "The promise that every essay of your own becomes a video, or is refused and said, since it rests on that first render.",
+    "How long a full week really runs in Kokoro's voice, since only a simulated voice was tried."
+  ],
+  "waits": []
+}
