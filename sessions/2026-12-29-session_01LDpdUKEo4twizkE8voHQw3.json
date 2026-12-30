@@ -1,0 +1,28 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUKEo4twizkE8voHQw3",
+  "ended": "2026-12-29",
+  "epics": ["ADMIN"],
+  "pulls": [{ "repo": "some-ui", "kind": "pr", "number": 4567 }],
+  "did": "You wanted a quick way from your phone to your Grafana dashboards. Home's web app now has a Dashboards page with a card for each of the twelve, starting with the ones that say whether anything is wrong. Tap a card and that dashboard opens in the browser. The phone's Settings links to the page, beside the Cooking link. If a dashboard is renamed or removed in the server's code, the server's own check now stops that change until its card is gone.",
+  "calls": [
+    {
+      "title": "Which dashboards get a card, and in what order",
+      "options": [
+        "All twelve in three groups, under plain names, with the two rarely needed ones last",
+        "Only the five that say whether anything is wrong",
+        "All twelve in one list, under Grafana's own titles"
+      ],
+      "chose": 0,
+      "why": "On a phone the first question is whether anything is wrong, so those come first, and nothing is left out.",
+      "undo": "Say which cards to drop, rename or move. It's one short list in the code."
+    }
+  ],
+  "left": [
+    "It hasn't been tried against home's real Grafana or on a phone, because this session can't reach home. The first real tap after release settles it.",
+    "A new dashboard gets no card by itself. The check only watches the ones that have a card.",
+    "No clip or screenshots were kept, because this session couldn't attach images to the pull request.",
+    "Choosing from the phone what the desktop's screen shows wasn't started, because you said it is for another time."
+  ],
+  "waits": []
+}
