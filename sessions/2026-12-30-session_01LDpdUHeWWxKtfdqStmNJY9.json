@@ -1,0 +1,134 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUHeWWxKtfdqStmNJY9",
+  "ended": "2026-12-30",
+  "epics": [
+    "CONCERN"
+  ],
+  "pulls": [
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1832
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1833
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1836
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1839
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1841
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1842
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1846
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1847
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1855
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1856
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1858
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1859
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1861
+    }
+  ],
+  "did": "This session built home's side of the Jobs mail check. Home now takes an employer's exact request, what a later email says of a booked call, and the reason you say aloud when you let a request pass. It can be told that the check runs several times a day, it shows on the dashboard how each run went without saying anything about a job, and it alerts you when a check is late or keeps failing. An alert that stays true is told again each week, where before it could be told once and then never. You said yes to the last piece too, news that an employer is going ahead and asks nothing of you, and all of it is running on home. The mail check itself is still switched off.",
+  "calls": [
+    {
+      "title": "Where your reason for letting a request pass is kept",
+      "options": [
+        "As a kind of voice note of its own that no routine reads",
+        "As a Jobs note, whose words go to the cloud mailbox for the Jobs routine"
+      ],
+      "chose": 0,
+      "why": "The plan calls the reason private, and a Jobs note would have sent its words off home without anyone choosing that.",
+      "undo": "Let the mailbox take that kind's transcripts, and the routine can read them."
+    },
+    {
+      "title": "Whether an essay may use one of those reasons",
+      "options": [
+        "Leave it as it is for every voice note: an essay that names the note's id may use it",
+        "Refuse this one kind in essays"
+      ],
+      "chose": 0,
+      "why": "Nothing gives a routine the id, so only someone who already has it could write it in an essay, and you may want to use your own words.",
+      "undo": "Have essays refuse that kind of note."
+    },
+    {
+      "title": "What a starred email does when the check meant to trash it",
+      "options": [
+        "It stays, and no alert or dashboard mentions it",
+        "It is told with the emails that could not be trashed"
+      ],
+      "chose": 0,
+      "why": "A star is your own choice, so there is nothing to fix, and it would be told every week while the star stayed.",
+      "undo": "Count what the check held back with what it failed to trash."
+    },
+    {
+      "title": "How fast home takes in what the mail check read",
+      "options": [
+        "In one pass, fifteen minutes after the first reply",
+        "In a pass for each reply as it lands, with every figure that goes up with a pass hidden"
+      ],
+      "chose": 0,
+      "why": "Each pass also moved home's own request counts, so the monitoring would always have said more about your mail than it should. A reply can reach the phone up to fifteen minutes later for it.",
+      "undo": "Let the mail folder wake home at once, as the others do."
+    },
+    {
+      "title": "How the phone shows that an employer is going ahead",
+      "options": [
+        "The newest one, with its date, and it stays whatever comes later",
+        "Only until something later comes from that employer"
+      ],
+      "chose": 0,
+      "why": "A line that goes away with nothing new on the page would itself be news, and a dated fact stays true.",
+      "undo": "Show the line only while it is the latest thing from that employer."
+    }
+  ],
+  "left": [
+    "Home can now keep the news that an employer is going ahead, but nothing writes it yet: the mailbox's half and the phone's line for it come first.",
+    "The mail check is still off. It waits for a build on your phone with the new screens, that news among them, for readers who have not seen the emails to try the app, and for the change that turns its schedule on.",
+    "No real mail has gone through any of this. The first runs have to be read against the inbox before anyone says every message is accounted for."
+  ],
+  "waits": []
+}
