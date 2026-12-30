@@ -1,0 +1,167 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUJUiSkSQYArR15DmXT",
+  "ended": "2026-12-30",
+  "epics": [
+    "HERD"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4573
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4584
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4596
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4615
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4619
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4620
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4621
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4622
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4623
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4625
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4627
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4628
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4631
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4634
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4636
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4651
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4655
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4666
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1854
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1857
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1864
+    }
+  ],
+  "did": "You could trip home's rate limit just by pulling to refresh several times. Now pulls in a row, and coming back to the app again and again, read home about once in thirty seconds, while what you make still goes home at once. What waits to go home takes turns by how urgent it is, screens read beside that queue, and a waiting mark says since when. Home can also tell you in Slack when something is stuck on a phone or was refused, and the app tells you when a week you sent missed its deadline.",
+  "calls": [
+    {
+      "title": "How long an answer from home counts as fresh",
+      "options": [
+        "Thirty seconds, with one late read as it ends",
+        "A read at every pull and every return, as before"
+      ],
+      "chose": 0,
+      "why": "You asked why every pull was honoured. Thirty seconds covers pulls in a row, and the late read catches what changed meanwhile.",
+      "undo": "Ask for a shorter time; it is one number in the code."
+    },
+    {
+      "title": "When a phone counts as stuck",
+      "options": [
+        "Three days on the calendar, so at least two full days",
+        "One day",
+        "A week"
+      ],
+      "chose": 0,
+      "why": "One bad evening or a weekend away shouldn't ring, and a week is too late to help.",
+      "undo": "Ask for another number of days; home holds it in one query."
+    },
+    {
+      "title": "When home tells you it refused something",
+      "options": [
+        "After a day, then on Mondays while it lasts",
+        "At once",
+        "Once and never again"
+      ],
+      "chose": 0,
+      "why": "A day lets home catch up with a newer app, and a reminder keeps a record you could lose from being forgotten.",
+      "undo": "Ask for the alert to go; Settings, Account still says what was refused."
+    },
+    {
+      "title": "When a week that missed its deadline stops counting as refused",
+      "options": [
+        "Once you were told of it",
+        "For as long as it is on the phone"
+      ],
+      "chose": 0,
+      "why": "Home never takes a week after its deadline and the phone never deletes one, so it would ring every Monday for good.",
+      "undo": "Ask for only the week's own page to say it, as before."
+    }
+  ],
+  "left": [
+    "Nobody has seen either alert on a real phone yet, so that issue stays open and the coordinator watches for the first one.",
+    "Which request first got turned away by home's limit was never found; the issue holds the query to run if it happens again.",
+    "Korean's two lists are still read each time you come back while Korean is open, because they can't tell whether home answered.",
+    "If both phones file the same Jobs day at almost the same moment, one waits until you next come back to the app; nothing is lost."
+  ],
+  "waits": []
+}
