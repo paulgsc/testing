@@ -1,0 +1,23 @@
+{
+    "schema": "some-ui.session-note/1",
+    "session": "session_01LDpdUJtnHq7AM9XW3rGPof",
+    "ended": "2026-12-30",
+    "epics": [
+        "HOST"
+    ],
+    "pulls": [],
+    "did": "It made the Bluetooth essay: a guide to walk through the code by hand, a podcast in two parts, and a written diagnosis by an agent that was not told anyone's theory, which a second agent then tried to break. It found why the car's Bluetooth never set up on the phone and gave the evidence to the session that made the fix. The owner tested that fix in the real car and it worked. The answer is kept out of this note, because the owner wants to reach their own diagnosis first.",
+    "calls": [],
+    "left": [
+        "The video is not made. It waits for the owner's own diagnosis, and its script needs a revision to the rules that have changed since.",
+        "The guide's nix develop command was never run by a session.",
+        "The car test covers one phone. The second phone, speaking an idea in Studio, study reminders and Jobs notices were not checked."
+    ],
+    "waits": [
+        {
+            "kind": "issue",
+            "repo": "some-ui",
+            "number": 4209
+        }
+    ]
+}
