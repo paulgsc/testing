@@ -1,0 +1,64 @@
+{
+    "schema": "some-ui.session-note/1",
+    "session": "session_01LDpdUKT5je3yVfSvFT69pD",
+    "ended": "2026-12-30",
+    "epics": [
+        "RUST-ROUNDS"
+    ],
+    "pulls": [
+        {
+            "repo": "some-ui",
+            "kind": "pr",
+            "number": 4479
+        },
+        {
+            "repo": "some-ui",
+            "kind": "pr",
+            "number": 4483
+        },
+        {
+            "repo": "some-ui",
+            "kind": "pr",
+            "number": 4521
+        }
+    ],
+    "did": "Rust Rounds can now give you TypeScript exercises, taken from your own app's code. From the week that starts January 4, each week should hold at least one, checked by TypeScript's own compiler and then run. If home or the machine that writes the week can't take one, the week is written in Rust, and the run says why before anything else. The opening conversation also has new words, which you approved, that speak of both languages.",
+    "calls": [
+        {
+            "title": "Who runs a TypeScript exercise",
+            "options": [
+                "The Monday routine runs it, and the week carries the result",
+                "Home runs it, as it does Rust"
+            ],
+            "chose": 0,
+            "why": "Home would need a second set of tools inside its sandbox, only to repeat a run already made.",
+            "undo": "Have home run and record the program, and stop carrying the result in the week."
+        },
+        {
+            "title": "How much of each week is TypeScript",
+            "options": [
+                "One topic in each language, or TypeScript alone when only one place is left",
+                "All topics in one list, the longest untouched first"
+            ],
+            "chose": 0,
+            "why": "In one list, the twelve new TypeScript topics would have pushed Rust's out for about six weeks.",
+            "undo": "Let the topics compete on how long they have waited, whatever their language."
+        },
+        {
+            "title": "When home's video image is too old for the week's essay",
+            "options": [
+                "Say so, and write the week in TypeScript anyway",
+                "Write the week in Rust until the image is new enough"
+            ],
+            "chose": 0,
+            "why": "Home tries a refused essay again once its image changes, so the essay comes late and is not lost.",
+            "undo": "Make an old image hold the week to Rust, as an old home does."
+        }
+    ],
+    "left": [
+        "Seeing the first TypeScript week written on Monday, January 4, and opened on a real phone: it hasn't happened yet. The coordinator watches it.",
+        "Seeing an essay with a TypeScript exercise drawn on home: the first is written on January 11.",
+        "The licence notes for the two new TypeScript reading sources, needed before readings start with the week of January 11. The coordinator has them."
+    ],
+    "waits": []
+}
