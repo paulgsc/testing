@@ -65,6 +65,11 @@
       "repo": "server",
       "kind": "pr",
       "number": 1813
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4564
     }
   ],
   "did": "You asked for the security notices and the Dependabot updates to be cleared. Server has no open alerts now. Some-ui has ten, none critical: nine are in the engine that voices your essays, and one, in an image library that voice loads, has no fixed release yet. The essay voice also dropped the packages it never used, and a whole eighteen-line essay came out exactly the same, byte for byte. The build tools, TypeScript, the browser that draws your videos, and the parts behind the phone's menus and dialogs moved up too. On the way, a few slow tests turned out to be close to their time limit, or past it, on a busy machine, so each was split up or given less to do.",
