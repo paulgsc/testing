@@ -1,0 +1,34 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUGcu19S18tFuhozuTo",
+  "ended": "2026-12-30",
+  "epics": [
+    "EDGES"
+  ],
+  "pulls": [],
+  "did": "It talked an essay through with you, from why you had to ask for the play button to whether Claude can show taste without being pointed at it. You turned down three finished podcasts along the way: Five states in, one bit out, Am I Coding on Borrowed Time With Claude, and Just Another Blender. What you said yes to was a 56-second test where you stop the podcast and answer it, and 99 drawings and animations made for that. Then you paused it to make a short animated film instead, and approved it on December 24. The session changed no code.",
+  "calls": [
+    {
+      "title": "Who gets credit on the film's last card",
+      "options": [
+        "Credit each part to whoever thought of it, you or Claude",
+        "Credit every part's idea to you"
+      ],
+      "chose": 0,
+      "why": "You asked for some parts and Claude made up what is in them, so the card says so.",
+      "undo": "Ask for the card to be drawn again with the parts credited as you want."
+    }
+  ],
+  "left": [
+    "The play button essay has no script. You asked for none until you're back with the points to respond to and a title.",
+    "The coughs and hisses listed for that essay are guesses from the sound's shape, and nobody has confirmed them by ear.",
+    "The film's small mistakes were listed and left in, because you said to keep them in mind and not act yet."
+  ],
+  "waits": [
+    {
+      "kind": "issue",
+      "repo": "some-ui",
+      "number": 4168
+    }
+  ]
+}
