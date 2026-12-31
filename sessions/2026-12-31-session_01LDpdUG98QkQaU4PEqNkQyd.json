@@ -1,0 +1,104 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_01LDpdUG98QkQaU4PEqNkQyd",
+  "ended": "2026-12-31",
+  "epics": [
+    "RUST-ROUNDS"
+  ],
+  "pulls": [
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4663
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4674
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4675
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4676
+    },
+    {
+      "repo": "some-ui",
+      "kind": "pr",
+      "number": 4679
+    },
+    {
+      "repo": "server",
+      "kind": "pr",
+      "number": 1866
+    }
+  ],
+  "did": "Your Rust Rounds week can become a page you read at your desk. A click on an exercise opens it in your scratchpad, where your work is kept. Home can hear how long you worked and whether the program ran clean, and your phone adds that up without a timer. You said yes to pairing, then chose to read about it first, so none of it is switched on. There is a short reading that says what would run, what it could reach and how to undo it. You also asked for no commands that join several writes, so saving a page and opening it are now two plain commands, each safe to repeat. That part is in your dotfiles and scratch repositories, in pull requests this note has no way to list.",
+  "calls": [
+    {
+      "title": "What counts as working at your desk",
+      "options": [
+        "From opening an exercise to its last run, leaving out pauses over ten minutes",
+        "The time an editor window is open",
+        "Keystrokes"
+      ],
+      "chose": 0,
+      "why": "A run after a save shows you were working. An open window doesn't, and keystrokes would watch what you type.",
+      "undo": "Ask for another limit; it is one number in the code."
+    },
+    {
+      "title": "When an exercise done at your desk gets its tick",
+      "options": [
+        "Once a program you changed runs clean",
+        "Only when you tick it yourself"
+      ],
+      "chose": 0,
+      "why": "You asked for the phone to do the accounting by itself, and a program changed from the page's that ends well is the clearest sign.",
+      "undo": "Ask for the tick to be yours alone; the time would still be counted."
+    },
+    {
+      "title": "When desk work and the phone's timer overlap",
+      "options": [
+        "The desk's time counts, and no minute counts twice",
+        "The phone's timer counts instead",
+        "Both count"
+      ],
+      "chose": 0,
+      "why": "The desk's time is measured, and the phone's timer can be left running.",
+      "undo": "Ask for the phone's timer to win; both records are kept as they were."
+    },
+    {
+      "title": "Which pages the save command may bring",
+      "options": [
+        "Only ones on the main branch of three of your repositories",
+        "Any version those repositories' addresses serve"
+      ],
+      "chose": 0,
+      "why": "GitHub also serves versions other people push to their own copies, under your address.",
+      "undo": "Ask for the check to go; it is one step in the command."
+    }
+  ],
+  "left": [
+    "Nothing has run on your own computer: pairing, opening a week and counting were tried once, on a throwaway setup. The two issues hold the steps to turn it on and to back out.",
+    "The part that sends work home by itself is off and has never run on its timer. Until you turn it on, work waits on your computer and nothing tells you so.",
+    "An exercise's program runs as you, so it could reach your files and everything home holds. Running exercises confined isn't built, because it is your decision.",
+    "The scratchpad follows its newest version instead of a fixed one. Fixing it isn't built either, for the same reason.",
+    "TypeScript exercises don't open from the page yet, and the answer key says what happens but not why. Both have their own issues."
+  ],
+  "waits": [
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 4659
+    },
+    {
+      "repo": "some-ui",
+      "kind": "issue",
+      "number": 4660
+    }
+  ]
+}
