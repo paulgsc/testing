@@ -1,0 +1,31 @@
+{
+  "schema": "some-ui.session-note/1",
+  "session": "session_018BvDdjBF1vmwZMfYYryY9X",
+  "ended": "2027-01-02",
+  "epics": ["EXPLAIN"],
+  "pulls": [],
+  "did": "You asked which parts of the animated essay made with Blender could help any future essay. I read its code and documents and tried the main claims on made-up shapes and clips. Two things are worth a pull request each: a page of rules for making an animated essay, and a check that finds where one object goes through another. Everything else stays with the essay. A message for your other account says how to make both.",
+  "calls": [
+    {
+      "title": "Two things go to main, and the rest stays with the essay",
+      "options": ["Only the rules and the check", "Also a Drive upload program, a path finder and the drawing scripts"],
+      "chose": 0,
+      "why": "Blender already carries on a stopped drawing by itself, and main already joins finished clips. The path finder is tied to one room, and an open issue wants finished essays kept on home rather than sent through Drive.",
+      "undo": "Take up another piece once a second animated essay needs it."
+    },
+    {
+      "title": "A new rule for which touches the check allows",
+      "options": ["Measure how deep one shape is in the other", "Allow a touch only if moving one shape by the allowed distance sets it free"],
+      "chose": 1,
+      "why": "The depth came out as zero for a rod right through a thin wall, so a complete crossing was excused. The new rule was right in all eight made-up cases.",
+      "undo": "Go back to measuring depth, with a second limit on the length of the cut."
+    }
+  ],
+  "left": [
+    "Both pull requests, which a session on your other account makes.",
+    "The new rule on the essay's real scenes: I tried it only on made-up shapes.",
+    "Main's renderer with a whole five-minute film: I tried it with two short clips and a gap.",
+    "A fresh reading of the final message: the reviewer read the first draft, and I worked the findings in afterwards."
+  ],
+  "waits": []
+}
